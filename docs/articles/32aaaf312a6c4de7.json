@@ -1,0 +1,20 @@
+{
+ "id": "32aaaf312a6c4de7",
+ "title_ja": "オフラインWiki辞書アプリ「Kiwix」がiPhone Duoに対応",
+ "summary_ja": "Wikipediaのデータをダウンロードしてオフライン環境で閲覧できるオープンソースのWiki辞書アプリ「Kiwix」が、iPhone Duoのサポートを追加した。",
+ "points": [
+  "オフラインでWikipediaを使える「Kiwix」が更新",
+  "iPhone Duoのインナーディスプレイ表示に対応",
+  "必要なデータをZIMファイルでダウンロード可能",
+  "iOS/iPadOS 17.6以降のデバイスで無料で利用可能"
+ ],
+ "body": "インターネット接続がない環境でもWikipediaのデータをダウンロードして閲覧できるオープンソースのWikiリーダーおよび辞書アプリ「Kiwix」が、新たにiPhone Duoをサポートしたことが明らかになった。スイスのWikimedia CHによって開発されているこのアプリは、macOSやWindows、iOS、Androidなど幅広いプラットフォーム向けに提供されており、今回のアップデートにより端末のインナーディスプレイをフル活用した表示が可能となっている。\n\nKiwixは2022年に配信されたバージョン3.0のアップデートにおいて、Appleデバイス向けアプリのコードベースをSwiftおよびSwiftUIへと統合し、最適化を図ってきた歴史がある。ユーザーはZIMファイルと呼ばれる形式を使って、自身の必要なWikipediaデータだけを選んでダウンロードする仕組みを採用しているため、ストレージ容量を効率的に管理しながらオフライン環境での情報閲覧を実現している。\n\n現在のシステム要件としては、iOSまたはiPadOS 17.6以降を搭載したiPhoneおよびiPadに対応している。アプリ本体はApp Storeを通じて無料で公開されており、通信環境を気にせず大量の百科事典データや参考資料を持ち歩きたいユーザーにとって便利な選択肢となっている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261129-kiwix-support-iphone-duo.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2026/11/Kiwix-for-iOS-logo-icon.webp",
+ "published": "2026-11-28T17:43:04+00:00"
+}
