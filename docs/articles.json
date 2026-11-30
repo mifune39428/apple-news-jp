@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T08:29:09.153139+09:00",
+ "updated_at": "2026-11-30T14:03:47.490134+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -29,10 +29,10 @@
  "count": 400,
  "detail_count": 274,
  "digest": {
-  "headline": "ブラックフライデーセールでのApple製品の大幅値引きや法的闘争のニュース",
+  "headline": "AmazonなどでApple製品のセールが多数開催中、OpenAIとAppleの",
   "points": [
    {
-    "text": "Amazonなどのブラックフライデーセールで、Apple WatchやMacBook Pro、AirPodsなどが大幅な割引価格で販売されている。",
+    "text": "Amazonのブラックフライデーおよびサイバーマンデーセールにおいて、Apple WatchやMacBook、AirPodsなどの主要なApple製品が大幅な割引価格で販売されている。",
     "ids": [
      "92a6885b720a2c8e",
      "5efc291fbc036181",
@@ -40,7 +40,7 @@
     ]
    },
    {
-    "text": "OpenAIとAppleの間で営業秘密の不正取得や侵害をめぐる法廷闘争が激化していると報じられている。",
+    "text": "OpenAIがAppleを相手取り、営業秘密の不正取得や盗用などを理由に逆提訴に踏み切り、両社の法廷闘争が激しさを増している。",
     "ids": [
      "8656bfad7ea73079",
      "6afb007d7740daa7",
@@ -48,26 +48,148 @@
     ]
    },
    {
-    "text": "Appleが内部ディスプレイにひび割れが生じた端末について、従来の本体交換からパーツを用いた修理対応へ切り替えた。",
+    "text": "Apple TV+のフランス語ドラマ「カレーム」が第54回国際エミー賞のドラマシリーズ部門を受賞した。",
     "ids": [
-     "9be9e7d5db0239b6",
-     "69370b62a1e321e4"
+     "bdb7be3d74dc2433"
     ]
    },
    {
-    "text": "Apple TV+のドラマ「カレーム」が第54回国際エミー賞のドラマシリーズ部門を受賞した。",
+    "text": "次期ソフトウェアアップデートにおけるSiri AIの1日あたりの利用上限について、機能別の具体的な数値がリーカーから報じられている。",
     "ids": [
-     "bdb7be3d74dc2433"
+     "d7061e978078ad01"
+    ]
+   },
+   {
+    "text": "Appleが、内側画面が割れたiPhone Duoのサポート対応方針を従来の本体交換から修理優先へと変更したと報じられている。",
+    "ids": [
+     "9be9e7d5db0239b6"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-11-27T08:30:24.336217+09:00",
-  "generated_at": "2026-11-30T08:31:10.802406+09:00",
+  "from": "2026-11-27T14:04:02.660303+09:00",
+  "generated_at": "2026-11-30T14:04:05.182261+09:00",
   "article_count": 24,
-  "sig": "9da5c7493a13"
+  "sig": "b484ecbb4f0b"
  },
  "items": [
+  {
+   "id": "870c42d1277fb5db",
+   "url": "https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday",
+   "title_original": "Amazon's $599 MacBook Neo deal ends on Cyber Monday",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70055-147664-macbook-neo-cyber-monday-deal-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T04:50:21+00:00",
+   "title_ja": "AmazonでMacBook Neoが100ドル引きのセール終了間近",
+   "summary_ja": "ブラックフライデーからサイバーマンデーにかけて実施されていたAmazonのMacBook Neoの割引セールが終了を迎える。256GBモデルが599ドルで購入できるこの特価は、全4色が対象となっているものの在庫は残りわずかとなっている。",
+   "category": "Mac",
+   "importance": 3
+  },
+  {
+   "id": "ca852a564555f09b",
+   "url": "https://gori.me/amazon/amazon-sale/173226",
+   "title_original": "Amazonブラックフライデー先行3日間、みんなが選んだ人気商品ランキングTOP15。1位はMac mini",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/11/1796000320881-WhatEveryOneBought-AmazonBlackFriday-EarlySales-800x500.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T02:20:59+00:00",
+   "title_ja": "Amazonブラックフライデー先行セール、人気1位はMac mini",
+   "summary_ja": "Amazonブラックフライデーの先行セール3日間における読者投票の人気商品ランキングが公開された。栄えある1位にはMac miniが選ばれ、上位にはiPhoneやiPadの上位モデルもランクインしている。",
+   "category": "Mac",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "2f04cc8cfa0d2353",
+   "url": "https://appleinsider.com/articles/26/11/30/get-a-15-amazon-gift-card-with-100-in-apple-gift-cards",
+   "title_original": "Get a $15 Amazon gift card with $100+ in Apple gift cards",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70054-147663-apple-gift-card-amazon-promo-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T02:19:56+00:00",
+   "title_ja": "Amazon、Appleギフトカード購入で15ドル分還元",
+   "summary_ja": "Amazonにて、サイバーマンデーに向けたAppleギフトカードの期間限定キャンペーンが実施されている。100円以上購入すると、特典として15ドルのAmazonギフトカードがもらえる内容となっている。",
+   "category": "サービス・アプリ",
+   "importance": 2
+  },
+  {
+   "id": "d7061e978078ad01",
+   "url": "https://iphone-mania.jp/apple-intelligence-609348",
+   "title_original": "Siri AIは1日20トークンか〜iOS27.3の機能別上限値をリーカーが報告",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/30/siri-ai-request-iphone.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T01:34:29+00:00",
+   "title_ja": "iOS27.3におけるSiri AIの利用上限値がリーク",
+   "summary_ja": "次期ソフトウェアアップデートにおけるSiri AIなどの1日あたりの利用上限について、機能別の具体的な数値がリーカーから報告された。標準枠では端末ごとに一定の制限が設けられる見通しとなっている。",
+   "category": "ソフトウェア・OS",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "45e23008bde345c9",
+   "url": "https://gori.me/macmini/173227",
+   "title_original": "M5 Pro Mac mini、Amazonブラックフライデーで3万円引き。24GBの壁を越えないなら買いでいい",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/07/Apple-EDIX-Booth-The-Lab-Experience-58-800x534.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T01:18:09+00:00",
+   "title_ja": "M5 Pro搭載Mac miniがAmazonセールで3万円引き",
+   "summary_ja": "Amazonのブラックフライデーセールにおいて、M5 Proを搭載したMac miniが10％オフの3万円引きで販売されている。ローカルAIの処理や動画書き出しを行う際の性能評価や、M6モデルとの選び方も紹介されている。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "d5c892f10230d796",
+   "url": "https://applech2.com/archives/20261130-mac-black-friday-sale.html",
+   "title_original": "ブラックフライデーセールで、音声文字起こしアプリ「MacWhisper」やアプリのタブ検索アプリ「TabTab」、Appleデバイス管理ツール「iMazing」などがセール中。",
+   "source": "AAPL Ch.",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://applech2.com/wp-content/uploads/2025/06/MacWhisper-Whisper-Transcription-logo-icon.webp",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T00:21:21+00:00",
+   "title_ja": "MacWhisperやiMazingがブラックフライデーセール中",
+   "summary_ja": "ブラックフライデーセールにあわせ、音声文字起こしアプリのMacWhisperやアプリタブ検索のTabTab、Appleデバイス管理ツールのiMazingなどが割引価格で販売されています。",
+   "category": "サービス・アプリ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "e8a36bad0174a71a",
+   "url": "https://gori.me/sale/peripheral-sale/173219",
+   "title_original": "iPad Air、Amazonブラックフライデーならこれ一択。Pencil Proも24％オフでそろえどき",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/10/howard-bouchevereau-RVHtHpedipQ-unsplash-800x534.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-30T00:05:04+00:00",
+   "title_ja": "Amazonセール：iPad AirとPencil Proがお得に",
+   "summary_ja": "Amazonのブラックフライデーセールにおいて、11インチiPad Air（M4）の128GBモデルが10％オフ、Apple Pencil Proが24％オフで販売されています。iPad Proや無印iPadの割引は対象外となっています。",
+   "category": "iPad",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "016cb171ae6c7740",
    "url": "https://gori.me/sale/peripheral-sale/173218",
@@ -100,6 +222,23 @@
    "summary_ja": "Macのメニューバーに表示されるサードパーティ製アプリのアイコンを整理・非表示にできる新しいメニューバーアプリ「CapyBar」がリリースされた。メニューバーをすっきりとカスタマイズしたいユーザーに便利なツール。",
    "category": "Mac",
    "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "7a2ed8aa2082dff6",
+   "url": "https://www.macworld.com/article/1375970/best-apple-black-friday-deals-2026-cyber-monday.html",
+   "title_original": "Best Apple Black Friday deals 2026: Top deals for Cyber Monday",
+   "source": "Macworld",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.macworld.com/wp-content/uploads/2026/11/1375970-0-14205100-1794925764-Black-Friday-Apple-Deals.jpg?quality=50&strip=all",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-29T22:43:36+00:00",
+   "title_ja": "米英のブラックフライデーでApple製品が多数セール中",
+   "summary_ja": "アメリカやイギリスのAmazonやウォルマートなどのブラックフライデーセールにおいて、AirPodsやMacBook、Mac miniなどの主要なApple製品が割引価格で販売されています。",
+   "category": "ビジネス・業績",
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -1114,6 +1253,22 @@
    "category": "iPhone",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "923f89f61d9cc7ca",
+   "url": "https://appleinsider.com/articles/26/11/18/adobe-black-friday-deals-slash-up-to-77-off-creative-cloud-pro-firefly-ai-tools",
+   "title_original": "Adobe Cyber Monday deals slash up to 77% off Creative Cloud Pro, Firefly AI tools",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/69647-146959-IMG_5425-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-11-28T09:10:36+00:00",
+   "title_ja": "Adobe Creative Cloud Proが最大77％オフ",
+   "summary_ja": "個人および学生向けのAdobe Creative Cloud ProとFireflyが、最大77％オフの割引価格で提供されている。20種類以上のアプリやAIツールをお得に利用できるチャンス。",
+   "category": "サービス・アプリ",
+   "importance": 2
   },
   {
    "id": "cf3beb039de92cb7",
@@ -6590,156 +6745,6 @@
    "title_ja": "iPhone Duoの1ヶ月レビューやAppleのAI動向をポッドキャストで議論",
    "summary_ja": "ポッドキャスト「Upgrade」の最新回では、1ヶ月間使用したiPhone Duoのレビューやアップデートの成果が語られました。あわせて、AppleのAI分野における人員強化や機能制限に対する疑問、Full Disk Accessの変更などについても議論されています。",
    "category": "iPhone",
-   "importance": 2
-  },
-  {
-   "id": "b339e5ff185bbc7f",
-   "url": "https://appleinsider.com/articles/26/11/23/eu-urges-to-challenge-apples-grip-on-iphone-browsers",
-   "title_original": "EU urges to challenge Apple's grip on iPhone browsers",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/69983-147463-safari-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T16:25:36+00:00",
-   "title_ja": "EUに対しiPhoneのブラウザ規制を巡りAppleへの調査開始を求める声",
-   "summary_ja": "複数の企業や団体が欧州委員会に対し、iPhone上のブラウザ競争に関してAppleへの正式な手続きを開始するよう促す書簡を提出しました。EUでの制約緩和後もWebKitの要件が残っており、他社製ブラウザへの移行やストア外決済を妨げていると主張しています。",
-   "category": "ビジネス・業績",
-   "importance": 3
-  },
-  {
-   "id": "688fa54db203a4dd",
-   "url": "https://9to5mac.com/2026/11/23/black-friday-deals-airpods-pro-3-series-12-macbook-air",
-   "title_original": "Black Friday deals: AirPods Pro 3 $100 off, Series 12 $100 off, MacBook Air $310 off, Apple Pencil (USB-C) $49, more",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Black-Friday-apple-deals-airpods-pro-3-MacBook-Air.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T16:08:45+00:00",
-   "title_ja": "ブラックフライデーでAirPods ProやMacBook Airなどが大幅値引き",
-   "summary_ja": "ブラックフライデーのセールにおいて、Apple製品が最安値圏まで値下げされている。AirPods Pro 3やApple Watch Series 12が100ドル引きになったほか、M5搭載MacBook Airは最大310ドル引きで販売中だ。さらにApple PencilやOLED搭載iPad miniも過去安値を更新している。",
-   "category": "その他",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "bb2c7b088c18710a",
-   "url": "https://9to5mac.com/2026/11/23/ios-27-3-adds-new-features-in-six-iphone-apps-details-here",
-   "title_original": "iOS 27.3 adds new features in six iPhone apps, details here",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/app-icons-ios-27-3.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T16:06:02+00:00",
-   "title_ja": "近日公開の「iOS 27.3」、標準6アプリに新機能を追加へ",
-   "summary_ja": "まもなく配信予定の「iOS 27.3」は、標準搭載されている6つのApple製アプリに新機能が追加される大型アップデートとなる。今回の更新によりiPhoneの機能が一段と拡充される見込みであり、各アプリに追加される詳細な変更点に期待が集まっている。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "853de353402d7502",
-   "url": "https://www.cultofmac.com/news/best-black-friday-apple-deals",
-   "title_original": "The best Black Friday Apple deals are already here",
-   "source": "Cult of Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.cultofmac.com/wp-content/uploads/2026/11/apple-logo.jpg.webp",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T15:52:48+00:00",
-   "title_ja": "ブラックフライデーでMacBookやiPadなどApple製品が大幅割引",
-   "summary_ja": "米国のAmazonやBest Buyなどの大手ECサイトで、ブラックフライデーに向けたApple製品のセールが始まっている。MacBookやiPad、AirPodsをはじめとする主要製品が対象となっており、通常価格から数百ドル引きで購入できるお得な機会となっている。",
-   "category": "その他",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "e04680297de8dd3f",
-   "url": "https://www.macrumors.com/2026/11/23/m5-macbook-air-now-starts",
-   "title_original": "M5 MacBook Air Now Starts at $989.10 for Black Friday, Get Up to $310 Off",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/11/m5-macbook-air-pink.jpeg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T15:51:13+00:00",
-   "title_ja": "M5 MacBook Airがブラックフライデーで最大310ドル値引き",
-   "summary_ja": "ブラックフライデーのセールにより、最新のM5 MacBook Airが過去最安値を更新した。13インチモデル（512GB）は989.10ドルから、15インチモデル（512GB）は1,196.10ドルから購入可能となっている。最大で310ドル相当の大幅な割引が適用されている。",
-   "category": "Mac",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "b96e9b66d8e207e7",
-   "url": "https://appleinsider.com/articles/26/11/23/samsung-display-to-remain-sole-iphone-duo-screen-supplier",
-   "title_original": "Samsung Display to remain sole iPhone Duo screen supplier",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/69976-147459-68949-145305-000-lead-iPhone-Duo-screen-xl-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T15:42:25+00:00",
-   "title_ja": "折りたたみ「iPhone Duo」の画面供給はSamsung独占か",
-   "summary_ja": "リーカーのInstant Digital氏によると、折りたたみ画面を搭載するiPhone Duoのディスプレイは今後もSamsung Displayが単独供給する見込みだ。他社がサプライチェーンへ参入するには時期が遅すぎると見られており、独占体制が続く可能性が高い。",
-   "category": "噂・リーク",
-   "importance": 3
-  },
-  {
-   "id": "cfaae98f16ead607",
-   "url": "https://www.macrumors.com/2026/11/23/apple-wallet-ids-coming-to-connecticut",
-   "title_original": "Apple Wallet Driver's License Feature Coming to Connecticut",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T15:37:49+00:00",
-   "title_ja": "コネチカット州でAppleウォレットへの運転免許証追加が来年可能に",
-   "summary_ja": "米コネチカット州の住民は、来年からiPhoneやApple Watchのウォレットアプリに身分証明書や運転免許証を追加できるようになる。一部の空港検問所や対応アプリで本人確認として利用できる見込みだ。ただし、現段階での対応範囲はまだ限られている。",
-   "category": "サービス・アプリ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "398ec1ca2dd5ae89",
-   "url": "https://www.macrumors.com/2026/11/23/coalition-of-eu-businesses-challenges-apple",
-   "title_original": "Coalition of 55,000 EU Businesses Challenges Apple",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2025/03/european-commission.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T15:29:45+00:00",
-   "title_ja": "EU企業連合が欧州委員会に要請、iPhoneのブラウザ規制でAppleへの処罰求める",
-   "summary_ja": "MozillaやShopifyを含む約5万5000のEU企業連合が、欧州委員会に対してAppleへの取り締まりを求めた。デジタル市場法に基づくAppleの対応では競合ブラウザの公平な競争が実現していないと主張しており、独自のブラウザエンジンへの移行が進んでいない現状を問題視している。",
-   "category": "ビジネス・業績",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "050fd5c71dbb5249",
-   "url": "https://appleinsider.com/articles/26/11/23/amazon-slashes-up-to-310-off-m5-macbook-air-prices-as-low-as-989",
-   "title_original": "Amazon slashes up to $310 off M5 MacBook Air, prices as low as $989",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/69975-147457-macbook-air-m5-989-deal-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-23T15:20:46+00:00",
-   "title_ja": "米AmazonでM5搭載MacBook Airが最大310ドル割引のセールを実施中",
-   "summary_ja": "米国のAmazonにて、M5チップを搭載したMacBook Airシリーズの割引セールが開催されている。13インチモデルが989.10ドルから、15インチモデルが1196.10ドルから販売中だ。ブラックフライデーに向け、最大310ドルの値引きが行われている。",
-   "category": "Mac",
    "importance": 2
   }
  ]
