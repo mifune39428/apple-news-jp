@@ -1,0 +1,20 @@
+{
+ "id": "5acd6587d412f6d8",
+ "title_ja": "OpenDisplayがLinuxマシンからの映像表示をサポート",
+ "summary_ja": "Apple製デバイスをMacのディスプレイとして活用できる「OpenDisplay」がアップデートされた。USB接続されたLinuxマシンからの映像出力に対応している。",
+ "points": [
+  "iPhoneやiPadをMacのディスプレイにするアプリがアップデート",
+  "新たにUSB接続されたLinuxマシンからの映像表示をサポート",
+  "usbmuxdを介し、LinuxからiOSデバイスへの画面転送が可能に",
+  "実機テストではフルHD解像度で30fps程度の安定した表示を確認"
+ ],
+ "body": "iPhoneやiPadをMacのディスプレイとして活用できるようにするオープンソースのアプリ「OpenDisplay」が、新たにLinuxマシンからの映像表示をサポートしたと報じられている。このアプリは、Apple IDでの紐づけやサブスクリプションへの登録を必要とせず、手元のiOSデバイスを外部モニターとして利用できるのが特徴となっている。すでに公開されているバージョンでLinuxのベータサポートが開始されていたが、その後のアップデートにより、公式な機能としてLinux環境からの画面転送がさらに強化された形となる。\n\n最新のバージョンでは、Linux側の送信ツールであるod-senderを介し、usbmuxdを通してUSB接続されたiPhoneやiPadへLinuxのデスクトップ画面を送ることが可能になっている。開発者による検証では、Raspberry Pi 5と対応デバイスの組み合わせにおいて、USB接続で1980×1080解像度のデスクトップを30fps程度で安定して表示させることができたとされている。手元に余っているiPadやiPhoneを、Linuxマシンのサブディスプレイとして有効活用したいユーザーにとって、有力な選択肢になり得る機能として注目を集めている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261203-opendisplay-support-linux-usb-connect.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/07/OpenDisplay-for-mac-free-open-source-Sidecar-logo-icon.webp",
+ "published": "2026-12-03T10:24:41+00:00"
+}
