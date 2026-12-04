@@ -1,0 +1,20 @@
+{
+ "id": "b98d06160becd1c8",
+ "title_ja": "Apple製AIで編集した画像に不可視の透かし",
+ "summary_ja": "Apple Intelligenceのツールで画像を編集すると、SynthID技術による不可視のAIウォーターマークが付与されるようになった。写真アプリ上での確認はできないが、AIによる修正が施された画像であることが識別される。",
+ "points": [
+  "iOS 27.2などでAI編集した画像に透かしを追加",
+  "写真アプリの「情報」でAI編集の有無を確認可能",
+  "SynthID Detectorで透かしの詳細を確認できる",
+  "Image Playgroundで作成した画像にも対応"
+ ],
+ "body": "Appleは、OSの最新バージョンにおいて、SynthID技術を利用したAI画像の透かし機能の導入を進めていると報じられている。これにより、iPhoneやiPad、Macなどのデバイス上でApple Intelligenceの機能を使って画像を編集した際、画像に目に見えない透かしが追加される仕組みとなっている。対象となるのは、写真アプリに用意されている「クリーンアップ」「拡張」「リフレーム」といったツールを使用して編集を行った場合で、画像の表面に目に見える変化が表れることはない。\n\nこの透かしの存在は、写真アプリ内の「情報」セクションを開くことで確認できるラベル表示によって判別できるようになっている。さらに、専用のSynthID Detectorのウェブサイトへ画像をアップロードすることでも、透かしの有無を確認することが可能であるとされている。この機能は、AppleのImage Playgroundで作成された画像に対しても適用されるが、特定のOSバージョンより前に作成や編集が行われた画像については、対象のツールを用いて改めて編集作業を行わない限り、透かしは付与されない仕組みとなっている。\n\nなお、SynthIDによる検出機能は、提携している開発元のソフトウェアで作成または編集された画像でのみ機能するように設計されている。そのため、提携外のツールで処理された画像や、編集が加えられていない通常のiPhoneの写真などを検出サイトに送信した場合には、認証情報を検証できない旨のメッセージが表示されることになると伝えられている。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3306508/your-iphone-puts-invisible-ai-watermarks-on-your-photos-now-heres-how-to-see-them.html",
+ "lang": "en",
+ "region": "global",
+ "category": "AI",
+ "importance": 3,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3306508-0-43951600-1796413069-ios-camera-ai-tools.jpg?quality=50&strip=all",
+ "published": "2026-12-04T19:37:50+00:00"
+}
