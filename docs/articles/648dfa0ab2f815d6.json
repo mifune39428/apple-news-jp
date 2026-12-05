@@ -1,0 +1,19 @@
+{
+ "id": "648dfa0ab2f815d6",
+ "title_ja": "3D CADアプリ「Shapr3D」がタッチ操作に対応",
+ "summary_ja": "3D CADモデリングアプリのShapr3Dがアップデートを実施した。iPhoneやiPadにおいて、Apple Pencilを使わないタッチ操作のみでのモデリング作業を新たにサポートしている。",
+ "points": [
+  "3D CADアプリ「Shapr3D」が最新版でタッチ操作に対応",
+  "iPhone DuoやiPadでApple Pencilなしのモデリングが可能に",
+  "これまで制限されていた非対応端末でのデザイン作成が解禁"
+ ],
+ "body": "人気の3D CADモデリングアプリ「Shapr3D」の最新バージョンとなるv26.222がリリースされ、Apple Pencilを使用しないタッチ操作のみでのモデリング機能が新たにサポートされたことが明らかになっている。これによって、Apple Pencilをサポートしていない環境であったiPhone DuoやiPadなどでも、手軽に3Dデザインの作成や編集を行えるようになっている。\n\n同アプリはこれまで、高精度なモデリング作業を実現するという理由から、Apple Pencilが利用できない端末では本格的なモデリング機能を提供せず、閲覧用のビュワー機能のみに制限していた。しかし今回のアップデートにより、その方針が大きく転換されることとなった。特にiPhone Duoのユーザー層においてはApple Pencilの利用率が高くないといった背景から、指先のみでの操作でも直感的にデザイン制作ができる環境が整えられたとみられている。\n\n今回の仕様変更により、Apple Pencilを所有していないユーザーであっても、手元のiPhone DuoやiPadから直接オンボーディングを開始して本格的な3Dモデリング作業に移行できるようになっている。これまでハードウェアの制限によって同アプリでのデザイン制作を諦めていたユーザーにとって、より身近に本格的なCADモデリングを試せる絶好の機会となりそうだ。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261205-shapr3d-support-iphone-duo-touch.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "iPad",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/11/Shapr3D-CAD-for-iPhone-logo-icon.webp",
+ "published": "2026-12-04T22:20:23+00:00"
+}

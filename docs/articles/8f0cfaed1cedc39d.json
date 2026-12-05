@@ -1,0 +1,20 @@
+{
+ "id": "8f0cfaed1cedc39d",
+ "title_ja": "Apple Silicon向けバイナリ変換ツール「DAISY」公開",
+ "summary_ja": "Apple Silicon Macで動かなくなった32ビットMacアプリやWindowsアプリをAOT方式で実行できるバイナリトランスレーター「DAISY」がリリースされた。開発者は最新macOS上での互換性向上を狙っている。",
+ "points": [
+  "最新のmacOSで旧アプリを動かすDAISYが公開",
+  "Windowsや32-bitアプリを64-bitに変換",
+  "仮想環境を使わずAOT方式でコードを書き換える",
+  "開発途上の段階であり実用にはまだ至っていない"
+ ],
+ "body": "最新のmacOS環境では動作しなくなってしまった古い32-bit MacアプリやWindows向けアプリケーションを、Apple SiliconおよびIntel搭載のMacで再び起動できるようにすることを目指したバイナリトランスレーター「DAISY」が新たに公開された。開発を手掛けたのはNullMoth Systemsで、アプリケーションのソースコードとともにGitHub上で無償で公開されている。Appleが提供するRosetta 2が実行時にバイナリを変換するJIT方式を採用しているのに対し、DAISYは事前にコードを書き換えるAOT方式を採用している点が大きな特徴となっている。これにより、仮想環境やエミュレーターを使わず、Windowsのプログラムや古いMacアプリをネイティブの64-bit Macアプリへと変換することが可能とされている。\n\n利用方法はシンプルで、WindowsのゲームフォルダやインストーラーなどのファイルをDAISYのウィンドウにドラッグアンドドロップし、変換ボタンを実行するだけで、Macのアプリケーションフォルダに独自のアイコンを持ったアプリとしてインストールされる仕組みになっている。独自の互換ランタイムを備えており、ウィンドウ表示やサウンド、ファイル処理などをMac向けに置き換える。開発ロードマップによれば既存の互換レイヤー技術を使用しない方針で、大部分のコード作成にAIコーディングを活用しているとされているが、現時点ではUIが崩れたりエラーで変換に失敗するケースも多く報告されている。\n\nシステム要件はmacOS 12 Monterey以降となっており、Intel MacとApple Silicon Macの両方に対応している。ただし、公開されているアプリは開発者署名やAppleの公証を受けていないため、実際に利用する際にはセキュリティ設定を一時的に変更するなど自己責任での対応が必要となる。一部のタイトルでは変換の成功が報告されているものの、まだ検証段階の機能が多く、実用的なツールとして日常的に利用するには至っていないと報じられている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261205-daisy-convert-windows-and-32-bit-mac-app-to-apple-silicon.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/DAISY-logo-icon.webp",
+ "published": "2026-12-05T00:38:25+00:00"
+}
