@@ -1,0 +1,19 @@
+{
+ "id": "20faeda0d1bf32f0",
+ "title_ja": "OpenAI、ChatGPT Classicアプリを終了へ",
+ "summary_ja": "OpenAIは「ChatGPT Classic」アプリを2027年1月30日付で終了することを発表しました。ユーザーには最新のChatGPTアプリへの移行が案内されており、チャット履歴を引き継いでそのまま利用を続けることができます。",
+ "points": [
+  "ChatGPT Classicアプリが2027年1月30日に終了すると報じられている",
+  "新デスクトップアプリへの移行に伴い従来のMacアプリが改称されていた",
+  "OpenAIはChatGPTとWork機能を統合するテストの開始を予定している"
+ ],
+ "body": "OpenAIが提供しているChatGPT Classicアプリが、2027年1月30日をもって正式に終了すると報じられている。同アプリを使用しているユーザーに対して、間もなくサービスが終了することを知らせるメッセージが表示されており、最新機能を利用できる新しいデスクトップアプリへの移行が案内されている。移行後もチャット履歴は引き継がれる仕組みとなっている。\n\nOpenAIは数ヶ月前にChatGPT、Work、Codexを一つのインターフェースに統合した新しいデスクトップアプリを公開し、従来のアプリは「ChatGPT Classic」へと名称変更されていた。しかし、ネイティブのmacOSアプリからElectronベースに変更された点や、インターフェースが分かりにくいという指摘から物議を醸すことになった。その後、画面上部に切り替え用のトグルが追加されるなど、使いやすさを改善するアップデートが重ねられてきた一方で、Classicアプリは新しいモデルの機能に対応しきれず信頼性が低下していたとされる。\n\nこうしたデスクトップ環境の刷新に加え、OpenAIはチャット機能とWork機能を単一のインターフェースに統合するテストを数週間以内に小規模なユーザーグループを対象に開始すると案内している。この統合により、ファイルの取り込みやプラグインの活用などを一つの場所で行えるようになると説明されている。また、Codexについては引き続き独立した体験としてデスクトップアプリ内に維持されるほか、ChatGPTとCodexの利用枠が共通化される予定であると伝えられている。",
+ "source": "Daring Fireball",
+ "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app",
+ "lang": "en",
+ "region": "global",
+ "category": "AI",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?resize=1200,628",
+ "published": "2026-12-05T18:20:23+00:00"
+}
