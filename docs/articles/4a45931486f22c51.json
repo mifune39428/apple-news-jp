@@ -1,0 +1,20 @@
+{
+ "id": "4a45931486f22c51",
+ "title_ja": "UTM、iPhoneやiPad対応の画面共有アプリ「Marionette」発表",
+ "summary_ja": "UTM Projectは、オープンソースのVNCおよび画面共有アプリである「Marionette」を発表した。本アプリはiPhoneやiPad、iPhone Duoなどのデバイスに対応しており、現在はテストユーザーの募集が進められている。",
+ "points": [
+  "UTM開発元が画面共有アプリ「Marionette」を発表。",
+  "完全無料でオープンソース、iPhone Duo等に対応。",
+  "Apple独自の低遅延プロトコルやVNC接続に対応。",
+  "現在TestFlightでベータテストユーザーを募集中。"
+ ],
+ "body": "仮想化ソフトウェア「UTM」を手がけるUTM Projectが、iPhoneやiPad、iPhone Duoに対応するオープンソースのVNCおよび画面共有アプリ「Marionette」を発表した。完全無料で提供され、広告の表示やサブスクリプション、追加課金などの要素は一切含まれていない。ライセンスはGPLv3で開発が進められており、標準的なVNC機能に加えてApple独自の画面共有プロトコルを標準でサポートしているのが大きな特徴だ。\n\nMarionetteはMacに標準搭載されている画面共有サーバーとの連携を第一に設計されており、StandardモードやSRPによるセキュリティ保護に対応する。さらに、macOS Sonomaで追加された低遅延のHEVC 4:4:4を活用した高パフォーマンスモードを備え、Macの音声出力や最大2台までのRetinaディスプレイの映像転送が可能となっている。Apple独自の接続方式以外にもLibVNCClientによる一般的なVNC接続や、SFTPファイル転送に対応したSSHトンネル経由のリモートアクセスにも対応している。操作性においては、直感的なタッチ操作とMacライクなトラックパッド操作の両方をサポートし、各種キーボードやマウス、外部モニター接続、ファイルおよびクリップボードの共有といった幅広い機能が用意されている。\n\n動作に必要なシステム要件は、macOS 27 Golden GateまたはiOS/iPadOS 26以上とされている。なお、macOS 27.3 Golden Gate以降の環境ではタッチスクリーンモードの利用も可能だ。現在アプリはテスト段階にあり、開発者によってTestFlightを通じたベータテストユーザーの募集が行われている。フィードバックや不具合の報告はTestFlightアプリやGitHub上のリポジトリで受け付けており、正式リリースに向けた検証が進められている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261206-marionette-open-source-vnc-app.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "サービス・アプリ",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/Marionette-logo-icon.webp",
+ "published": "2026-12-06T12:12:58+00:00"
+}

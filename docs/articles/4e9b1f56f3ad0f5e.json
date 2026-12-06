@@ -1,0 +1,20 @@
+{
+ "id": "4e9b1f56f3ad0f5e",
+ "title_ja": "Mac上のWindows仮想環境で動くVisual Studio Pro 2026が割引販売中",
+ "summary_ja": "MicrosoftがMac向けVisual Studioの提供を終了したため、Mac開発者は仮想環境でWindows版を動かす必要がある。現在、Visual Studio Professional 2026の永久ライセンスが19.97ドルでセール中だ。Parallels DesktopなどでWindows 11を導入すればMac上でも利用できる。",
+ "points": [
+  "VS Pro 2026ライセンスが19.97ドルで提供中。",
+  "Macでは仮想マシン上のWindowsで動作可能。",
+  "開発効率を高める多様なツール群を搭載。",
+  "セール期間は太平洋時間12月6日夜まで。"
+ ],
+ "body": "マイクロソフトが提供するMac向けの統合開発環境であるVisual Studio for Macは2024年に提供が終了したため、現在フル機能の統合開発環境を利用するにはWindows環境が必須となっている。これに伴い、Mac環境で開発を行うエンジニアは、ParallelsなどのWindows仮想マシンを用意した上でライセンスを取得する必要が生じている。こうした中で、通常価格499.99ドルとされているMicrosoft Visual Studio Professional 2026の永続ライセンスが、サイバーウィークセールの一環として19.97ドルという大幅に割り引かれた価格で提供されている。\n\nこのライセンスを導入してWindows仮想マシン上で動作させることで、Mac開発者も各種開発機能を活用できるようになる。.NET MAUIを利用したクロスプラットフォーム対応のモバイルアプリやデスクトップアプリの構築をはじめ、Blazorを用いたC#によるウェブインターフェースの記述が可能となる。また、アプリを実行させたままコードの変更を即座に反映させるHot reload機能や、独自のコードベースのパターンを分析してコードを自動補完するIntelliCodeも備わっている。さらに、エディタ内で最新の変更履歴や変更者、テスト状態を確認できるCodeLensや、リポジトリを複製することなくチームメンバーとセッションを共有して共同作業が行えるLive Share機能など、効率的な開発を支援する機能群が揃っている。\n\n今回のセールで販売されているライセンスは、1台のデバイスで利用可能なシングルユーザー向けの製品となる。購入後は一回限りの支払いとなり、2026リリース向けのマイナーアップデートやセキュリティ修正が含まれている。数百ドル規模の費用がかかるライセンスを非常にお手頃な価格で導入できるこの機会は、太平洋時間の12月6日午後11時59分まで設定されている。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3305021/cyber-week-pricing-is-still-on-for-visual-studio-pro-2026-at-19-97-and-it-runs-in-parallels.html",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3305021-0-93298000-1796544065-Visual-Studio-Professional-2026.png",
+ "published": "2026-12-06T08:01:06+00:00"
+}
