@@ -1,0 +1,20 @@
+{
+ "id": "3928b15cb352296c",
+ "title_ja": "Apple Watch向け注目アプリ6選が登場、AI連携や会議メモ対応に",
+ "summary_ja": "今夏以降、Apple Watch向けに利便性を高める注目の6つのアプリが登場しています。AIアシスタントとの会話や会議ノートの記録、周囲とのつながりを維持する新たな機能が追加されており、Apple Watchのスマートな活用法がさらに広がっています。",
+ "points": [
+  "AnthropicのClaudeやMetaのMuseなど話題のAIアプリが追加。",
+  "OrangetheoryやGranolaなど運動・仕事向けアプリも拡充。",
+  "TelegramがWatchに復活しテキストや音声、動画表示に対応。",
+  "watchOS 27でのSiriアプリ追加や操作体系の変更も実施。"
+ ],
+ "body": "Apple Watch向けに話題のAIアプリや音声対応機能が相次いでリリースされている。AnthropicはAIアシスタント「Claude」の専用アプリを提供し、音声による会話や過去のチャットの再開、モデルの切り替え、話速調整などを腕元で行えるようにした。文字盤のコンプリケーションから素早く音声モードを呼び出すことも可能だ。また、MetaもパーソナルAIエージェント「Muse」を投入し、メッセージ送信や音声リクエスト、音声通話といった操作をiPhoneを取り出さず行える環境を整えている。さらに、会話を記録する「Granola」は、移動中のミーティングや打ち合わせの音声をタップ操作で記録し、iPhoneやコンピュータと同期する機能を提供している。\n\nフィットネスやメッセージングの分野でも利便性の向上が進んでいる。Orangetheoryの「OTconnect」サービスでは、旧型の専用アクセサリーを使わずにApple Watch単体で心拍数ゾーンや消費カロリー、Splat Pointsの追跡が可能になった。利用には一回限りの接続料金や対応OSが必要とされる。また、メッセージアプリの「Telegram」がApple Watch向けにネイティブアプリとして復活を果たし、テキストや音声メッセージのやり取りのほか、GIFや動画の再生、ステッカー送信、位置情報の共有にまで対応した。ログインはiPhoneのアプリでQRコードを読み取ることで完了する。\n\n純正機能やシステム面でも多様な進化が見られる。watchOS 27では専用のSiriアプリが導入され、iCloudを介して他のAppleデバイスと同期しながら過去の対話履歴の閲覧や会話の継続ができるとされている。画面表示においては、おすすめや直近で使用したアプリを強調する「Dynamic App Grid」が採用されたほか、App Switcherの仕様変更なども行われている。そのほか、iPhoneが近くになくても通信可能なWorkout Buddyや、オフラインで楽曲を聴き取って接続時に曲名を特定するMusic Recognitionなど、単体での使い勝手を高めるアップデートも含まれている。なお、Apple Watchは199ドルから購入可能とされている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches",
+ "lang": "en",
+ "region": "global",
+ "category": "Apple Watch・ウェアラブル",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/Granola-Apple-Watch.webp?w=1600",
+ "published": "2026-12-07T17:50:30+00:00"
+}
