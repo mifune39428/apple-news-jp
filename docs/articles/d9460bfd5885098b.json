@@ -1,0 +1,19 @@
+{
+ "id": "d9460bfd5885098b",
+ "title_ja": "iOSの根本的な再構築にフェデリギ氏が難色か",
+ "summary_ja": "Appleのソフトウェアエンジニアリング責任者であるクレイグ・フェデリギ氏が、iOSの根本的な再設計案に社内で反対していると報じられた。AIエージェントの台頭に対応してSiriの機能強化は進められているものの、大規模なOSの刷新は見送られる見通しである。",
+ "points": [
+  "AppleがAIエージェントへの対応を議論と報じられる",
+  "ソフトウェア部門責任者がiOSの全面刷新に難色を示す",
+  "SiriをAIエージェントのように機能させる計画はある"
+ ],
+ "body": "Apple社内で次世代の人工知能技術であるAIエージェントへの対応策について議論が交わされていると報じられている。Bloombergのマーク・ガーマン記者が自身のニュースレターで伝えたところによると、同社のソフトウェアエンジニアリングを統括するクレイグ・フェデリギ氏が、iOSの根本的な再構築というアイデアに対して内部で慎重な姿勢を示しているという。\n\nMetaのMuseやOpenAIのChatGPT DotsといったAIエージェントの台頭を受け、Appleは早ければ来年にもSiriをよりエージェントに近い形で機能させる計画を進めていると此前報じられていた。しかし今回の報道によれば、こうしたAI機能の強化に向けた動きはあるものの、OS自体の大規模な刷新までは予定されていないとみられている。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg",
+ "published": "2026-12-07T01:20:18+00:00"
+}

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T08:44:01.603072+09:00",
+ "updated_at": "2026-12-07T14:09:11.390352+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -31,50 +31,138 @@
  "count": 400,
  "detail_count": 298,
  "digest": {
-  "headline": "新型製品の発売やApp Store賞受賞の発表など直近のAppleニュースまとめ",
+  "headline": "新製品ラッシュと価格改定、AIやOSの動向",
   "points": [
    {
-    "text": "初代の発売以来となる「HomePod mini 2」が発表され、Siri AIアシスタントの搭載や音質の向上が図られている。",
+    "text": "初代以来となるHomePod mini 2が発表され、SiriのAI性能や音質が向上したほか、auがiPhone 17および17eの価格を改定した。",
     "ids": [
-     "41a1cca42f0a34e0"
-    ]
-   },
-   {
-    "text": "auがiPhone 17およびiPhone 17eの価格を改定し、iPhone 17の256GBモデルなどで一括価格が引き下げられた。",
-    "ids": [
+     "41a1cca42f0a34e0",
      "701bd87524cad9f4"
     ]
    },
    {
-    "text": "2026年のApp Store Awardsが発表され、iPhoneアプリ部門で(Not Boring) Camera、Mac部門でThings 3が受賞した。",
+    "text": "Apple製品の組み立てを担うFoxconnがサイバー攻撃を受けてデータ流出が発生し、未発表製品への影響が懸念されている。",
     "ids": [
-     "56048ee0c8d58d1d",
-     "f196f96c393f70a1"
+     "400208077acfd89f"
     ]
    },
    {
-    "text": "ティム・クックCEOがアリゾナ州のTSMC工場起工式に出席し、チップ供給の計画が進められている。",
+    "text": "Apple最大の機関投資家株主として知られたウォーレン・バフェット氏が96歳で死去し、TSMCのアリゾナ工場拡張工事起工式にはティム・クックCEOが出席した。",
     "ids": [
+     "50f14f03ece7a822",
      "5df507a8a559c07e",
      "9d31ae110ebbafa3"
     ]
    },
    {
-    "text": "Appleが2027年初頭に廉価版製品を多数投入する予定であるほか、iPhone 18の量産遅延やAIエージェント向けApp Storeの構想などが報じられている。",
+    "text": "Appleは2027年初頭に多数の廉価版製品を投入する予定と報じられており、iPhone 18はメモリ価格高騰や量産遅延の可能性が指摘されている。",
     "ids": [
      "851c2f48f85132f0",
      "f133f11cc901588e",
-     "82cfa794c95a75a7"
+     "49862552a277d8b0"
+    ]
+   },
+   {
+    "text": "開発者向けにベータテストが進むiOS 27.3のほか、次期OSのiOS 28の痕跡が確認されており、AIエージェント向けApp Storeの構想も報じられている。",
+    "ids": [
+     "144b5d81db64be44",
+     "2434dc6c28574460",
+     "de9e873ad9967df9"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-04T08:45:35.137974+09:00",
-  "generated_at": "2026-12-07T08:45:36.525055+09:00",
+  "from": "2026-12-04T14:09:42.090539+09:00",
+  "generated_at": "2026-12-07T14:10:29.008906+09:00",
   "article_count": 24,
-  "sig": "58bea97ec41f"
+  "sig": "f02b82966501"
  },
  "items": [
+  {
+   "id": "7eb65c5cda4408f8",
+   "url": "https://iphone-mania.jp/apple-609693",
+   "title_original": "Micronがモバイル向けNAND製造から撤退〜メモリ危機さらに悪化か",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/07/70146-147838-nandmemory1-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-07T05:05:25+00:00",
+   "title_ja": "Micron、モバイル向けNAND製造から事実上撤退",
+   "summary_ja": "MicronのCEOがモバイル向けNANDフラッシュの供給はほぼ終了したと発表した。iPhoneのストレージ供給に影響が出る可能性が指摘され、メモリ不足が懸念されている。業界関係者は代替サプライヤの確保や在庫調整を急ぐ見通しだ。",
+   "category": "ビジネス・業績",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "a6a32cb18a56ebad",
+   "url": "https://iphone-mania.jp/iwatch-609689",
+   "title_original": "Apple Watch SE 3とSeries 12、健康機能に3万円の差",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/07/7966bae78213db11914ad7af893f8431.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-07T03:25:58+00:00",
+   "title_ja": "Apple Watch SE3とSeries12、健康機能で約3万円差",
+   "summary_ja": "Apple WatchのSE第3世代とSeries 12を比較すると、睡眠記録や活動測定などの健康機能に差があり、Series 12は約3万円高価になる。Series 5からの買い替えを検討するユーザーは、必要な機能と予算を照らし合わせて選択する必要がある。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "435c5b0bcc668945",
+   "url": "https://iphone-mania.jp/iphone18-609688",
+   "title_original": "iPhone Duoを本日受け取り可能なApple Storeを調査【12/7】",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/10/24/iphone-duo-apple.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-07T02:19:17+00:00",
+   "title_ja": "本日受取可能なiPhone Duo取扱店をApple Storeで確認",
+   "summary_ja": "Appleオンラインストアで店舗受取を選択すると、本日受け取り可能なApple Storeが表示されるようになった。調査では、12月7日現在で対象店舗が確認でき、即日入手が可能となっている。",
+   "category": "iPhone",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "d9460bfd5885098b",
+   "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios",
+   "title_original": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/12/iOS-27-on-iPhones.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-07T01:20:18+00:00",
+   "title_ja": "iOSの根本的な再構築にフェデリギ氏が難色か",
+   "summary_ja": "Appleのソフトウェアエンジニアリング責任者であるクレイグ・フェデリギ氏が、iOSの根本的な再設計案に社内で反対していると報じられた。AIエージェントの台頭に対応してSiriの機能強化は進められているものの、大規模なOSの刷新は見送られる見通しである。",
+   "category": "ソフトウェア・OS",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "640df599bc90f0d6",
+   "url": "https://iphone-mania.jp/airtag-609684",
+   "title_original": "ぬいぐるみにAirTagを縫い込み寄付品の窃盗犯を逮捕へ〜米国の元教師",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/07/ba189a201c3ca382165fd57d464cec98.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-07T00:57:59+00:00",
+   "title_ja": "AirTagで寄付品の窃盗犯を特定、米国で逮捕者",
+   "summary_ja": "アメリカ・テキサス州にて、寄付したぬいぐるみの中にAirTagを忍ばせたことで、寄付品の盗難事件が解決につながった。位置情報を頼りに警察が追跡し、容疑者3人が拘束されて罪に問われている。Appleのトラッカーが犯罪摘発に役立った事例。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "b99e42a85ea37cac",
    "url": "https://applech2.com/archives/20261207-amazon-soundcore-black-friday-sale.html",
@@ -260,6 +348,22 @@
    "category": "iPhone",
    "importance": 3,
    "has_detail": true
+  },
+  {
+   "id": "63ddac7c72842d94",
+   "url": "https://appleinsider.com/articles/26/12/06/apple-tried-mushroom-fibers-to-make-a-leather-substitute-techwoven-replacement",
+   "title_original": "Apple tried mushroom fibers to make a leather-substitute TechWoven replacement",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70152-147865-56488-114750-Apples-FineWoven-Cases-xl-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-06T15:51:55+00:00",
+   "title_ja": "Apple、キノコ繊維で革代替素材の開発を試みる",
+   "summary_ja": "Appleは過去にFineWovenやTechWovenでiPhoneケース用の人工皮革を試みましたが期待に届きませんでした。現在はキノコ繊維を用いた新素材の実験を進めており、第三波のレザー代替素材として実用化を目指しています。",
+   "category": "噂・リーク",
+   "importance": 3
   },
   {
    "id": "198d8bdbbf440bed",
@@ -903,6 +1007,22 @@
    "has_detail": true
   },
   {
+   "id": "73bc6d4e94f9b14b",
+   "url": "https://www.macstories.net/club/macstories-weekly-issue-540",
+   "title_original": "MacStories Weekly: Issue 540",
+   "source": "MacStories",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.macstories.net/wp-content/themes/macstories4/images/ms-opengraph.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-05T16:22:12+00:00",
+   "title_ja": "MacStories Weekly第540号の配信内容",
+   "summary_ja": "MacStoriesの週刊ニュースレター最新号が配信されました。自作キーボードの構築やiPhoneを活用した旅行術のほか、Notionの代替ツールやローカルAIに関する情報が紹介されています。",
+   "category": "サービス・アプリ",
+   "importance": 2
+  },
+  {
    "id": "d41c214b5b031a2a",
    "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states",
    "title_original": "Apple Wallet Driver's Licenses Coming to These U.S. States",
@@ -917,6 +1037,23 @@
    "summary_ja": "米コネチカット州にて、来年からiPhoneやApple Watchのウォレットアプリに運転免許証などの身分証明書を追加可能になる。空港の保安検査場や対応店舗で提示できるようになり、デジタルIDの利用範囲が広がる。",
    "category": "サービス・アプリ",
    "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c7d5820a0b24951b",
+   "url": "https://www.cultofmac.com/deals/keeprix-streaming-downloader",
+   "title_original": "Price cut: Download streaming videos in 4K — and keep them forever!",
+   "source": "Cult of Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.cultofmac.com/wp-content/uploads/2026/05/Keeprix-streaming-downloader.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-05T15:35:58+00:00",
+   "title_ja": "ストリーミング動画を4Kで保存できるダウンローダー",
+   "summary_ja": "NetflixやYouTubeなどのストリーミング動画を4K画質でダウンロードし、手元に永続保存できるツール「Keeprix」の割引情報が紹介されています。好きな動画をいつでもオフラインで視聴可能です。",
+   "category": "サービス・アプリ",
+   "importance": 1,
    "has_detail": true
   },
   {
@@ -1626,7 +1763,8 @@
    "title_ja": "WhatsAppがiPhoneユーザーにiOSのアップデートを推奨",
    "summary_ja": "セキュリティ上の脅威が継続する中、WhatsAppはiPhoneユーザーに対し最新のiOSにアップデートするよう強く呼びかけている。先日TelegramのCEOも同様の注意喚起を行ったばかりである。",
    "category": "ソフトウェア・OS",
-   "importance": 3
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "b98d06160becd1c8",
@@ -2387,6 +2525,22 @@
    "summary_ja": "折りたたみ型iPhoneであるiPhone Duoの1カ月使用レビューが公開された。折りたたみ式iPadとしては優れている一方で、内外のディスプレイ仕様に関する Appleの判断によりiPhoneとしては欠点があると感じている。今後の改良に期待がかかる。",
    "category": "iPhone",
    "importance": 4
+  },
+  {
+   "id": "c851cf77e3f40f04",
+   "url": "https://appleinsider.com/articles/26/12/04/bbc-iplayer-finally-goes-4k",
+   "title_original": "BBC iPlayer finally goes 4K",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70133-147821-bbc_iplayer_finally_goes_4k-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-04T12:04:55+00:00",
+   "title_ja": "BBC iPlayerのApple TV向けアプリが4Kに対応",
+   "summary_ja": "Apple TV向けの「BBC iPlayer」アプリがアップデートされ、待望の4Kストリーミングに対応した。利用には2021年以降に発売されたApple TV 4Kが必要となる。",
+   "category": "サービス・アプリ",
+   "importance": 3
   },
   {
    "id": "293283621d373ddb",
@@ -6619,157 +6773,6 @@
    "title_ja": "中国の大型セールでiPhone 18 Pro Maxが首位を獲得",
    "summary_ja": "中国の大型セール「Double 11」期間中にスマホ市場全体が前年比17％減となる中、iPhoneは売れ筋上位10機種のうち6つを占めて首位を守った。最も売れたモデルはiPhone 18 Pro Maxであり、折りたたみのiPhone Duoも9位に入った。",
    "category": "iPhone",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "923f89f61d9cc7ca",
-   "url": "https://appleinsider.com/articles/26/11/18/adobe-black-friday-deals-slash-up-to-77-off-creative-cloud-pro-firefly-ai-tools",
-   "title_original": "Adobe Cyber Monday deals slash up to 77% off Creative Cloud Pro, Firefly AI tools",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/69647-146959-IMG_5425-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T09:10:36+00:00",
-   "title_ja": "Adobe Creative Cloud Proが最大77％オフ",
-   "summary_ja": "個人および学生向けのAdobe Creative Cloud ProとFireflyが、最大77％オフの割引価格で提供されている。20種類以上のアプリやAIツールをお得に利用できるチャンス。",
-   "category": "サービス・アプリ",
-   "importance": 2
-  },
-  {
-   "id": "cf3beb039de92cb7",
-   "url": "https://appleinsider.com/articles/26/11/28/amazon-extends-its-best-black-friday-apple-deals-into-cyber-monday",
-   "title_original": "Amazon extends its best Black Friday Apple deals into Cyber Monday",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70046-147639-apple-cyber-monday-deals-2026-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T09:04:51+00:00",
-   "title_ja": "米Amazon、サイバーマンデーでApple製品を最大800ドル引きで販売",
-   "summary_ja": "米Amazonがブラックフライデーに続き、サイバーマンデーでもApple製品の大型セールを継続しています。MacBook ProやiPad mini、AirPods Proなどの主要ハードウェアが大幅に値下げされており、最大800ドルの割引が適用される製品も登場しています。",
-   "category": "その他",
-   "importance": 2
-  },
-  {
-   "id": "a5c5ec16827cfaff",
-   "url": "https://gori.me/sale/peripheral-sale/173178",
-   "title_original": "僕が毎日使うMX Master 4が15％オフ。手首がつらい人向けのトラックボールは最大41％オフ",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2025/11/MX-Master-4-mini-review-04-800x534.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T08:20:10+00:00",
-   "title_ja": "ロジクールのMX Master 4やトラックボールがセールに",
-   "summary_ja": "Amazonのセールでロジクールのワイヤレスマウス「MX Master 4」が15％オフで販売されている。手首の負担を軽減するトラックボールマウスやキーボードなども割引対象となっている。",
-   "category": "Mac",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "f9623aa65b10c267",
-   "url": "https://iphone-mania.jp/apple-609291",
-   "title_original": "ユニバーサルクリップボードが使えない？Xで相次ぐ声と試せる対処法",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/28/universal-clipboard-iphone-mac.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T08:06:32+00:00",
-   "title_ja": "iPhoneとMac間の「ユニバーサルクリップボード」不具合がXで話題に",
-   "summary_ja": "iPhoneとMacの間でコピー＆ペーストが行える機能「ユニバーサルクリップボード」が利用できない現象が発生し、Xで話題を集めています。同様の症状に悩むユーザーから多くの投稿が寄せられており、解決に向けた試せる対処法も紹介されています。",
-   "category": "ソフトウェア・OS",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "3ff86e744ed77b0d",
-   "url": "https://applech2.com/archives/20261128-dustypad-turns-old-ipad-into-mac-macropad.html",
-   "title_original": "使わなくなったiOS 9以降の古いiPadにMacの操作やステータスウィジェットを表示できるMacアプリ「dustyPad」がリリース。",
-   "source": "AAPL Ch.",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://applech2.com/wp-content/uploads/2026/11/dustyPad-for-Mac-logo-icon.webp",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T08:00:58+00:00",
-   "title_ja": "古いiPadをMac用サブディスプレイ化するアプリ「dustyPad」登場",
-   "summary_ja": "iOS 9以降を搭載した古いiPadを活用できるMac用アプリ「dustyPad」がリリースされました。使わなくなったiPadにMacの操作パネルや各種ステータスウィジェットを表示させることが可能で、不要な端末の再利用に役立ちます。",
-   "category": "サービス・アプリ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "5d98ba6a1f4cfb94",
-   "url": "https://www.macworld.com/article/3297918/a-lifetime-windows-11-pro-license-is-9-97-through-cyber-monday.html",
-   "title_original": "A lifetime Windows 11 Pro license is $9.97 through Cyber Monday",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/11/3297918-0-10981800-1795852871-Windows-11-Pro-3.jpg?quality=50&strip=all",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T08:00:00+00:00",
-   "title_ja": "MacでのWindows利用に最適なWin 11 Proが約10ドルでセール中",
-   "summary_ja": "ParallelsやVMwareを用いてMac上でWindowsアプリを動作させているユーザー向けに、Windows 11 Proの永久ライセンスが9.97ドルで販売されています。サイバーマンデー期間中の限定価格となっており、安価に導入できる機会となっています。",
-   "category": "ソフトウェア・OS",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "130a3007682b14b4",
-   "url": "https://gori.me/iphone/173176",
-   "title_original": "iPhone Airは今買っていい。Air 2は2027年春の見込み、待って増えるのは超広角くらい",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2025/09/iPhone17-17Pro-Air-Hands-On-Review-90-800x533.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T07:30:11+00:00",
-   "title_ja": "iPhone Airは今買うべき？2027年登場と噂のAir 2との違いを整理",
-   "summary_ja": "現行のiPhone Airを今購入すべきか、2027年春と噂される次世代モデルを待つべきかの判断基準がまとめられている。現行機は薄さと軽さ、A19 Proを搭載する一方、超広角カメラの不在やバッテリー容量が弱点だ。次期モデルでの変更点は限定的とみられ、現在の価格やリセールバリューを考慮した購入検討が推奨される。",
-   "category": "iPhone",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "449a61435e982b03",
-   "url": "https://gori.me/ipad/ipadair/173174",
-   "title_original": "iPad Air（M4）は今買っていい。次は2027年有機ELでも60Hz、待っても安くならない",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2026/11/1795843631093-Amazon-Black-Friday-Sale-Items-2026-07-800x534.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T05:45:15+00:00",
-   "title_ja": "M4 iPad Airは買い時か。2027年の有機ELモデル待望論とセール状況を比較",
-   "summary_ja": "M4搭載の11インチiPad Airがセールで1.3万円引きとなっている。2027年前半には有機ELディスプレイを搭載した次期モデルの噂があるものの、リフレッシュレートは60Hzに留まり価格低下も期待しづらい。価格や現在の在庫状況を踏まえ、今購入すべき人と次期モデルを待つべき人の基準が整理されている。",
-   "category": "iPad",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "ba5382c07894fe33",
-   "url": "https://iphone-mania.jp/airpods-609292",
-   "title_original": "HomePod mini 2の(PRODUCT)REDが店頭に登場〜発売間近か",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/11/28/HomePod-mini-red_4.png",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-11-28T05:30:16+00:00",
-   "title_ja": "HomePod mini 2の(PRODUCT)REDモデルが店頭で目撃。近く発売か",
-   "summary_ja": "2026年12月1日に発売されると噂されているHomePod mini 2の(PRODUCT)REDモデルが、海外のApple Store店頭に展示されていることがRedditで報告された。新色の追加により、近々の正式発表や発売が行われる可能性が高まっている。",
-   "category": "噂・リーク",
    "importance": 3,
    "has_detail": true
   }
