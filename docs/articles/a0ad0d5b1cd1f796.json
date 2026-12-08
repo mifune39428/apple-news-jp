@@ -1,0 +1,19 @@
+{
+ "id": "a0ad0d5b1cd1f796",
+ "title_ja": "Apple、開発者向けにmacOSやiOSのRC版を公開",
+ "summary_ja": "Appleは開発者向けに「macOS 27.3 Golden Gate」および「iOS/iPadOS 27.3」のRC版を公開しました。正式リリースに向けた最終段階のテストが進められており、まもなく一般向けに配信される見通しです。",
+ "points": [
+  "Appleが開発者向けに各OSのRC版を公開",
+  "macOS 27.3等で新機能やAPIの追加を予定",
+  "正式版は通常スケジュールなら来週前半にも配信か"
+ ],
+ "body": "Appleは現地時間2026年12月7日、開発者向けに各種OSのリリース候補版となるRC版を公開した。今回対象となったのは、macOS 27.3 Golden Gateをはじめ、iOS 27.3、iPadOS 27.3、visionOS 27.3、tvOS 27.3、watchOS 27.3などとなっている。各OSのビルド番号もそれぞれ確認されており、正式リリースに向けた最終段階に入った形だ。\n\n次期macOS 27.3などではいくつかの新機能や仕様変更が予定されていると報じられている。例えば、ノッチ非搭載のMacBook Proなどでもアプリからライブアクティビティの受信が可能になるとされている。また、自立型AIエージェントから個人情報を保護するため、従来のフルディスクアクセス権とは別に、デバイス制御とデータアクセスの2つのAPIが新たに追加される見通しだ。これにより、ユーザーは必要に応じてAIエージェントに権限を個別に与えることができるようになると伝えられている。\n\n現時点において、macOS 27.3やiOS/iPadOS 27.3などの正式なリリース日は明らかにされていない。しかしながら、これまでの通常のリリーススケジュールを踏まえると、早ければ来週前半にも正式版が一般ユーザー向けに配信されるのではないかと見られている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261208-macos-27-3-golden-gate-rc.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/09/macOS-27-Golden-Gate-logo-icon.webp",
+ "published": "2026-12-07T22:30:38+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "5d5729891efdcd77",
+ "title_ja": "理想のApple Watch文字盤を作成するツール",
+ "summary_ja": "Apple Watchのカスタム文字盤アプリを自分で開発する試みについて紹介している。理想の文字盤を実現するために作られた独自のツールに関する内容となっている。",
+ "points": [
+  "Apple Watchのカスタム文字盤作成アプリが公開",
+  "AI支援コーディングを活用して開発された",
+  "文字盤共有ファイルの逆the-reverseに成功",
+  "無料のウェブアプリとして利用可能"
+ ],
+ "body": "海外メディアのSix Colorsにおいて、ハリー・マクラッケン氏が独自に開発したApple Watchのカスタム文字盤作成アプリについて報じられている。同氏は理想の文字盤アプリを作ることは可能かという疑問を抱き、AI支援コーディングの技術を活用することで、思い描いたアプリを実現させたとされる。\n\n「Mooseface」と名付けられたこのツールは、パソコンやタブレット、スマートフォンのブラウザ上で動作する無料のウェブアプリとして提供されている。開発の過程では、Apple Watchの文字盤共有ファイル形式の逆解析が行われたという。アプローチ自体には制限があるものの、このような仕組みを実現できたこと自体が驚きであると伝えられている。",
+ "source": "Six Colors",
+ "url": "https://sixcolors.com/link/2026/12/mooseface-apple-watch-face-generator",
+ "lang": "en",
+ "region": "global",
+ "category": "Apple Watch・ウェアラブル",
+ "importance": 2,
+ "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png",
+ "published": "2026-12-08T04:21:31+00:00"
+}

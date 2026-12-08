@@ -1,0 +1,20 @@
+{
+ "id": "b6034534b268857d",
+ "title_ja": "FF14 Mac版がmacOS 27でサポート開始",
+ "summary_ja": "スクウェア・エニックスが「ファイナルファンタジーXIV Mac版」のmacOS 27でのサポートを開始した。次期OSでのRosetta終了を見据え、今後はネイティブ動作に向けたアップデートを計画している。",
+ "points": [
+  "スクウェア・エニックスがmacOS 27 Golden GateでFF14 Mac版のサポートを開始",
+  "次期macOS 28でのRosetta終了に向け、Rosetta非依存のアップデートを計画中",
+  "macOS 14 Sonomaのサポートは2027年2月18日で終了する予定",
+  "macOS 27環境ではDirectInput方式のゲームパッドが動作しない場合がある"
+ ],
+ "body": "スクウェア・エニックスは、macOS 27.2 Golden Gateにおける「ファイナルファンタジーXIV Mac版」の動作検証を完了し、同OSでのサポートを開始したと発表した。これに伴い、これまで非公式ながら使用できていたDirectInput方式のゲームパッドについて、macOS 27環境下では動作しないケースが確認されているため、該当するコントローラーを使用しているユーザーは注意が必要となる。また、macOS 14 Sonomaにおけるサポートは、2027年2月18日をもって終了する予定となっている。\n\nファイナルファンタジーXIV Mac版は、CodeWeaversのWindows互換レイヤーであるCrossOver for Macを利用し、Windows版をApple Silicon搭載Mac上で動作させる仕組みをとってきた。しかし、Appleが次期リリースを計画しているmacOS 28では、Intel Macアプリを動作させるバイナリトランスレーターであるRosettaのサポートが終了すると報じられている。これを受けてスクウェア・エニックスでは、今後Rosettaを利用せずに動作する形へ向けたアップデートを計画しているとされており、次期OS環境でも引き続きゲームがプレイできるよう準備が進められているようだ。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261208-final-fantasy-xiv-online-support-macos-27-golden-gate.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2019/07/FINAL-FANTASY-XIV-ONLINE-CrossOver-logo-icon.jpg",
+ "published": "2026-12-07T23:24:12+00:00"
+}
