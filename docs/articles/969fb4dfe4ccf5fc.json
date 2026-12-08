@@ -1,0 +1,20 @@
+{
+ "id": "969fb4dfe4ccf5fc",
+ "title_ja": "Apple、セルフ修理プログラムの対象にMac周辺機器などを追加",
+ "summary_ja": "Appleがセルフサービス・リペア・ストアの提供パーツとツールを拡充した。Magic KeyboardやMagic TrackpadなどのMac向け周辺機器に加え、各種iPad miniやMacBook Proの修理用パーツが新たに提供開始されている。",
+ "points": [
+  "セルフサービス修理ストアにアクセサリ部門が新登場",
+  "Magic Keyboard等のバッテリー交換が可能に",
+  "A20 iPad miniや新型MacBook Proも対象に追加",
+  "AirPods Maxの掲載は一時的で後に削除された"
+ ],
+ "body": "アップルは公式のセルフサービス修理ストアをアップデートし、これまで対象外となっていたアクセサリ製品などの部品や工具の提供を開始した。新たに開設されたアクセサリ部門では、Magic KeyboardやMagic Mouse、Magic Trackpadといった周辺機器の交換用バッテリーが購入可能となった。これに伴い、作業に必要な接着剤用ローラーや専用の修理ツールキットなども購入またはレンタルできるようになっている。周辺機器の自己修理に対応したことは、これまで製品のアクセサリ類を自分で修理する手段を提供してこなかった同社の対応として大きな変化となる。今回の刷新では周辺機器のほかにも、A20プロセッサを搭載したiPad miniや、新しいプロ向けディスプレイを搭載した14インチおよび16インチのMacBook Pro、さらにM6チップを搭載したエントリー向けの14型MacBook Proが対象機種として新たに追加された。iPad miniではバッテリーやディスプレイ、外部充電ポート、各種カメラなどの部品がユーザーや独立系修理業者向けに提供される。また、新しいディスプレイを搭載したMacBook Proの修理では、部品の購入に加えて、古いディスプレイを返却することで適用されるクレジットの仕組みも用意されている。なお、一時的にAirPods Maxが修理対象として掲載されたものの、まもなく削除されたという動きもあった。ユーザーはこれまで通り、公式の修理マニュアルを参照しながら、各コンポーネントの交換手順を確認できる仕組みとなっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more",
+ "lang": "en",
+ "region": "global",
+ "category": "その他",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macbookpro-repair.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-08T15:44:25+00:00"
+}
