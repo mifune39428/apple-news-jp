@@ -1,0 +1,20 @@
+{
+ "id": "a1adeacb85648c02",
+ "title_ja": "iPhoneからMacを操作する無料アプリ「Marionette」",
+ "summary_ja": "仮想化アプリの開発陣が、iPhoneやiPadからMacを遠隔操作できる「Marionette」を発表した。広告やアプリ内課金のない完全無料で提供され、iPhone Duoにも対応している。現在TestFlightで配布中。",
+ "points": [
+  "Macなどを遠隔操作する無料の「Marionette」が登場",
+  "広告やサブスクなし、ソースコードはGitHubで公開",
+  "Appleの画面共有サーバーやVNC接続に対応",
+  "現在はTestFlightで配布中、App Storeも予定"
+ ],
+ "body": "Mac上でWindowsやLinuxなどを動かす開発チームが、iPhoneやiPadからMacを遠隔操作できる新しいアプリ「Marionette」を公開したと報じられている。このアプリは完全無料で提供され、広告やサブスクリプション、アプリ内課金などの要素は一切含まれていないのが特徴となっている。ソースコードはGitHub上で一般に公開されており、オープンソースのプロジェクトとして開発が進められている。\n\n機能面では、Macに標準搭載されている「画面共有」サーバーを第一のターゲットとして想定して設計されており、Apple独自のプロトコルやHigh Performanceモードへの対応をうたっている。また、一般的なVNCサーバーへの接続にも対応しており、LibVNCClientを利用して高画質な接続を実現している。画質は用途に応じて切り替えることが可能となっており、モダンなリモートデスクトップ環境を手元の端末で手軽に構築できる仕組みだ。\n\n開発の背景には、既存の優れたリモートデスクトップアプリが高価であったり、無料版では機能が不足していたりするという課題があったとされる。配布は執筆時点でベータテスト向けのTestFlightを通じて行われており、将来的にはApp Storeでの配信も予定されていると伝えられている。有料の定番アプリと比較すると機能や洗練度で及ばない部分があると指摘されているものの、費用をかけずに利用できる新たな選択肢として注目を集めている。",
+ "source": "gori.me",
+ "url": "https://gori.me/apps/iphone-app-news/173636",
+ "lang": "ja",
+ "region": "jp",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://gori.me/uploads/2026/12/1796763784253-Marionette-app-for-duo-and-other-iphones-800x500.jpg",
+ "published": "2026-12-08T22:50:08+00:00"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "442e8e25d3792c00",
+ "title_ja": "iOS 27.3 RCでAIアプリ連携のフラグが有効に",
+ "summary_ja": "Apple HomeViewにおいて、ChatGPTやClaudeなどの音声対話型AIアプリが利用できるようになる可能性が出てきた。iOS 27.3のリリース候補版で関連する機能フラグが確認されている。なお、日本での発売日や価格は現時点で未発表となっている。",
+ "points": [
+  "iOS 27.3 RCでAIアプリのフラグが有効化",
+  "HomeViewでChatGPTやClaude対応の可能性",
+  "車載のCarPlayと同様の仕組みを採用と報じられる"
+ ],
+ "body": "AppleのホームハブデバイスであるHomeViewにおいて、ChatGPTやClaudeをはじめとする音声会話型AIアプリが利用できるようになると報じられている。これは、配信されたiOS 27.3のリリース候補版（RC）のコード内において、音声会話型アプリに関する機能フラグが有効になっていることが確認されたためである。HomeViewのソフトウェアが27.3にアップデートされた際に、これらのAIアプリが利用可能になるとみられている。\n\nHomeViewはCarPlayと近い仕組みを採用しており、すでにCarPlay向けに最適化されている音声や動画のアプリに対応している。CarPlayにおけるAIチャットボットの対応はすでに始まっており、ClaudeやChatGPTのほか、Gemini、Grok、Perplexity、Copilotなどが車内で利用できるようになっている。HomeViewにおいても同様にこれらのアプリが使えるようになると予想されているが、CarPlayと同様にウェイクワードでの起動には対応せず、手動でアプリを開いて話しかける形式になると伝えられている。\n\nこの機能を利用するためには、iOS 27.3を搭載したiPhoneと、同バージョンのソフトウェアが適用されたHomeViewの両方が必要となる。HomeViewは11月に海外の一部の国と地域で発売されているが、日本での発売時期や価格は発表されていない。そのため、今回の仕様変更は直接的には対象国のユーザー向けのものではあるものの、将来的に日本で発売された際の手がかりになるとされている。",
+ "source": "gori.me",
+ "url": "https://gori.me/ios/ios-news/173625",
+ "lang": "ja",
+ "region": "jp",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://gori.me/uploads/2026/12/1796718294767-HomeView-with-Claude-image-800x640.jpeg",
+ "published": "2026-12-08T21:55:42+00:00"
+}

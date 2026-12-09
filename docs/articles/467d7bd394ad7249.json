@@ -1,0 +1,19 @@
+{
+ "id": "467d7bd394ad7249",
+ "title_ja": "Stream Deck v8.0リリース、AIエージェント統合",
+ "summary_ja": "Elgatoがカスタムキーデバイス向けツール「Stream Deck v8.0」をリリースした。MCP統合により、ClaudeやChatGPTなどのAIエージェントがアクションボタンを作成できるようになる。",
+ "points": [
+  "ElgatoがStream Deck用アプリのv8.0をリリース",
+  "AIエージェントによるキーの自動セットアップに対応",
+  "MCPサーバー統合により主要なAIツールをネイティブサポート"
+ ],
+ "body": "Elgatoを展開するCORSAIRは、カスタムキーデバイス向けの最新設定アプリ「Stream Deck v8.0」をMacおよびWindows向けにリリースしたと発表している。今回のメジャーアップデートでは、アイデア機能やAIエージェントのサポートが新たに追加され、デバイスのセットアップ方法が大きく進化していることが伝えられている。\n\n新機能のアイデア機能を利用すると、ユーザーは自然言語で設定したいアクションを検索できるようになり、必要なプラグインのインストールやキーへの割り当てがスムーズに行えるようになるという。また、これまで別途インストールが必要だったMCPサーバーがアプリ本体に統合され、AIアプリと接続するためのグラフィカルなインターフェイスも実装されたと報じられている。\n\nこれにより、Claude Desktop、ChatGPT、Grok Build、Visual Studio Codeなど、数々の主要なAIエージェントがネイティブサポートされることになった。前バージョンまではAIエージェントが特定のアクションを実行するのみだったが、今回のアップデートではセットアップや管理そのものまで行えるようになったとされている。そのほか、両プラットフォームにおける複数の不具合修正やパフォーマンス改善も含まれているとのことだ。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261209-stream-deck-support-key-setup-with-your-ai-agent.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "その他",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2025/06/Elgato-Stream-Deck-Neo-Black-logo-icon.webp",
+ "published": "2026-12-09T01:33:38+00:00"
+}

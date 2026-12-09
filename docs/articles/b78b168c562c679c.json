@@ -1,0 +1,19 @@
+{
+ "id": "b78b168c562c679c",
+ "title_ja": "iPhoneからMacのAIを操作するアプリRexが登場",
+ "summary_ja": "iPhoneからMac上のAIエージェントを遠隔操作できるターミナルアプリ「Rex」がリリースされた。開発者は人気ターミナルアプリ「Ghostty」を手がけた人物で、Ghostty自体は非営利団体へ移管されオープンソースとして今後も開発が継続される。",
+ "points": [
+  "iPhoneからMacのAIエージェントを操作するRexが公開",
+  "高速描画エンジンを採用し豊富なOS機能に対応",
+  "Ghosttyの権利は非営利団体に移管され開発は継続"
+ ],
+ "body": "VagrantやGhosttyを手がけた開発者によって、iPhoneからMac上のAIエージェントを遠隔操作できる新しいリモートターミナルアプリ「Rex」がリリースされた。このアプリは、一般的なリモートデスクトップとは異なり、ターミナルの内容のみをMacからiPhoneへ転送することでスムーズな操作を実現するように設計されている。描画にはGhosttyのエンジンが採用されており、高速なパフォーマンスを発揮するほか、独自のプロトコルやSSH、Tailscaleによるセキュアな接続をサポートしている。また、QRコードによるペアリングやHandoff、Quick Lookなど、Apple製OSのネイティブ機能も多数組み込まれている。\n\n利用にあたってはMacやWindows、Linuxなどの環境にサーバー側のセットアップが必要となるが、Mac版はアプリのインストールと一体化しているなど手軽に導入できるようになっている。対応環境はmacOS 15以降のMacや、iOS 26以降のiPhoneおよびiPadなどで、公式サイトやApp Storeから無料で入手可能となっている。アカウント登録やトラッキングは一切行われない仕様で、Windows版も今後のリリースが予定されているなど、マルチプラットフォームでの展開が進められている。\n\n一方、広く利用されているターミナルアプリ「Ghostty」に関しては、開発者の新会社設立に伴い、すべての権利が非営利団体であるHack Clubへと移管されたと報じられている。これにより、Ghosttyは今後もオープンソースとして持続可能な開発が続けられる体制が整えられ、ユーザーはこれまで通り安心して利用を継続できると伝えられている。新会社による初のプロダクトであるRexの登場とあわせて、今後の開発動向に注目が集まっている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261209-rex-magical-modern-terminal-for-mac-and-iphone.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/Rex-magical-modern-terminal-logo-icon.webp",
+ "published": "2026-12-08T22:44:20+00:00"
+}
