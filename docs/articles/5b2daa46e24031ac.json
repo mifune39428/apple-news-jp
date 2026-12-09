@@ -1,0 +1,20 @@
+{
+ "id": "5b2daa46e24031ac",
+ "title_ja": "YouTubeがiPhoneやVision Proで撮影した3D動画に対応",
+ "summary_ja": "GoogleがYouTubeの動画サポートをアップデートし、iPhoneやApple Vision Proで撮影された3D動画への対応を開始した。これにより、対応機器でキャプチャした立体的な動画コンテンツをプラットフォーム上で共有および視聴できるようになった。",
+ "points": [
+  "YouTubeがiPhoneやVision Proの3D動画に対応",
+  "Multi-View HEVCフォーマットをサポート",
+  "映画館のような立体視を長方形のフレームで表示",
+  "対応デバイスや環境によって再生結果が異なる場合がある"
+ ],
+ "body": "YouTubeが動画のサポートを更新し、iPhoneやApple Vision Proなどで撮影された3D動画への対応を開始したことが明らかになった。Googleが更新したサポートページにおいて、3Dや空間動画向けにMulti-View HEVCフォーマットのサポートが確認されており、iPhoneやApple Vision Proで録画された空間動画が明示的に対応フォーマットとしてリストアップされている。これによって、一部の編集ツールもこのフォーマットをサポートすることになる。従来のYouTubeにおける3D動画の再生には、サイドバイサイドやトップボトムといったステレオレイアウトが必要とされていた。\n\n今回サポートされた動画は360度動画ではなく、周囲を囲むような没入型環境ではなく長方形のビデオフレーム内に表示される立体視3Dであると指摘されている。言い換えれば、映画館で見る3Dや、Android XR、Meta Quest、Apple Vision ProなどのXRプラットフォームで展開されてきたものと同等の形式となっている。これらのプラットフォームではすでに従来のフォーマットを通じて3D動画に対応していたが、今回の更新により新しい方式が利用可能になった。\n\nただし、デバイスのサポート状況によっては再生結果が異なる場合がある。Googleのページには互換性が明確に記載されておらず、一部の環境ではデスクトップサイトで2Dバージョンとして表示され、3Dに切り替えるオプションが表示されないというユーザーの声もある。Googleは、対応するXRヘッドセットであればステレオ3Dで動画が再生されるとしており、Android XRやMeta Quest、そして数ヶ月前にリリースされた純正アプリを通じたApple Vision Proなどが想定されているとみられる。今後の対応デバイスの拡充や詳細な仕様の判明が注目されるところである。",
+ "source": "9to5Mac",
+ "url": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-vision-pro.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-09T16:30:50+00:00"
+}
