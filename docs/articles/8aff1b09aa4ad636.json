@@ -1,0 +1,20 @@
+{
+ "id": "8aff1b09aa4ad636",
+ "title_ja": "iPhone管理ツール「iMazing」が新たにAndroidをサポート",
+ "summary_ja": "スイスのDigiDNAが提供するiPhoneおよびiPad向けのデバイス管理ツール「iMazing for macOS & Windows」が、新たにAndroid端末のサポートを開始しました。これまでApple製品向けに提供されていた機能が、Androidデバイスでも活用できるようになります。",
+ "points": [
+  "iPhone管理ツールiMazingが最新のv3.7でAndroidをサポート",
+  "MacやPCの同一インターフェイスでiPhoneとAndroidを一元管理",
+  "USB接続により多彩なデータのバックアップや移行作業に対応",
+  "制限付きの無料トライアル版も公式サイトで提供されている"
+ ],
+ "body": "スイスのDigiDNA SARLは、MacおよびWindows向けの人気デバイス管理ツール「iMazing」の最新バージョンとなる「iMazing v3.7」をリリースした。今回のアップデートにおける最大のトピックは、これまでiPhoneやiPad、iPod向けに提供されてきた強力な管理機能をAndroidデバイスでも利用できるようになった点である。これにより、ユーザーは同一のホストコンピュータ上で、iOSデバイスとAndroidデバイスをシームレスに扱えるようになる。\n\n新バージョンでは、メッセージやWhatsAppのチャット履歴、写真、ファイル、アプリの管理をはじめ、連絡先やカレンダー、通話履歴、ボイスメールの閲覧や書き出しといった機能がAndroidにも拡張された。さらに、AndroidアプリのパッケージファイルやSDカード内のデータにも幅広く対応しており、パワーユーザー向けのツールも多数含まれている。現時点でのAndroidデバイスとの接続方法はUSB接続のみとなっており、iOSデバイスで利用できるWi-Fi経由の管理には対応していない。\n\nシステム要件は、macOS 10.12 Sierra以降を搭載したMac、またはWindows 7以降のPCとなっており、Android側はバージョン5以降が対象となる。ライセンス価格は管理するデバイスの台数に応じて年間29.99ドルまたは39.99ドルに設定されているが、データ数に制限がある無料のトライアル版も用意されている。アカウントの作成不要で公式サイトからダウンロードして試すことが可能となっているため、iPhoneとAndroidの両方を使用しているユーザーにとって便利な選択肢になりそうだ。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261210-imazing-support-android.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2026/08/iMazing-for-Mac-logo-icon.webp",
+ "published": "2026-12-10T06:20:20+00:00"
+}

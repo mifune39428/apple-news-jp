@@ -1,0 +1,20 @@
+{
+ "id": "3e9a29ba05e8a4f1",
+ "title_ja": "Nothing Phone (3)がQuick Share経由のAirDropに対応",
+ "summary_ja": "Nothingのスマートフォン「Phone (3)」が、12月9日からのアップデートによりQuick Share経由でのAirDrop機能に対応しました。これにより、Android端末からiPhoneへ写真などを直接転送する際の手間が大幅に削減されます。異機種間でのファイル共有がより便利になります。",
+ "points": [
+  "Nothing Phone (3)がAirDropによるファイル送受信に対応",
+  "12月9日からのシステムアップデートで順次機能を追加",
+  "現時点で対応するのはPhone (3)のみで他機種は対象外",
+  "iPhone側は追加アプリ不要で10分間の公開設定を利用"
+ ],
+ "body": "ナシングのスマートフォンであるPhone (3)が、一連のシステムアップデートにより追加アプリなしでアップルのAirDrop機能に対応したと報じられている。この機能追加は12月9日より順次配信されており、設定メニューのシステムアップデートから適用できる。本体を買い替えることなくiPhoneとの間で直接データのやり取りが可能になったが、現時点で対応しているのはPhone (3)のみとされている。従来モデルのPhone (2)などは今回の対象外であり、今後の対応については言及されていない。データの送受信を行う際は、受け取る側が事前に検出可能な状態にしておく必要があり、iPhone側ではAirDropの公開設定を10分間に設定して待機する仕組みとなっている。Googleなどが進める同様のAndroid端末との連携機能とは一部手順が異なり、ナシング独自の更新によって実現した形となる。対応していない旧モデルやその他のAndroid端末と写真などをやり取りする場合は、これまで通りクラウドを介したQRコードによる共有方法を検討する必要があるとされている。",
+ "source": "iPhone Mania",
+ "url": "https://iphone-mania.jp/apple-609880",
+ "lang": "ja",
+ "region": "jp",
+ "category": "iPhone",
+ "importance": 2,
+ "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/10/NothingPhone3-1.jpg.webp",
+ "published": "2026-12-10T05:38:56+00:00"
+}
