@@ -1,0 +1,20 @@
+{
+ "id": "687e0a8e1b2dbf86",
+ "title_ja": "Safari Technology Preview 258 がリリース、バグ修正と性能向上",
+ "summary_ja": "Safari Technology Previewの最新バージョン258が本日配信された。アクセシビリティ、アニメーション、CSS、Canvas、HTML、JavaScript、WebGPU、WebRTC など多数の領域でバグ修正とパフォーマンス向上が行われ、次期Safariへの実装を見据えた実験的ブラウザとしての機能が強化された。",
+ "points": [
+  "Safari Technology Preview 258がリリースされた",
+  "多岐にわたる分野のバグ修正やパフォーマンス改善が含まれる",
+  "macOS TahoeおよびmacOS Golden Gateに対応する",
+  "既存のSafariと並行してインストールおよび実行が可能"
+ ],
+ "body": "Appleは、将来のSafariに導入される新機能をテストするための実験的ブラウザ「Safari Technology Preview」の最新バージョンとなる、バージョン258をリリースした。今回のアップデートでは、アクセシビリティ、アニメーション、CSS、Canvas、フォーム、HTML、JavaScript、メディア、ネットワーキング、パフォーマンス、レンダリング、SVG、セキュリティ、ストレージ、Web API、Web拡張、インスペクタ、WebAssembly、WebDriver、WebGPU、WebRTCなど、非常に幅広い分野にわたるバグ修正と各種のアップデートが含まれており、ブラウザ全体の安定性や性能向上が図られている。\n\n現在の最新ビルドは、新しいバージョンのmacOSであるmacOS TahoeおよびmacOS Golden Gateを搭載したマシンに対応している。すでに公式ウェブサイトからブラウザをダウンロードしているユーザーであれば、システム設定（またはシステム環境設定）内のソフトウェアアップデート機能を通じて入手することが可能となっている。完全なリリースノートの詳細は、専用の公式サイトにて公開されている。\n\nこの実験的ブラウザは、開発プロセスにおいて開発者や一般ユーザーからのフィードバックを収集することを主な目的として提供されている。通常のSafariブラウザと並行して動作させることが可能であり、開発者向けに設計されてはいるものの、利用にあたって有料の開発者アカウントなどは必要とせず、誰でも無料でダウンロードして試すことができる仕様となっている。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 4,
+ "image": "https://images.macrumors.com/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
+ "published": "2026-12-10T23:41:05+00:00"
+}
