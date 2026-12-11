@@ -1,0 +1,20 @@
+{
+ "id": "263f24e89eeeb76f",
+ "title_ja": "ARM版Windows PCでmacOSが動作か、Hackintosh再始動の兆し",
+ "summary_ja": "Apple Silicon移行により衰退していたHackintoshコミュニティに新たな動きが見られた。Snapdragon X Eliteを搭載したLenovo製PC上で、macOSがネイティブ動作する様子がXに投稿された。GPUアクセラレーションやワイヤレス接続、タッチスクリーンも動作すると主張されている。",
+ "points": [
+  "Snapdragon X Elite搭載PCでmacOSが動作",
+  "仮想環境を使わずベアメタルでネイティブ起動",
+  "GPUアクセラレーションやWi-Fi等も稼働",
+  "IntelからAppleシリコン移行で廃れていた"
+ ],
+ "body": "AppleがMacに独自開発のMシリーズチップを導入したことで、市販のPCパーツにmacOSを組み込む「ハッキントッシュ」のコミュニティは大きな打撃を受けた。しかし、一部の愛好家たちはあきらめておらず、現在のmacOSのバージョンを用いた新たな検証によって開発が進展していることが報じられている。\n\nSNS上で公開された情報によると、QualcommのSnapdragon X Eliteチップを搭載したレノボのノートPCにおいて、仮想環境やLinuxを介さずにmacOSが直接ネイティブ起動することに成功したとされる。この検証では、単に起動するだけでなく、GPUアクセラレーションや無線通信機能、タッチスクリーンなども正常に機能していることが報告されている。\n\n今回の成果の本質は単に非公式のハードウェアでmacOSを動かすことだけでなく、クアルコム製GPU上でベアメタルでのグラフィックス処理を動作させた高度なリバースエンジニアリングの技術的達成にあると指摘されている。Intel製プロセッサの時代には比較的容易だった非公式環境の構築だが、Appleシリコンへの移行によって長らく閉ざされていた領域において、新たな可能性が示された形となっている。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3311750/arm-project-shows-how-the-hackintosh-could-make-a-comeback.html",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3311750-0-95675200-1797018039-PXL_20260610_122557723.jpg?quality=50&strip=all",
+ "published": "2026-12-11T19:40:41+00:00"
+}

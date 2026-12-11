@@ -1,0 +1,19 @@
+{
+ "id": "96c7af0944be374c",
+ "title_ja": "SwitchBot Hub 4が登場、Apple Homeでの物理操作やMatter接続に対応",
+ "summary_ja": "SwitchBot Hub 4が発表され、Apple Home環境に物理的な操作手段が追加可能となった。本製品はカラーディスプレイ、ロータリーノブ、4つのショートカットボタンを備える。さらにMatterプロトコルを介して、SwitchBot製品をApple Homeへ連携できるのが特徴だ。",
+ "points": [
+  "SwitchBot Hub 4がApple Homeに対応",
+  "カラー画面やノブ、ボタンを搭載",
+  "Matter経由で最大30台のデバイスを連携"
+ ],
+ "body": "SwitchBot Hub 4は、カラーディスプレイや回転式ノブ、4つのショートカットボタンを搭載したスマートホームハブである。Apple Homeの自動化機能に加えて、物理的な操作を可能にするデバイスとして登場した。本体は2.4GHz帯のWi-FiとUSB-C給電で動作し、棚に置くほか壁面への取り付けにも対応している。画面には時間や天気、温度、湿度、デバイスの状態などが表示され、ノブを使って照明の明るさやカーテンの位置、音量などを調整できるほか、内蔵された2ワットスピーカーでアラームやドアベルの音を鳴らすことも可能となっている。\n\n多くのSwitchBot製品はBluetoothで動作するため、そのままではApple Homeから認識されないが、このハブがMatter 1.3のブリッジとして機能することで最大30台までの対応デバイスをApple Homeアプリ上で一元管理できるようになる。ただし、Apple Homeを利用するには別途HomePodやApple TVといったホームハブが必要となる。30台の割り当てのうち3つは本体に内蔵されたモーションセンサーおよび温度・湿度センサーによって占有され、これらを利用して室内の自動化を構築することも可能である。なお、SwitchBotアプリ上では最大120台のBluetoothデバイスを管理できるが、Apple Homeへブリッジできるのは最大30台までと制限されている。\n\n本体に備わるノブやボタンは赤外線、Bluetooth HID、SwitchBot、Matterデバイスの操作に対応しており、Apple Homeアプリのワイヤレスリモコン機能を通じて他社のMatter対応機器も制御できる。また、4つの赤外線エミッターを内蔵しており、エアコンやテレビ、プロジェクターなど10万モデル以上の赤外線家電を自動マッチングで操作でき、ネットワークがオフラインの環境でもローカルで動作する。さらに、音声制御機能であるHello Kataを搭載しており、音声による家電の操作や複数のデバイスの同時制御、アラームの設定なども行える仕様となっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen",
+ "lang": "en",
+ "region": "global",
+ "category": "その他",
+ "importance": 2,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/SwitchBot-Hub-4-2.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-11T19:13:14+00:00"
+}

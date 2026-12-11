@@ -1,0 +1,19 @@
+{
+ "id": "fca30a658634e0d4",
+ "title_ja": "Apple製Wi-Fiルーター「AirPort」の歴史と今後",
+ "summary_ja": "かつてAppleが展開していたAirPortベースステーションやTime Capsuleの歴史を振り返っています。2018年に販売が終了した同シリーズについて、今後復活するかどうかが考察されています。",
+ "points": [
+  "Appleは2000年代と2010年代にAirPortルーターを展開していた",
+  "2025年の独自チップ登場で再参入の技術的可能性はある",
+  "最新OSでは関連アプリやバックアップ機能が削除されている"
+ ],
+ "body": "Appleかつて提供していたAirPortベースステーションのシリーズは、コンパクトなAirPort Expressや、拡張性の高いAirPort Extreme、バックアップ用ストレージを内蔵したAirPort Time Capsuleなどで構成されていた。しかし同社は2018年にAirPortシリーズの販売を終了し、その後多くのモデルがオブソリート製品のリストに追加されることとなった。こうしたルーター市場からの撤退から年月が経過した現在でも、再び自社製Wi-Fiルーターを発売するのではないかという憶測が囁かれることがある。\n\n再参入の可能性が噂される背景には、独自のワイヤレスネットワークチップの存在がある。iPhone 17シリーズなどに搭載されたカスタムチップにより、Wi-Fi 7やBluetoothなどの最新規格に対応した無線技術を自社で開発する能力を持つに至ったためである。理論上は、この自社製チップを活用して将来的に再びルーター製品を開発することは不可能ではない状況にあると捉えることもできる。\n\nしかし、当面の間はAirPortシリーズが復活する計画はないとみられている。次期OSであるmacOSやiOSにおいては、関連機能であるAirPortユーティリティアプリの提供終了が進められているほか、Time Machineを使ったAirPort Time Capsuleへのバックアップサポートも終了する方向にあるためである。こうした状況から、現時点でAppleがWi-Fiルーター市場へ再参入する兆候は見いだせないと伝えられている。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/2026/12/11/will-apple-bring-back-airport-routers",
+ "lang": "en",
+ "region": "global",
+ "category": "その他",
+ "importance": 2,
+ "image": "https://images.macrumors.com/article-new/2024/12/Apple-AirPort-Routers.jpg",
+ "published": "2026-12-11T15:32:28+00:00"
+}
