@@ -1,0 +1,20 @@
+{
+ "id": "a5cd058fcea90025",
+ "title_ja": "M5 Pro MacBook Proと外付けGPUでゲーム検証",
+ "summary_ja": "開発者がM5 Pro搭載MacBook ProにThunderbolt 5経由で外付けGPUを接続し、Linux上でゲームを動作させる動画を公開した。公式対応外の実験的な試みとなる。",
+ "points": [
+  "M5 ProのMacBook ProとRTX 5070を接続した検証が報告された",
+  "macOSではなくLinuxを直接起動し外付けGPUを動作させている",
+  "GTA Vのプレイ時に60〜70fpsの滑らかな動作が確認された",
+  "オープンなカーネルドライバに数箇所の修正を加えて実現している"
+ ],
+ "body": "Appleシリコンを搭載したMacでは利用できなくなっていた外付けGPUが、Linuxを直接起動する環境において動作したと報じられている。開発者のDiljit Singh氏が公開した動画によると、M5 Proを搭載したMacBook ProにThunderbolt 5経由でNVIDIAのRTX 5070を接続し、GTA Vをプレイしたところ毎秒60から70コマほどのフレームレートを記録したという。今回の仕組みはAppleによる公式な対応ではなく、有志による取り組みとして実施されたものとなっている。\n\n検証ではAurora Siliconが提供するAppleシリコン向けのLinuxディストリビューション「Omarchy」が使用され、NVIDIAの公式ドライバがカーネル上で動作している。オープンなカーネルドライバを動かすにあたっては、メモリを区切る16KiBの単位に合わせるための修正が複数箇所に加えられた。また、NVIDIAの描画補助技術であるDLSS 4も活用されており、ゲーム用途として十分に機能することが確認されている。\n\nこの取り組みのほかにも、仮想マシンを介した外部GPUの活用や、Windows用ゲームを変換するツールなど、Macでのゲームプレイに関するアプローチが相次いで報じられている。今回の外付けGPUの動作はLinux上の検証にとどまり、macOSの標準機能として公式に対応したわけではないものの、Macにおけるグラフィック性能の拡張性をめぐる動向として注目を集めている。",
+ "source": "gori.me",
+ "url": "https://gori.me/macbookpro/173736",
+ "lang": "ja",
+ "region": "jp",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://gori.me/uploads/2018/07/MacBook-Pro-2018-13inch-Massive-Review-11-723x482.jpg",
+ "published": "2026-12-11T23:43:10+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "769cda7a5fea8926",
+ "title_ja": "macOS向けメニューバー管理「Thaw v3.0.0」がリリース",
+ "summary_ja": "macOS 27 Golden Gate向けに再構築されたメニューバーユーティリティ「Thaw (Ice fork)」のバージョン3.0.0が公開された。ドイツのToni Förster氏が手がけるアプリで、macOSのメニューバー整理に活用できる。",
+ "points": [
+  "macOS 27 Golden Gate向けに再構築されたThaw v3.0.0がリリース",
+  "macOS 27のMenuBarAgentをサポートし並べ替えが1秒以内に高速化",
+  "コントロールセンター項目や検索ツールなどの新機能を追加",
+  "システム要件はmacOS 27以降のApple Silicon Macのみに限定"
+ ],
+ "body": "Macのメニューバーアイコンをカスタマイズできるユーティリティアプリ「Thaw v3.0.0」が新たに公開されたと報じられている。本作は、以前から開発されていた「Ice」をフォークする形で引き継がれたもので、次期OSと噂されるmacOS 27 Golden Gate向けに完全に再構築されたメジャーアップデートとなっている。\n\n今回のバージョンでは、macOS 27で導入されたメニューバー管理機能であるMenuBarAgentをサポートしているのが大きな特徴とされる。これにより、メニューバー項目の並べ替えをマウスポインターを占有せずに1秒以内に行えるようになったほか、専用のレイアウトウィンドウや配置を戻すUndo機能も追加されている。また、集中モードやWi-Fi、音量といったApple標準のコントロールセンター項目をThaw管理のアイテムに置き換えられるようになり、システムのメニューアイテムの移動や非表示が可能になった。\n\n隠したメニューバーアイコンを表示する「Thaw Bar」機能も強化され、ライブプレビュー付きページの追加やキーボード操作、VoiceOverによる読み上げ、角の丸みの調整に対応した。さらに、メニューバーアイテム検索ツールやプロファイル、スペース、オートメーション機能などもアップデートされている。なお、システム要件はmacOS 27 Golden Gate以降を搭載したApple Silicon Macのみとなっており、該当しない環境では引き続き旧バージョンを利用するよう案内されている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261212-thaw-for-mqc-v3-now-available.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2026/08/Thaw-v2-logo-icon.webp",
+ "published": "2026-12-12T05:03:08+00:00"
+}
