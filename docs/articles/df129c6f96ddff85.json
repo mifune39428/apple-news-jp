@@ -1,0 +1,20 @@
+{
+ "id": "df129c6f96ddff85",
+ "title_ja": "Anthropic、CarPlay対応Claudeアプリを2種提供",
+ "summary_ja": "Anthropic社が提供するiPhone向けアプリのClaudeが、AppleのCarPlayに対応した。車内での利便性が向上し、音声などを活用した利用シーンが広がる。すでに2種類のアプリが利用可能になっている。",
+ "points": [
+  "AnthropicのClaude DuetがCarPlayに対応した",
+  "Claude Duetは業務向けのAIエージェントアプリである",
+  "Proなどの有料プラン向けにウェイトリストが解除された",
+  "Mac版のリリースやHomeViewへの対応も行われている"
+ ],
+ "body": "Anthropicが開発するAIエージェントアプリ「Claude Duet」が、新たにAppleのCarPlayに対応したことが報じられている。今年9月に対応した従来のClaudeアプリに加え、業務向けのClaude Duetも車載ディスプレイ上で利用できるようになり、活用の幅が広がっている。Claude Duetは、メールやカレンダーからタスクを確認し、アプリを閉じた後もクラウド上で作業を継続できる機能を持つ。\n\n今回の展開に合わせて、ProやMax、Ultra、そしてTeamの各サブスクリプション加入者を対象としたウェイトリストが、150以上の国と地域で解除されたと伝えられている。また、CarPlayへの対応に伴い、HomeViewのアップデート環境下では、対応する会話型アプリとしてHome画面に自動で表示される仕様となっている。\n\nさらに、iPhone向けの展開だけでなく、Mac向けにも新たにClaude Duetのデスクトップアプリがリリースされたことが明らかになっている。これにより、デスクトップ環境からモバイル、車載環境まで、様々なシチュエーションで同社のAIエージェントサービスを利用できる体制が整いつつあるようだ。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-12T15:27:06+00:00"
+}
