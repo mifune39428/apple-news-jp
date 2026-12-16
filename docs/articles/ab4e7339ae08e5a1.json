@@ -1,0 +1,20 @@
+{
+ "id": "ab4e7339ae08e5a1",
+ "title_ja": "Mac用入力アクセサリ向けにファームウェアが配信",
+ "summary_ja": "AppleがMagic KeyboardやMagic Mouse、Magic Trackpadなどの主要な入力アクセサリ向けにファームウェアアップデートをリリースした。具体的な変更点は明らかにされていないが、バグ修正やセキュリティ向上のためのものとみられる。",
+ "points": [
+  "Mac用アクセサリのファームウェアが更新",
+  "アップデートの詳細は現時点で未公開",
+  "バグ修正やセキュリティ対策とみられる",
+  "接続中のMacを通じて自動で適用される"
+ ],
+ "body": "Appleは、Magic Keyboard、Magic Mouse、Magic Trackpadといった現代の主要なMac用入力アクセサリに向けて、新しいファームウェアアップデートを配信していることが明らかになった。今回対象となったアクセサリの多くは発売から時間が経過していることもあり、今回の更新は一般的なバグの修正やセキュリティ上の脆弱性への対処を目的としているものとみられている。なお、現時点ではAppleから具体的なアップデート内容に関する情報は一切公開されていない。\n\nこれらのアクセサリ用ファームウェアを適用するために、ユーザーが特別な作業を行う必要はない。通常のアクセサリと同様に、インターネットに接続されたMacに接続し、十分なバッテリー残量がある状態であれば、バックグラウンドで自動的にアップデートが適用される仕組みになっている。そのため、ユーザーは特別な操作を意識することなく、いつものように機器を使用しながら充電状態を維持しておくだけでアップデートが完了する。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3315308/apple-updates-firmware-for-mac-keyboards-mice-and-trackpad.html",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3315308-0-34879500-1797448602-magic-accessories.jpg?quality=50&strip=all",
+ "published": "2026-12-16T19:16:42+00:00"
+}
