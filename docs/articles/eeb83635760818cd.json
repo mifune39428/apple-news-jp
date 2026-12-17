@@ -1,0 +1,19 @@
+{
+ "id": "eeb83635760818cd",
+ "title_ja": "macOS 27.3で修正のOpenSSH脆弱性は危険度「Critical」と判明",
+ "summary_ja": "macOS 27.3 Golden Gateにて修正されたOpenSSHの脆弱性（CVE-2026-132473）について、深刻度を示すCVSSスコアが9.8の「Critical」に分類されていることが判明した。対象のmacOSを利用しているユーザーは、システムの安全を確保するために迅速なアップデートが必要となる。",
+ "points": [
+  "macOS 27.3 Golden GateでOpenSSHの脆弱性が修正された",
+  "深刻度はCVSS 9.8のCriticalと評価されている",
+  "リモートから任意のコードが実行されるおそれがある"
+ ],
+ "body": "AppleがリリースしたmacOS 27.3 Golden Gateにおいて、OpenSSHに関する深刻な脆弱性が修正されたと報じられている。今回修正が確認された脆弱性には識別子CVE-2026-132473が割り当てられており、米CISAによる深刻度の評価では10段階中9.8のCriticalとされているため注意が必要である。現時点において、Appleや脆弱性の発見者からは詳しい情報の公開はなされていないものの、セキュリティに関する案内ではリモートからの攻撃によって任意のコードが実行されてしまう可能性があると説明されている。今回の修正が適用されたのはmacOS 27.3 Golden Gateのみとされており、他のバージョンでは修正が確認されていないことから、OpenSSHのバージョンがv10.5p1からv10.6p1へとアップデートされている。\n\n今回のアップデートではOpenSSHのほかにも多くの修正が含まれており、macOS 27.3では多数の脆弱性に対処したことが発表されている。また、同時期にリリースされたiOSなどでも同様に多数のセキュリティ問題が修正されていると伝えられている。こうした脆弱性は悪用されるリスクがあるため、Apple製デバイスを使用しているユーザーは、デバイスの安全性を保つために早めにソフトウェアのアップデートを実施することが推奨される。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261217-macos-27-3-fixes-critical-openssh-vulnerability-cve-2026-132473.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 4,
+ "image": "https://applech2.com/wp-content/uploads/2026/09/macOS-27-Golden-Gate-logo-icon.webp",
+ "published": "2026-12-17T05:06:32+00:00"
+}
