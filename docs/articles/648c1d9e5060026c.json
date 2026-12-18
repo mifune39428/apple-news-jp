@@ -1,0 +1,19 @@
+{
+ "id": "648c1d9e5060026c",
+ "title_ja": "Grok Bot、Apple CarPlayに対応開始",
+ "summary_ja": "Grok BotがApple CarPlayに対応し、Apple Watchに続き車載システムでも利用できるようになった。これにより、CarPlay搭載車両や新しいApple HomeViewでも同サービスが利用可能になる。",
+ "points": [
+  "Grok BotのiPhoneアプリがApple CarPlayに対応した",
+  "音声通話によるAIエージェントのタスク処理などが利用できる",
+  "利用するにはiPhoneアプリをバージョン1.32.0にアップデートする"
+ ],
+ "body": "AIを活用した「Grok Bot」のiPhoneアプリがApple CarPlayに対応したことが報じられている。Apple Watch向けの対応が発表されてからわずか1週間での展開となり、車のビルトインディスプレイ上で新たにGrok Botを利用できるようになる。CarPlayへの対応に伴い、新しいApple HomeViewでも動作する仕様となっている。\n\n今回のCarPlay対応により、ユーザーはAIエージェントに音声で話しかけて予定の変更といったタスクを処理させることが可能になる。公開されたデモでは、遅刻しそうなドライバーがAIボットに依頼して会議の時間を後ろ倒しにし、その確認内容がCarPlayの画面上に表示される様子が示されている。また、CarPlayの画面からマイクのミュートや通話の終了を行うことも可能となっている。\n\nGrok BotのiPhoneアプリは今月初めにApple Healthとの連携機能が追加されていたほか、同系統のアプリや競合するAIサービスもCarPlayへの対応を進めている。CarPlay環境でGrok Botを試すには、iPhoneアプリをバージョン1.32.0へとアップデートする必要があると伝えられている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 2,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
+ "published": "2026-12-18T17:27:12+00:00"
+}
