@@ -1,0 +1,20 @@
+{
+ "id": "6a21d9bd83b2bf7e",
+ "title_ja": "OpenAI、Apple Watch向けChatGPTアプリ公開",
+ "summary_ja": "OpenAIがApple Watch向けの初となるChatGPTアプリの提供を開始した。文字盤やMacのメニューバーから、機能へ簡単にアクセスできるようになっている。今後の活用方法に注目が集まる。",
+ "points": [
+  "OpenAIがApple Watch向け初となるChatGPTアプリを順次提供開始",
+  "会話をまたいで動作するパーソナルAIエージェント「Dot」に対応",
+  "Apple Watchの文字盤からメッセージ確認や音声での対話が可能",
+  "無料・有料プランのユーザーを対象に、1月1日までサンタの音声も提供"
+ ],
+ "body": "OpenAIは、Apple Watch向け初となる公式のChatGPTアプリの提供を順次開始した。これにより、ユーザーは手元のApple Watchから手軽にAI機能を利用できるようになり、文字盤のコンプリケーションを通じて、会話をまたいで働き続けるパーソナルAIエージェント「Dot」にアクセスできるようになる。デモでは、文字盤からメッセージの確認や音声による返信、直接の通話などが実演されている。Apple Watch版の利用にはwatchOS 26以降が必要となる。\n\nさらに、iPhoneやMacなど他のApple製デバイスにおける連携機能も強化された。iPhone版では、ChatGPTやDotを通じて「リマインダー」アプリへの項目追加、ホームアプリでの照明制御、連絡先の更新、アラームの設定などが可能になっている。また、MacのメニューバーからDotへ簡単にアクセスできるよう設定することも可能になり、各種デバイス間での利便性が高められている。\n\nこのほか、ホリデーシーズンに向けた期間限定の機能として、音声機能に「サンタ」のボイスが追加されている。iOSおよびAndroidの最新アプリでは、音声機能内のアイコンをタップすることで、サンタの声に切り替えて会話を楽しむことが可能となっている。このサンタの音声は、無料プランを含むすべてのユーザーを対象に1月1日まで提供される予定となっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
+ "published": "2026-12-18T02:58:07+00:00"
+}

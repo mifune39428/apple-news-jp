@@ -1,0 +1,19 @@
+{
+ "id": "a4b907a671f3f585",
+ "title_ja": "Apple、信頼済みルート証明書からeMudhra関連を削除",
+ "summary_ja": "Appleは、macOSやiOSのベータ版などで信頼済みルートCA証明書の一覧から、秘密鍵の漏洩問題が発覚したeMudhra関連の証明書を削除した。セキュリティを確保するための対応とみられる。",
+ "points": [
+  "AppleがOSのv27.3でeMudhra関連の証明書を削除",
+  "秘密鍵の漏洩が発覚したルートCA証明書2件が対象",
+  "すべての対応プラットフォームへ削除措置が拡大された"
+ ],
+ "body": "Appleは、各OSのバージョン27.3において、信頼済みルートCA証明書のリストからeMudhra関連の証明書を削除したと報じられている。対象となったのは、中間CAの秘密鍵漏洩が2026年10月に発覚したeMudhraに関連する「emSign ECC Root CA – G3」および「emSign Root CA – G1」の2つのルートCA証明書であると伝えられている。\n\n今回の証明書削除は、MacやiPhone、iPad、Apple Watch、Apple TV、Vision Proなどの各OSのバージョン27.3を対象に行われたことが明らかにされている。eMudhraの問題をめぐっては、これまでにも一時的な回避策の公開や一部のmacOS向けへの暫定的な対応が実施されていたが、今回のバージョン27.3へのアップデートにより、すべてのプラットフォームへ本格的な削除措置が拡大された形となる。\n\nユーザーは、自身のデバイスで設定アプリから一般情報内の証明書信頼設定を開くことで、トラストストアのバージョンが最新の2026111800に更新されているかどうかを確認できると案内されている。セキュリティ上の懸念に対応するため、各プラットフォームで信頼済みルートCAリストの整理とアップデートが順次進められている状況である。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261218-apple-removes-emudhra-root-ca-certificates.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/06/Apple-OS-27-logo-icon.webp",
+ "published": "2026-12-18T00:13:28+00:00"
+}
