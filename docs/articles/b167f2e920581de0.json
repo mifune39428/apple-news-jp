@@ -1,0 +1,20 @@
+{
+ "id": "b167f2e920581de0",
+ "title_ja": "MS、Mac版Officeの12月更新を配布。過去最多190件の脆弱性を修正",
+ "summary_ja": "Microsoftは、「Microsoft 365/Office for Mac」向けに2026年12月のセキュリティアップデートを公開しました。今回の更新では、過去最多となる190件の脆弱性が修正されています。安全な利用のため、Macユーザーには早めのアップデート実施が推奨されます。",
+ "points": [
+  "MicrosoftがMac向けOfficeの最新セキュリティアップデートを公開",
+  "修正された脆弱性の数は過去最多となる合計190件に達した",
+  "アプリ別ではExcelが113件と最も多く、Wordが48件と続く",
+  "任意のコード実行につながる高リスクな脆弱性も含まれている"
+ ],
+ "body": "Microsoftは現地時間2026年12月16日、WordやExcel、PowerPoint、Outlookなどを包括する「Microsoft 365/Office for Mac v16.118」のアップデートをリリースしたと報じられている。今回のアップデートでは、合計190件もの脆弱性が修正されており、定例アップデートで修正された数としては過去最多を記録している。修正内容の内訳としては、Excelに関するものが113件と圧倒的に多く、次いでWordの48件、Office Suiteの17件などが続いているとされる。\n\n今回のセキュリティアップデートで修正された問題の中には、悪意のあるExcelファイルを処理することで任意のコードが実行される可能性がある、CVSS 3.1のスコアで8.8の高リスクと評価されたリモートコード実行の脆弱性なども含まれていると伝えられている。そのため、MacでMicrosoft 365やOffice製品を利用しているユーザーに対しては、安全性を確保するために速やかなアップデートの適用が推奨されている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261218-microsoft365-office-for-mac-cve-dec-2026.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2025/10/Microsoft-365-for-Mac-logo-icon.webp",
+ "published": "2026-12-18T05:14:18+00:00"
+}

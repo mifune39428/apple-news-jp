@@ -1,0 +1,19 @@
+{
+ "id": "bc13095d301ebc23",
+ "title_ja": "iOS 27.4の初パブリックベータ公開 Safariの検索機能追加やSiri調整など",
+ "summary_ja": "AppleはiPhone向けに「iOS 27.4」の初となるパブリックベータ版を公開しました。今回の更新では、SafariからGoogle検索を行う新たな方法が追加されているほか、Siri AIの音声をカスタマイズできる対象ユーザーが拡大しています。最新機能をひと足早く試すことが可能です。",
+ "points": [
+  "iOS 27.4 パブリックベータ1の配信が開始された",
+  "SafariのアドレスバーからGoogleの画像検索が可能に",
+  "Siri AIの音声カスタマイズ機能を利用できるユーザーが拡大"
+ ],
+ "body": "Appleは、iPhone向けに「iOS 27.4 public beta 1」の配信を開始したと報じられている。今回のアップデートでは、Safariを使った新しいGoogle検索の方法が追加されたほか、より多くのiPhoneユーザーがSiri AIの音声をカスタマイズできるようになるとされている。開発者向けベータ版は12月15日にリリースされていた。\n\nSafariに関する大きな変更点として、アドレスバーに新しいカメラボタンが追加されている。このカメラボタンをタップすると、その場で撮影した写真を使ってGoogle検索を行うことが可能になる。また、すでに保存されている写真を使いたい場合は、アドレスバーをタップした後にプラスボタンを押し、iPhone内にある写真やファイルを選択すればよい。さらに、写真の検索にテキストを組み合わせて質問することもできると伝えられている。\n\nパブリックベータ版を適用するには、すでにプログラムに登録している場合は設定アプリの「一般」から「ソフトウェアアップデート」へ進み確認を行う。初めて参加する場合は、事前にiPhoneのバックアップを作成した上で、無料のApple Beta Software Programに登録する必要がある。その後、ソフトウェアアップデート内の「ベータアップデート」から「iOS 27 Public Beta」を選択し、アップデート画面に表示されたらインストールを実行する手順となる。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-public.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-17T18:32:39+00:00"
+}
