@@ -1,0 +1,20 @@
+{
+ "id": "7a57817de9643129",
+ "title_ja": "watchOS 27でサイレントモードでも鳴るSiri音声の設定方法",
+ "summary_ja": "watchOS 27に搭載された新しいSiri AIは機能強化されていますが、アップデート後にサイレントモードでも音声が鳴る不具合が報告されました。設定画面でSiriの音声をミュートにする手順を紹介します。",
+ "points": [
+  "watchOS 27のSiri AIは応答が音声出力される仕様がある",
+  "サイレントモードでもSiriが話すことに不満を持つ声がある",
+  "iPhoneのWatchアプリでは音量を下げても設定が戻る不具合がある",
+  "Apple Watch本体の設定からサイレントモード設定が可能"
+ ],
+ "body": "今秋リリースされたwatchOS 27の目玉機能であるSiri AIは、ベータ版を経て着実に性能を向上させていると報じられています。しかし、一部のユーザーからは、これまでサイレントモード時には静かだったSiriが、アップデート以降は応答を音声で読み上げるようになったという指摘が挙がっています。特に、常にサイレントモードでApple Watchを利用しているユーザーにとっては、突然の音声応答が利便性を損なうケースがあるようです。\n\nこの挙動を制御しようとiPhone側のWatchアプリから設定を試みても、Siriの音声ボリュームをゼロに設定しても自動的に数値が戻ってしまうという現象が報告されています。この問題の解決策は、iPhoneのアプリではなくApple Watch本体の設定アプリに隠されていました。本体の設定から「Siri」へ進み、「Siriの応答」という項目内で「サイレントモードの制御」を選択することで、通知やアラームと同様にSiriの音声もサイレントモードに連動させることが可能となります。Apple Watchの設定変更を行う際は、iPhoneの管理アプリだけでなく、デバイス本体の設定アプリを直接確認することが推奨されています。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting",
+ "lang": "en",
+ "region": "global",
+ "category": "Apple Watch・ウェアラブル",
+ "importance": 2,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-siri-ai-watchos-27.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-18T15:37:47+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "6cfb0de3a3f947e7",
+ "title_ja": "「探す」ネットワーク対応の優れた代替アクセサリ",
+ "summary_ja": "Appleの「探す」機能に対応したサードパーティ製のBluetoothトラッカーが注目を集めています。AirTagのほかにも多様な形状のアクセサリが登場し、Apple製デバイスと同様に安全な位置情報追跡を実現しています。",
+ "points": [
+  "「探す」機能はApple製以外の多様なアクセサリにも対応している",
+  "世界中のAppleデバイスが暗号化されたBluetoothで位置を中継する",
+  "オフライン状態や離れた場所にあるアイテムも数秒で発見できる",
+  "置き忘れ時にはアラートで通知する機能を備えている"
+ ],
+ "body": "iPhoneに初めて搭載されてから15年の間に、Appleの「探す」テクノロジーは単なるGPSによる端末探索機能から大きく進化を遂げた。現在ではApple製品だけでなく、多くの専門メーカーが手がける多様な形状やサイズのアクセサリを含めた、幅広いデバイスエコシステムへと発展している。\n\n「探す」アプリを活用することで、iPhoneやApple Watch、AirPods、MacといったApple製デバイスに加え、AirTagや他社製の対応トラッカーを一元管理できるようになっている。これらのアイテムは、世界中に存在する数百万台のAppleデバイスが参加する匿名ネットワークを介して位置情報が共有される仕組みだ。\n\nトラッカーがオフラインの状態であっても、近くを通りかかった他のAppleデバイスが暗号化されたBluetooth信号を検知し、安全にiCloudへと位置データを中継する。これにより、紛失したアイテムをわずか数秒で発見することが可能となり、置き忘れた際にはアラートで警告を受け取ることもできる。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3014072/best-apple-find-my-bluetooth-trackers-airtag-alternatives-thatll-fit-anywhere.html",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/10/3014072-0-65360400-1791014785-find-my-icon-2023.jpg?quality=50&strip=all",
+ "published": "2026-12-18T13:10:00+00:00"
+}
