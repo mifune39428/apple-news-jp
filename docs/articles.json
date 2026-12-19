@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:13:15.835672+09:00",
+ "updated_at": "2026-12-20T01:14:51.672322+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -29,54 +29,189 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 279,
+ "detail_count": 280,
  "digest": {
-  "headline": "OSアップデート配信やVision Proの動向など直近3日のAppleニュース",
+  "headline": "iOS 27.3などの新OSリリースやマイクロンとの提携、Vision Proの",
   "points": [
    {
-    "text": "iOS 27.3やmacOS 27.3などの最新OSが配信開始され、パスワード保管庫やOpenSSHの重大な脆弱性修正が行われました。",
+    "text": "Appleは、Siri AIにニュースコンテンツを組み込むため複数の報道機関と提携したほか、マイクロンと自社製5Gモデム向けメモリで提携しました。",
     "ids": [
+     "d92c557b423fcf42",
+     "588508ee3aa7bc11"
+    ]
+   },
+   {
+    "text": "iOS 27.3やmacOS 27.3、iPadOS 27.3などの最新OSが配信開始され、パスワード保管庫やOpenSSHの重大な脆弱性が修正されています。",
+    "ids": [
+     "e6af6f31f6db170c",
      "81c80877ddfefa1c",
-     "70a7c21810a4c8c3",
-     "ec7ae95c24cb3783"
+     "eeb83635760818cd"
     ]
    },
    {
-    "text": "Appleとマイクロンが、自社製5Gモデム向けメモリのパートナーシップ拡大を発表し、約85億ドル規模の直接的な財務コミットメントが含まれています。",
-    "ids": [
-     "588508ee3aa7bc11",
-     "606a096413cc6736"
-    ]
-   },
-   {
-    "text": "AppleとGoogleの協業により、GoogleのAIモデルGemmaがAppleのNeural Engineに対応しました。",
+    "text": "AppleとGoogleの協業により、AIモデル「Gemma」がAppleのNeural Engineに対応し、Mac上で高速な処理が可能になりました。",
     "ids": [
      "00d51b6adfcbefc2",
      "ad869e67449b70c2"
     ]
    },
    {
-    "text": "米国のApple StoreなどでVision Proの在庫が大幅に減少しており、製品の終了や販売縮小が報じられています。",
+    "text": "Vision Proについては、店頭在庫の減少や出荷の遅延が報じられており、製品終了の懸念やスマートグラスの開発への移行が噂されています。",
     "ids": [
      "37970a93fe1f78ec",
-     "db26585599437312",
-     "bcaf25148d28525a"
+     "797955e02a7ecb83",
+     "db26585599437312"
     ]
    },
    {
-    "text": "Siri AIの回答にニュースコンテンツを組み込むため、Appleが複数の報道機関と商業提携を開始したと発表されました。",
+    "text": "次期iPhone 18シリーズに関して、カメラの出っ張りがないデザインに変更される可能性や、iPhone 18eの画面サイズに関する噂が浮上しています。",
     "ids": [
-     "d92c557b423fcf42"
+     "85fc7bce840c9486",
+     "c72f0f068de53bd2"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-16T20:23:56.733976+09:00",
-  "generated_at": "2026-12-19T20:23:58.397148+09:00",
+  "from": "2026-12-17T01:18:31.027791+09:00",
+  "generated_at": "2026-12-20T01:18:32.739013+09:00",
   "article_count": 24,
-  "sig": "3d84865ab124"
+  "sig": "b105576ef5a2"
  },
  "items": [
+  {
+   "id": "0de3056bf23e5fd0",
+   "url": "https://iphone-mania.jp/mac-610530",
+   "title_original": "OLED搭載iMacの実現に期待〜LGの新技術で製造コスト18%減",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/08/11/iMac-OLED-AH-0811-1200.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T16:00:00+00:00",
+   "title_ja": "LG、OLED「FLiPP」でiMac・MacBook Airのコストを18%削減",
+   "summary_ja": "LGディスプレイが開発中のOLED製造技術「FLiPP」は、2028年以降にIT製品向けパネルの製造コストを約18%削減できるとされ、将来的にiMacやMacBook Airへの採用が期待されている。従来プロセスに比べて効率が向上し、薄型化や軽量化にも寄与する見込みだ。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "fed3b02107f52318",
+   "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations",
+   "title_original": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T15:34:46+00:00",
+   "title_ja": "キング・オブ・プルシャ店、1月9日から改装で一時閉店",
+   "summary_ja": "Appleはペンシルバニア州フィラデルフィア郊外のキング・オブ・プルシャ・モール内店舗を、1月9日午後9時から改装工事のため一時閉店すると発表した。2002年に開店した同店はクラシックなデザインが特徴で、再オープンの日程は未定となっている。",
+   "category": "ビジネス・業績",
+   "importance": 2
+  },
+  {
+   "id": "a6bc7bbdb71b0686",
+   "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac",
+   "title_original": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T14:25:00+00:00",
+   "title_ja": "Exhibitly、iPhoneメッセージをMacでPDF化し裁判資料に",
+   "summary_ja": "Mosyle提供のApple @ Work向けツール「Exhibitly」は、iPhoneのiMessageテキストをMac上でPDFに変換し、裁判提出用の文書として利用できる機能を追加した。企業向けにAppleデバイスの業務活用を支援するソリューションの一環で、導入企業は4万5千社を超える。",
+   "category": "サービス・アプリ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e6af6f31f6db170c",
+   "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released",
+   "title_original": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T14:00:12+00:00",
+   "title_ja": "iOS 27.3が正式リリース、OS 27.4ベータも始動",
+   "summary_ja": "Appleは今週、iOS 27.3などの最新OSアップデートを一般向けにリリースした。新機能が追加される一方で、一部のApple Watch向け機能は見送られている。また、次期OSのベータテストも早くも開始された。",
+   "category": "ソフトウェア・OS",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "4e69f20b56918429",
+   "url": "https://iphone-mania.jp/iphone18-610542",
+   "title_original": "【iPhone18リークまとめ】金型写真が流出〜背面ガラスとA20など最新情報",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/9623565c372356f7a04f00cba7cfd65c.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T13:25:20+00:00",
+   "title_ja": "iPhone 18の金型写真が流出、背面デザインの噂",
+   "summary_ja": "中国のSNS上にiPhone 18のものとされる金型画像が投稿され、レンズの配置などデザインに関する憶測を呼んでいる。無印モデルの発売時期や、A20チップの搭載についても様々な情報が飛び交っている。",
+   "category": "噂・リーク",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "d61a33b09fda3f71",
+   "url": "https://appleinsider.com/articles/26/12/19/get-into-mac-gaming-with-these-massive-holiday-discounts",
+   "title_original": "Get into Mac gaming with these massive holiday discounts",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70326-148234-60907-125462-civ6mac-xl-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T13:08:18+00:00",
+   "title_ja": "Mac App Storeでホリデー向けの大規模ゲームセール",
+   "summary_ja": "ホリデーシーズンにあわせ、Mac App Storeで人気タイトルの大幅割引セールが実施されている。年末年始の休暇中にMacでゲームを楽しむ絶好の機会となっている。",
+   "category": "サービス・アプリ",
+   "importance": 2
+  },
+  {
+   "id": "acb0336fa4a4984c",
+   "url": "https://iphone-mania.jp/iphone7-610538",
+   "title_original": "なぜ10年前のiPhone7が女子中高生に人気？「エモい」写真の魅力",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/9a9b63cd04aee79ea9a9d37d2c22ca19.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T12:35:15+00:00",
+   "title_ja": "10年前のiPhone 7が女子中高生の間で人気を集める理由",
+   "summary_ja": "トレンド調査のモノ部門で、2016年発売の古いiPhone 7がランクインした。現行モデルとは異なる独特な質感の写真が「エモい」と評価され、若い世代の間で注目を集めている。",
+   "category": "iPhone",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "d059ab436b1fcd8c",
+   "url": "https://gori.me/sale/peripheral-sale/174044",
+   "title_original": "「30％オフ以上」のAnker充電器、集めました。クリスマスの贈り物にも自分用にも選べる10品",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/12/1797683361564-Xmas-sale-anker-800x500.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T12:00:24+00:00",
+   "title_ja": "AmazonセールでAnkerの充電器やバッテリーが特価に",
+   "summary_ja": "Amazonのクリスマスセールにおいて、Anker製の一部充電器やモバイルバッテリーが35％以上の割引価格で販売されている。デスクトップ充電器や小型充電器など、用途に応じた10製品がお得な価格で購入可能。",
+   "category": "その他",
+   "importance": 2,
+   "has_detail": true
+  },
   {
    "id": "006582a141a98b28",
    "url": "https://applech2.com/archives/20261219-macos-26-3-golden-gate-support-homepod-as-default-speaker-for-mac.html",
@@ -212,6 +347,39 @@
    "category": "Mac",
    "importance": 2,
    "has_detail": true
+  },
+  {
+   "id": "bb4735b68a2d5054",
+   "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad",
+   "title_original": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?w=1568",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T04:00:00+00:00",
+   "title_ja": "iPhoneやiPadでアメコミ「Secret Wars」を読む方法",
+   "summary_ja": "映画鑑賞後に原作コミックを楽しみたい人向けに、iPhoneやiPadでマーベルの名作シリーズを読む方法が案内されている。図書館のデジタル貸出サービスを利用すれば、全9号を無料で閲覧できる場合もある。",
+   "category": "サービス・アプリ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "66a249a7cd9dffbf",
+   "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+   "title_original": "The Talk Show: ‘Scheme Theorists’",
+   "source": "Daring Fireball",
+   "lang": "en",
+   "region": "global",
+   "image": "",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T03:58:20+00:00",
+   "title_ja": "ポッドキャスト「The Talk Show」にニライ・パテル氏が出演",
+   "summary_ja": "著名なポッドキャスト番組にニライ・パテル氏がゲスト出演し、テック業界の動向について振り返るエピソードが配信された。番組では複数のスポンサー提供による製品やサービスも合わせて紹介されている。",
+   "category": "その他",
+   "importance": 2
   },
   {
    "id": "6dfd7d0d41fa7f86",
@@ -3021,6 +3189,22 @@
    "category": "Apple Watch・ウェアラブル",
    "importance": 2,
    "has_detail": true
+  },
+  {
+   "id": "d224a76eddd67b11",
+   "url": "https://appleinsider.com/articles/26/12/17/best-app-to-fix-blurry-videos-restore-old-photos-upscale-and-enhance-to-4k-or-10k-quality",
+   "title_original": "Best app to fix blurry videos, restore old photos, upscale and enhance to 4K or 10K quality",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70276-148194-IMG_5629-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-17T14:03:48+00:00",
+   "title_ja": "古い写真や動画を高画質化するAIツール「VideoProc」",
+   "summary_ja": "画質の荒い動画や古い写真を4Kなどの高解像度へ綺麗に修復できるAI活用ソフトが紹介されている。低解像度やノイズの目立つ映像を自然な仕上がりで鮮明に復元できる点が特徴となっている。",
+   "category": "サービス・アプリ",
+   "importance": 1
   },
   {
    "id": "07bf2fe1f6ac2ada",
@@ -6573,188 +6757,6 @@
    "category": "噂・リーク",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "f417101c051b773c",
-   "url": "https://www.macworld.com/article/3305119/i-gave-back-my-iphone-duo-i-already-miss-it.html",
-   "title_original": "I gave back my iPhone Duo. I already miss it",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/10/3268522-0-08868300-1792846564-Apple-iPhone-Duo-MacWorld-24.jpg?quality=50&strip=all",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T21:18:25+00:00",
-   "title_ja": "借りた新型iPhoneを返却、早くも恋しい理由",
-   "summary_ja": "高額な新型iPhoneを期間限定で借りて試用した編集者が、返却後に早くもその魅力を恋しく感じている心境を語っている。初期の戸惑いを乗り越えたわずか6週間の使用体験が、端末への愛着を生んだようだ。",
-   "category": "iPhone",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "c80fc13192442e08",
-   "url": "https://www.macworld.com/article/3311625/grab-the-gorgeous-red-airpods-max-2-for-120-off.html",
-   "title_original": "Grab the gorgeous (RED) AirPods Max 2 for $120 off",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/11/3302052-0-40838600-1796060800-product-red-homepod-mini-airpods-max.jpg?quality=50&strip=all",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T21:06:05+00:00",
-   "title_ja": "AirPods Max 2がAmazonで120ドル引きに",
-   "summary_ja": "人気のAirPods Max 2がAmazonにて120ドル引きのセール価格で販売されている。Product Redを含むすべてのカラーが対象となっており、ブラックフライデーを買い逃した人に好機となっている。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "55c386372efe069c",
-   "url": "https://gori.me/sale/peripheral-sale/173774",
-   "title_original": "M5 MacBook Air、在庫切れから復活。212,800円で残り1点、5％オフ＋1％還元",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2026/12/1797195660406-daniel-romero-nAnD6P1dbGc-unsplash-800x450.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T21:02:29+00:00",
-   "title_ja": "M5搭載MacBook Airの在庫がAmazonで復活",
-   "summary_ja": "一時在庫切れとなっていたM5チップ搭載の13インチMacBook AirがAmazonで再入荷した。5％オフの212,800円で販売されており、1％のポイント還元も適用される。",
-   "category": "Mac",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "eb35f63663767dc9",
-   "url": "https://appleinsider.com/articles/26/12/13/apples-m4-ipad-air-dips-to-599-save-150-with-delivery-by-christmas",
-   "title_original": "Apple's M4 iPad Air dips to $599, save $150 with delivery by Christmas",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70239-148043-ipad-air-m4-sale-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T18:44:20+00:00",
-   "title_ja": "M4 iPad Airが150ドル引きの599ドルに",
-   "summary_ja": "AmazonにてM4チップ搭載の11インチiPad Airが通常より150ドル安い599ドルで販売されている。クリスマスまでの配送にも対応しており、お得に購入できるチャンスとなっている。",
-   "category": "iPad",
-   "importance": 2
-  },
-  {
-   "id": "19e7007d13f5348f",
-   "url": "https://appleinsider.com/articles/26/12/13/apples-early-2027-launches-will-include-iphones-macbook-neo",
-   "title_original": "Apple's early 2027 launches will include iPhones, MacBook Neo",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70238-148042-69670-146892-67410-141897-Screenshot-2026-04-20-at-81044-PM-Cropped-xl-xl-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T18:09:58+00:00",
-   "title_ja": "Appleが2027年序盤に新型iPhoneやMacを発売か",
-   "summary_ja": "Bloombergのマーク・ガーマン氏のニュースレターによると、Appleは2027年春頃に新型iPhoneやMacBookシリーズ、エントリー向けiPadなどを多数投入する予定であるという。",
-   "category": "噂・リーク",
-   "importance": 4
-  },
-  {
-   "id": "e17f5a66ca55e59c",
-   "url": "https://www.macrumors.com/2026/12/13/beats-360-black-friday-back",
-   "title_original": "Missed Beats 360 on Black Friday? The $100 Discount Is Back",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/12/beats-360-red.jpeg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T17:01:00+00:00",
-   "title_ja": "Beats 360が100ドル引きの最安値で販売中",
-   "summary_ja": "AmazonとBest Buyにて、Beats 360ヘッドホンが100ドル引きの249.95ドルで販売されている。ブラックフライデー時の最安値と同額での登場となり、複数カラーが対象である。クリスマスまでの配送にも対応しており、ホリデーシーズンの購入機会となっている。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "080729ff6da440bf",
-   "url": "https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179",
-   "title_original": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-se-3-red.jpeg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T16:55:00+00:00",
-   "title_ja": "Apple Watch SE 3が179ドルの最安値価格で販売中",
-   "summary_ja": "米国の販売店でApple Watch SE 3がブラックフライデーと同額の179ドルから販売されている。40mm GPSモデルをはじめ全ラインナップが70ドル引きとなっており、ここ数週間で最も安い価格設定だ。クリスマス前に手に入れられる機会となっている。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "828fe9b43e953e27",
-   "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report",
-   "title_original": "Apple Aims to Release These New Macs Next Year",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/10/MacBook-Pro-PROLED-Touch-1.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T16:50:07+00:00",
-   "title_ja": "Appleが来年投入予定のMac新モデルに関する予測",
-   "summary_ja": "Bloombergのマーク・ガーマン氏によると、Appleは来年MacBook NeoやAir、Proの新型を投入する計画である。14インチMacBook ProにはM7チップやDynamic Islandが搭載される可能性がある。なおM6上位チップはスキップされる見込みである。",
-   "category": "噂・リーク",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "ed526b45657fdbdf",
-   "url": "https://appleinsider.com/articles/26/12/13/entire-apple-watch-range-expected-to-have-a-major-2027-overhaul",
-   "title_original": "Entire Apple Watch range expected to have a major 2027 overhaul",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70236-148041-Apple-Watch-Series-12-Siri-Modular-face-held-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T16:34:08+00:00",
-   "title_ja": "2027年のApple Watch全ラインナップでデザイン大幅刷新か",
-   "summary_ja": "Bloombergのマーク・ガーマン氏によると、Apple Watchは2027年に大幅なデザイン刷新が行われる見通しである。Ultra、標準モデル、SEを含む全てのラインナップが対象になるとされている。マイナーチェンジが続いていたシリーズにとって大きな転換点となりそうだ。",
-   "category": "噂・リーク",
-   "importance": 3
-  },
-  {
-   "id": "651e58d1d53c0701",
-   "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report",
-   "title_original": "Apple Reportedly Plans to Release These New Products by March",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/06/MacBook-Neo-on-Yellow-Feature.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T16:24:49+00:00",
-   "title_ja": "Appleが来年3月までに新iPhoneやiPadを発表か",
-   "summary_ja": "Bloombergのマーク・ガーマン氏によると、Appleは来年3月までにiPhone 18eやiPhone 18、新型iPadなどを発表する計画である。これらは画期的な大刷新ではなく、A20チップへの刷新やバッテリー持続時間の向上といった順当な更新にとどまる模様だ。",
-   "category": "噂・リーク",
-   "importance": 3
-  },
-  {
-   "id": "281825ad589d4ea4",
-   "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor",
-   "title_original": "iPhone Pro and Pro Max Rumored to Receive 'Major Overhaul' Next Year",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/10/iPhone-18-Pro-Pre-Orders-Feature-Sans-Text.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-13T16:20:00+00:00",
-   "title_ja": "来年のiPhone Proは大幅刷新か、四面ガラス仕様の噂",
-   "summary_ja": "来年のiPhone ProおよびPro Maxモデルは大幅な刷新が行われる見込みである。Bloombergのマーク・ガーマン記者が報じたもので、ベゼルがほぼ見えなくなり四方の端がカーブしたガラスを採用すると伝えられている。",
-   "category": "噂・リーク",
-   "importance": 4
   }
  ]
 }
