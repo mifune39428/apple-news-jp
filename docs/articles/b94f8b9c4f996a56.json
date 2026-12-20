@@ -1,0 +1,20 @@
+{
+ "id": "b94f8b9c4f996a56",
+ "title_ja": "macOS 27.3、対応外のネットワークで警告機能",
+ "summary_ja": "macOS 27.3 Golden Gateにおいて、低遅延AirPlayでHomePod mini 2をデフォルトスピーカーにする際、ネットワーク構成が非対応であれば警告が表示される仕様になった。環境が条件を満たしていない場合にユーザーへ通知する仕組み。",
+ "points": [
+  "macOS 27.3でネットワーク構成に関する警告機能が追加",
+  "HomePod mini 2の低遅延AirPlay接続時に要件を確認",
+  "2.4GHz帯のWi-Fi環境では警告が表示される仕様",
+  "6GHz帯のWi-Fiも現在のところ非サポート"
+ ],
+ "body": "Appleが提供を開始したmacOS 27.3 Golden Gateにおいて、Apple S10チップを搭載したHomePod mini 2をMacの低遅延なデフォルトスピーカーとして接続する際、ネットワーク構成が条件を満たしていない場合に警告が表示される仕様に変更されていることが報じられている。ソフトウェアやハードウェアの要件を満たしていても、利用しているネットワーク環境によってはシステム設定のサウンド項目に警告メッセージが現れる仕組みとなっている。\n\n具体的には、接続しているネットワークが2.4GHzのWi-Fiである場合に、選択したスピーカーへの低遅延AirPlayに対応していない旨の警告がシステム設定アプリのサウンドおよび出力項目に表示されるとされている。ユーザーはこの警告を確認した上で、サポートページなどを参考にネットワーク設定の見直しを行う必要がある。\n\n低遅延のAirPlayスピーカーとして設定できるのはHomePod mini 2およびHomePodの第2世代とされており、ネットワーク設定に関しては現在のところ6GHzのWi-Fiもサポート対象外となっていると伝えられている。そのため、HomePod mini 2をMacのデフォルトスピーカーとして導入を検討している場合は、事前のネットワーク環境の確認に注意が必要であると報じられている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261220-macos-27-3-low-latency-airplay-network-warning.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/10/HomePod-mini-2-logo-icon.webp",
+ "published": "2026-12-20T04:39:59+00:00"
+}
