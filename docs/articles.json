@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:41:46.898666+09:00",
+ "updated_at": "2026-12-20T11:48:40.483636+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -29,52 +29,157 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 281,
+ "detail_count": 282,
  "digest": {
-  "headline": "iOS 27.3やmacOS 27.3が正式リリース、AI分野での提携も拡大",
+  "headline": "iOS 27.3やmacOS 27.3が正式リリース、Siri AIの展開も進む",
   "points": [
    {
-    "text": "iOS 27.3やmacOS 27.3などの最新OSが一般向けにリリースされ、標準アプリの新機能追加や重要度の高い脆弱性の修正が行われました。",
+    "text": "AppleはiOS 27.3やmacOS 27.3などの最新OSアップデートを配信開始し、新機能の追加やキーチェーンの重大な脆弱性修正を行った。",
     "ids": [
      "e6af6f31f6db170c",
      "81c80877ddfefa1c",
-     "ec7ae95c24cb3783"
+     "70a7c21810a4c8c3"
     ]
    },
    {
-    "text": "AppleはSiri AIの回答にニュースコンテンツを組み込むため、複数の報道機関と商業提携を開始したと発表しました。",
+    "text": "Siriチームが次世代AIエージェントの開発を進めており、さらにAppleはSiri AIの回答にニュースを組み込むため複数の報道機関と提携した。",
     "ids": [
+     "b39cef206cdaac53",
      "d92c557b423fcf42"
     ]
    },
    {
-    "text": "AppleとGoogleの協業により、GoogleのAIモデルGemmaがAppleのNeural Engineを利用可能になりました。",
+    "text": "AppleとGoogleの協業により、GoogleのAIモデル「Gemma」がAppleのNeural Engineに対応し、Macでの長文要約などが高速化・省電力化された。",
     "ids": [
      "00d51b6adfcbefc2",
      "ad869e67449b70c2"
     ]
    },
    {
-    "text": "AppleがVision Proの製造をほぼ停止しており、在庫が間もなく底を突く見込みであると報じられています。",
+    "text": "次期iPhone 18シリーズのダミー画像や、iPhone 18eの仕様、スマートグラスなどのAIハードウェアに関する噂が報じられている。",
     "ids": [
-     "37970a93fe1f78ec",
-     "797955e02a7ecb83"
+     "382abaef8c12e0e2",
+     "85fc7bce840c9486",
+     "c72f0f068de53bd2"
     ]
    },
    {
-    "text": "2026年にMac ProやiPhone 16 Plusなどの販売が終了し、それぞれの後継や現行モデルに移行したと伝えられています。",
+    "text": "2026年にMac Proなどの製品が販売終了となり、Apple TV+では映画『グレイハウンド2』の2027年5月28日公開が発表された。",
     "ids": [
+     "996f1ac51e562680",
      "141b84454cac3243"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-17T05:43:08.699408+09:00",
-  "generated_at": "2026-12-20T05:43:10.025062+09:00",
+  "from": "2026-12-17T11:49:58.475904+09:00",
+  "generated_at": "2026-12-20T11:50:00.488935+09:00",
   "article_count": 24,
-  "sig": "d64bd413e58d"
+  "sig": "a2201fdc1db4"
  },
  "items": [
+  {
+   "id": "7d78e397596fce4f",
+   "url": "https://gori.me/it/174072",
+   "title_original": "サイバー保険の請求、1週間で141件。5月の10倍超に。年末年始に備えてiPhoneやMacを更新せよ",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/12/1797721043757-chris-yang-1tnS_BVy9Jk-unsplash-800x534.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T01:45:04+00:00",
+   "title_ja": "年末年始に備えiPhoneとMacのOS更新を推奨",
+   "summary_ja": "米国のサイバー保険請求が急増しており、AIを活用した攻撃への警戒が強まっている。日本でも年末年始の休暇を前に、所有するiPhoneやMacのOSを最新の状態へ更新し、パスワードの確認を行っておくことが重要だ。",
+   "category": "iPhone",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "7d20e4f958ac514e",
+   "url": "https://gori.me/macbookpro/174063",
+   "title_original": "MacBook ProのLinuxでCyberpunk 2077が70.65fps。macOSの96.6％の速さ",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2025/06/Talking-to-App-Developers-WWDC25-05-800x534.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T01:05:59+00:00",
+   "title_ja": "M5 Max搭載MacBook ProのLinux性能",
+   "summary_ja": "16インチのM5 Maxを搭載したMacBook ProにLinuxを導入しゲームを動作させた検証結果が公開された。高設定の『Cyberpunk 2077』でmacOS環境の約96.6％に相当するフレームレートを記録している。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "edf5891c7cf199ac",
+   "url": "https://iphone-mania.jp/goods-610275",
+   "title_original": "【レビュー】モバイルバッテリー2台を1台に！Belkinの45Wモデル",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/16/Belkin-BCP-10K.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T01:00:00+00:00",
+   "title_ja": "BelkinのApple Watch充電対応バッテリー",
+   "summary_ja": "Belkin製の「BoostCharge Proモバイルバッテリー10K」を実際に購入して使用したレビューが紹介されている。Apple Watchの充電機能も備えており、外出時の持ち運びを効率化できる製品だ。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "e3706d716f4a3e52",
+   "url": "https://applech2.com/archives/20261220-affinity-on-mac-app-store.html",
+   "title_original": "Canva、2025年10月にリリースした無料のクリエイティブアプリ「Affinity for Mac」をMac App Storeでもリリース。",
+   "source": "AAPL Ch.",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://applech2.com/wp-content/uploads/2025/10/Affinity-v3-by-Canva-logo-icon.webp",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T00:27:29+00:00",
+   "title_ja": "「Affinity for Mac」がMac App Storeに登場",
+   "summary_ja": "Canvaが提供する無料のクリエイティブアプリ「Affinity for Mac」が、Mac App Storeからダウンロード可能になった。詳細な情報は公式のリリースや関連リンクから確認できる。",
+   "category": "サービス・アプリ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "b39cef206cdaac53",
+   "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device",
+   "title_original": "Apple says its Siri team is building the ‘next generation of agents’",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T22:11:01+00:00",
+   "title_ja": "Apple、次世代AIエージェントの開発をSiriチームが担当",
+   "summary_ja": "AppleのSiriチームが、iPhoneなどのデバイス上で動作するAIエージェントの開発を進めていることが求人情報から明らかになった。世界最大規模のユーザーに向けて次世代エージェントの構築と展開を目指している。",
+   "category": "AI",
+   "importance": 5,
+   "has_detail": true
+  },
+  {
+   "id": "f126bb8022350d87",
+   "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on",
+   "title_original": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-19T20:55:20+00:00",
+   "title_ja": "財布に収まるAnkerの「SmartTrack Card E40」実機レビュー",
+   "summary_ja": "サードパーティ製アクセサリ向けに「探す」ネットワークが開放されて以降、多くのトラッカーが登場している。AnkerのSmartTrack Card E40は、財布にスッキリ収まる独自の形状を採用したアイテム。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "3bf838561cb2f6d6",
    "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data",
@@ -1720,7 +1825,8 @@
    "title_ja": "Apple Watch向けAIアプリが相次いで登場",
    "summary_ja": "Apple Watchに向けて、新しいAIを活用したアプリケーションが短期間の間に複数リリースされました。それぞれのアプリが持つ機能や、OSに標準搭載されているAI機能の便利な使いこなし方が紹介されています。",
    "category": "Apple Watch・ウェアラブル",
-   "importance": 3
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "eff277f97532a403",
@@ -6653,108 +6759,6 @@
    "summary_ja": "AppleはiOS 27.3をはじめとする各OSの最新版を配信開始した。中国でのApple Intelligence対応や、デザインが刷新されたヘルスケアアプリなどが含まれる大型アップデートとなっている。",
    "category": "ソフトウェア・OS",
    "importance": 5
-  },
-  {
-   "id": "34e1e4c1ddf421d9",
-   "url": "https://gori.me/apps/iphone-app-news/173825",
-   "title_original": "Claude、iPhoneとAndroidのウィジェットを作成可能に。Pro以上のベータ機能",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2026/12/1797276190700-Claude-make-your-own-ios-android-widgets-800x450.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T19:30:45+00:00",
-   "title_ja": "Claude、スマホのホーム画面用ウィジェット作成に対応",
-   "summary_ja": "Anthropicは、ClaudeアプリにおいてiPhoneなどのホーム画面に配置するウィジェット作成機能を追加した。上位プラン向けのベータ機能として提供されている。",
-   "category": "サービス・アプリ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "01657da884ccdfad",
-   "url": "https://www.apple.com/jp/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
-   "title_original": "Apple、27.3のソフトウェアアップデートによりSiri AIを強化し、さらに便利に",
-   "source": "Apple Newsroom 日本",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/tile/Apple-Siri-AI-hero-lp.jpg.og.jpg",
-   "official": true,
-   "mirror_group": "apple-newsroom",
-   "published": "2026-12-14T18:33:03.565000+00:00",
-   "title_ja": "Apple、Siri AIを強化するアップデート提供開始",
-   "summary_ja": "本日より提供が始まったソフトウェアアップデートにより、Siri AIの機能が強化された。複数のアプリをまたぐ複雑なタスクに対応し、対応言語もさらに拡充されている。",
-   "category": "AI",
-   "importance": 5,
-   "has_detail": true
-  },
-  {
-   "id": "3f6a60a5013e56fd",
-   "url": "https://www.apple.com/jp/newsroom/2026/12/things-to-try-with-siri-ai",
-   "title_original": "Siri AIで試すべき10のこと",
-   "source": "Apple Newsroom 日本",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://www.apple.com/newsroom/images/2026/12/things-to-try-with-siri-ai/tile/Apple-Siri-AI-hero-video-lp.jpg.og.jpg",
-   "official": true,
-   "mirror_group": "apple-newsroom",
-   "published": "2026-12-14T18:28:53.471000+00:00",
-   "title_ja": "最新アップデートで便利になったSiri AIの活用法",
-   "summary_ja": "本日配信されたソフトウェアアップデートにより、Siri AIの利便性が向上した。Apple製品での日々のタスクが、これまで以上に簡単にこなせるようになっている。",
-   "category": "AI",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "eb846d9707a39bb2",
-   "url": "https://www.apple.com/jp/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
-   "title_original": "再設計されたAppleのヘルスケアアプリが利用可能に",
-   "source": "Apple Newsroom 日本",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://www.apple.com/newsroom/images/2026/12/the-redesigned-apple-health-app-is-now-available/tile/Apple-Health-app-with-Apple-Intelligence-hero-lp.jpg.og.jpg",
-   "official": true,
-   "mirror_group": "apple-newsroom",
-   "published": "2026-12-14T18:21:12.179000+00:00",
-   "title_ja": "iOS 27.3などで刷新されたヘルスケアアプリが登場",
-   "summary_ja": "本日より、iOS 27.3およびiPadOS 27.3において、新たに設計されたヘルスケアアプリが利用可能になった。健康管理をサポートする新機能や体験が追加されている。",
-   "category": "ソフトウェア・OS",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "3530e3457924b521",
-   "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai",
-   "title_original": "10 things to try with Siri AI",
-   "source": "Apple Newsroom",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.apple.com/newsroom/images/2026/12/things-to-try-with-siri-ai/tile/Apple-Siri-prompts-hero-lp.jpg.og.jpg",
-   "official": true,
-   "mirror_group": "apple-newsroom",
-   "published": "2026-12-14T18:16:52.273000+00:00",
-   "title_ja": "Siri AIで試したい10の新機能が利用可能に",
-   "summary_ja": "本日配信されたソフトウェアアップデートにより、Siri AI機能がさらに進化し、各Apple製品での作業をこれまで以上に効率的かつ簡単にこなせるようになった。",
-   "category": "AI",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "99cc4eeb1139eea4",
-   "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available",
-   "title_original": "The redesigned Apple Health app is now available",
-   "source": "Apple Newsroom",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.apple.com/newsroom/images/2026/12/the-redesigned-apple-health-app-is-now-available/tile/Apple-Health-app-with-Apple-Intelligence-hero-lp.jpg.og.jpg",
-   "official": true,
-   "mirror_group": "apple-newsroom",
-   "published": "2026-12-14T18:16:05.552000+00:00",
-   "title_ja": "再設計された新しいAppleヘルスケアアプリが登場",
-   "summary_ja": "iOS 27.3およびiPadOS 27.3の提供開始に伴い、刷新されたヘルスケアアプリが利用可能になりました。新機能や健康管理をサポートする多彩なフィットネス体験がユーザー向けに提供されます。",
-   "category": "ソフトウェア・OS",
-   "importance": 5,
-   "has_detail": true
   }
  ]
 }

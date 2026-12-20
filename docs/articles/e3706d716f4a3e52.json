@@ -1,0 +1,20 @@
+{
+ "id": "e3706d716f4a3e52",
+ "title_ja": "「Affinity for Mac」がMac App Storeに登場",
+ "summary_ja": "Canvaが提供する無料のクリエイティブアプリ「Affinity for Mac」が、Mac App Storeからダウンロード可能になった。詳細な情報は公式のリリースや関連リンクから確認できる。",
+ "points": [
+  "CanvaがAffinity for MacをMac App Storeで配信開始",
+  "公式サイト版と同じ無料アプリとして提供",
+  "macOS 10.15以降のIntelおよびApple Siliconに対応",
+  "AI機能の利用にはCanva Proへの加入が必要"
+ ],
+ "body": "オーストラリアのCanvaは、デザインツール「Affinity」シリーズを開発する英Serif Labsの買収を経て、全ての機能を統合したオールインワンのクリエイティブデザインツールを展開している。公式サイトでMacおよびWindows向けアプリの提供を始めていたが、新たにMac版がAppleのMac App Storeでも配信されることになった。Mac App Store版のバージョンは公式サイト版と同じく3.3.4となっており、利用の際にはCanvaアプリへのログインが必須となる。\n\n対応環境はmacOS 10.15 Catalina以降となっており、Intelプロセッサを搭載したMacだけでなくApple Silicon搭載のMacもサポートしている。デザインや写真編集、ページレイアウトといったプロ向けの機能を一つのアプリ内でシームレスに行うことが可能で、ファイル形式を切り替えることなく作業を継続できる仕様となっている。基本機能は無料で利用できるため、Mac App Storeを通じて手軽に導入やアップデート管理を行いたいユーザーにとって便利な選択肢となる。\n\nなお、AI生成塗りつぶし機能やAI生成拡張といったAIを活用した機能を利用する場合には、有料のCanva Proサブスクリプションへの登録が必要となる。月額プランと年間プランが用意されており、これらを契約することで高度なAI機能へのアクセスが可能になる仕組みだ。公式サイト版と同様に無料公開されているため、Mac App Storeからの自動アップデートなどの利便性を求める場合は、ストアページからダウンロードして確認してみるとよいだろう。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261220-affinity-on-mac-app-store.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "サービス・アプリ",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2025/10/Affinity-v3-by-Canva-logo-icon.webp",
+ "published": "2026-12-20T00:27:29+00:00"
+}
