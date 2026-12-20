@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:30:22.648005+09:00",
+ "updated_at": "2026-12-21T05:54:37.669631+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -29,12 +29,12 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 293,
+ "detail_count": 292,
  "digest": {
-  "headline": "iOS 27.3などの最新OSがリリースされ、SiriやAI機能も強化",
+  "headline": "iOS 27.3などの最新OSアップデート配信や、Siriの機能強化に関する動き",
   "points": [
    {
-    "text": "Appleは、iOS 27.3やmacOS 27.3などの最新OSアップデートをリリースし、キーチェーンの重大な脆弱性修正や各アプリの新機能追加が行われました。",
+    "text": "AppleはiOS 27.3やmacOS 27.3などの最新OSアップデートをリリースし、標準アプリの新機能追加や重要度の高いセキュリティ修正が行われた。",
     "ids": [
      "e6af6f31f6db170c",
      "81c80877ddfefa1c",
@@ -42,35 +42,122 @@
     ]
    },
    {
-    "text": "Siriチームが次世代AIエージェントの開発を進めているほか、Siri AIにニュースコンテンツを組み込むためAppleが複数報道機関と商業提携を開始したと発表されました。",
+    "text": "Siriチームが次世代AIエージェントの開発を進めているほか、Siri AIの回答にニュースコンテンツを組み込むため複数の報道機関と商業提携を開始したと発表された。",
     "ids": [
      "b39cef206cdaac53",
      "d92c557b423fcf42"
     ]
    },
    {
-    "text": "AppleとGoogleの協業により、GoogleのAIモデル「Gemma」がAppleのNeural Engineに対応し、Macでの高速化や省電力化が図られています。",
+    "text": "公正取引委員会によると、Appleは2027年にも日本国内のiPhoneユーザーが他社製スマートウォッチからメッセージ通知へ直接返信できるよう機能を開放する方針である。",
+    "ids": [
+     "d11d69fa96f368ae"
+    ]
+   },
+   {
+    "text": "AppleとGoogleの協業により、GoogleのAIモデル「Gemma」がAppleのNeural Engineに対応し、Mac上で高速かつ省電力な処理が利用可能になった。",
     "ids": [
      "00d51b6adfcbefc2",
      "ad869e67449b70c2"
     ]
    },
    {
-    "text": "2026年にはMac ProやiPhone 16 Plusなどの販売が終了し、次期iPhone 18やスマートグラスなどの噂やリーク情報も報じられています。",
+    "text": "次期iPhone 18やiPhone 18eに関して、カメラの出っ張りがないデザインに変更される可能性や、6.3型のディスプレイを搭載してDynamic Islandが採用されると報じられている。",
     "ids": [
-     "382abaef8c12e0e2",
      "85fc7bce840c9486",
      "c72f0f068de53bd2"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-18T01:32:29.053802+09:00",
-  "generated_at": "2026-12-21T01:32:32.496924+09:00",
+  "from": "2026-12-18T05:55:31.264826+09:00",
+  "generated_at": "2026-12-21T05:55:33.864742+09:00",
   "article_count": 24,
-  "sig": "ee3cdcd8ad8e"
+  "sig": "1559a8142c32"
  },
  "items": [
+  {
+   "id": "590dc8141ef77039",
+   "url": "https://appleinsider.com/articles/26/12/20/save-up-to-1000-during-bhs-last-call-apple-holiday-sale",
+   "title_original": "Save up to $1,000 during B&H's last-call Apple holiday sale",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70332-148250-bh-photo-last-minute-apple-deals-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T20:12:15+00:00",
+   "title_ja": "米B&H、Apple製品のホリデーセール開催",
+   "summary_ja": "米国の家電量販店B&Hが、現行モデルや旧モデルのApple製品を対象としたホリデーセールを実施している。Mac StudioやMacBook Airなどが最大1000ドル引きで販売されている。",
+   "category": "ビジネス・業績",
+   "importance": 2
+  },
+  {
+   "id": "2b36901ec7dce586",
+   "url": "https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen",
+   "title_original": "Apple TV's 'Silo' spinoff could be called 'Evergreen'",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70330-148245-67426-141926-silohead-xl-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T19:23:39+00:00",
+   "title_ja": "Apple TVの人気ドラマ「Silo」のスピンオフか",
+   "summary_ja": "Apple TVでヒットしているSFドラマ「Silo」のスピンオフ作品が制作に向けて動いており、パイロット版のキャスト選考が進んでいる。仮タイトルとして「Evergreen」と呼ばれているという。",
+   "category": "サービス・アプリ",
+   "importance": 3
+  },
+  {
+   "id": "e51d104ee5eaf9fb",
+   "url": "https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats",
+   "title_original": "Grok Build uses AI to compile iOS apps in a cloud virtual Mac, with caveats",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70331-148247-grokbuild1-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T19:19:44+00:00",
+   "title_ja": "Grok Build、クラウドの仮想MacでiOSアプリ作成へ",
+   "summary_ja": "AIを活用した開発ツール「Grok Build」に、macOSの仮想マシンを利用してクラウド上でiPhoneアプリを構築する機能がベータ版として追加された。ただし、ローカルのMac環境の完全な代替にはならない。",
+   "category": "AI",
+   "importance": 3
+  },
+  {
+   "id": "d11d69fa96f368ae",
+   "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan",
+   "title_original": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T17:44:44+00:00",
+   "title_ja": "日本国内、iPhoneの通知返信を他社製時計に開放へ",
+   "summary_ja": "公正取引委員会によると、Appleは2027年にも日本国内のiPhoneユーザーが他社製スマートウォッチからメッセージ通知へ直接返信できるよう機能を開放する方針である。",
+   "category": "iPhone",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "e237582255269a60",
+   "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad",
+   "title_original": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T17:17:42+00:00",
+   "title_ja": "次期iOSに期待するiPad風の改善点",
+   "summary_ja": "海外メディアが、iPhoneでの体験向上に向けて次期OSで実装してほしい改善点を複数挙げている。ハードウェアの進化に加え、ソフトウェア面でのさらなるブラッシュアップを求めている。",
+   "category": "ソフトウェア・OS",
+   "importance": 1,
+   "has_detail": true
+  },
   {
    "id": "c796bd668195b30e",
    "url": "https://iphone-mania.jp/mac-610604",
@@ -2240,6 +2327,23 @@
    "summary_ja": "Macのストレージ拡張やバックアップに便利な外付けSSDは、高速かつ軽量な点が魅力です。ポータブル型はMacBookからの給電が可能で持ち運びに適しています。一方で、AIデータセンターの需要増に伴い世界的な価格高騰が続いており、購入時には注意が必要です。",
    "category": "Mac",
    "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "94cddbbf278a1d33",
+   "url": "https://www.cultofmac.com/news/chatgpt-comes-to-apple-watch-steals-siri-tricks",
+   "title_original": "ChatGPT comes to Apple Watch and steals more of Siri’s tricks",
+   "source": "Cult of Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Apple-Watch-ChatGPT-app_01.jpg.webp",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-18T08:45:19+00:00",
+   "title_ja": "ChatGPTアプリがApple Watchで利用可能に、Siri機能を拡張",
+   "summary_ja": "OpenAIのAIアシスタントChatGPTが専用アプリとしてApple Watchに登場し、腕元で対話型AIを利用できるようになった。これにより、Siriの一部機能を補完し、ユーザー体験が広がる。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 3,
    "has_detail": true
   },
   {
@@ -6663,106 +6767,6 @@
    "summary_ja": "1月11日に予定されるEpic Gamesとの最高裁弁論を前に、Appleが事前書面を提出した。最高裁がAppleによる命令の「精神」への違反を認めるかが裁判のポイントとなる。Apple側は明確な法律の文言と過去の判例を根拠に従来の主張を繰り返している。",
    "category": "ビジネス・業績",
    "importance": 3
-  },
-  {
-   "id": "c167b2b3ed151a42",
-   "url": "https://gori.me/ios/ios-news/173841",
-   "title_original": "ヘルスケアアプリ、iOS 27.3で大幅進化。ヘルス年齢と12種類の身体評価を追加",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2026/12/1797282037291-Apple-Health-app-with-Apple-Intelligence-hero-800x534.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T22:05:09+00:00",
-   "title_ja": "iOS 27.3でヘルスケアアプリが進化、ヘルス年齢や12の身体評価を追加",
-   "summary_ja": "iOS 27.3およびiPadOS 27.3にて、ヘルスケアアプリが刷新され日本語を含む10言語に対応した。時間帯で変わるインサイトや「ヘルス年齢」、自宅で行える12種類の身体評価などの新機能が導入されている。さらにFitness+には4週間のジムトレーニングが追加された。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "241c2933ef90294f",
-   "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent",
-   "title_original": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2024/03/google-gemini.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:55:28+00:00",
-   "title_ja": "Google、iPhone向けGeminiアプリにタスク代行エージェント機能を追加",
-   "summary_ja": "GoogleはiPhone向けGeminiアプリに、バックグラウンドでタスクをこなすエージェント機能を追加した。毎日の予定確認や重要メールの通知、買い物や店舗への電話などを会話形式で実行できる。",
-   "category": "AI",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "941050463c0c919f",
-   "url": "https://sixcolors.com/podcast/2026/12/upgrade-650-the-function-of-the-bumping",
-   "title_original": "(Podcast) Upgrade 650: The Function of the Bumping",
-   "source": "Six Colors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:53:00+00:00",
-   "title_ja": "ポッドキャスト番組で2027年のAppleの動向を予想",
-   "summary_ja": "ポッドキャスト番組「Upgrade」の最新回において、2027年に向けたAppleの計画や予測について議論が交わされた。あわせて、直近のwatchOSに関する変更点についても言及されている。",
-   "category": "その他",
-   "importance": 2
-  },
-  {
-   "id": "6e864395227df0d2",
-   "url": "https://gori.me/ios/ios-news/173832",
-   "title_original": "Siri AIって便利なの？Appleが教えてくれた「試してほしい10のこと」",
-   "source": "gori.me",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://gori.me/uploads/2026/06/WWDC26-OS-Keynote-Presentation-Photos-341-800x534.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:35:37+00:00",
-   "title_ja": "Appleが紹介するSiri AIの便利な活用法10選",
-   "summary_ja": "Appleが公開した、Siri AIを活用して試してほしい10の機能が紹介されている。メールの一括整理やSafariのページを踏まえた回答など、様々な場面での活用法がベータ版として提供されている。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "f23722a2565f13f3",
-   "url": "https://appleinsider.com/articles/26/12/14/hands-on-with-ios-273-siri-recaps-face-unlock-health-app-more",
-   "title_original": "Hands on with iOS 27.3: Siri Recaps, Face Unlock, Health app, & more",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70240-148093-iOS-273-Update-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:26:50+00:00",
-   "title_ja": "iOS 27.3が正式リリース、新機能やSiriの強化点を解説",
-   "summary_ja": "Appleは数週間のテストを経て、一般向けにiOS 27.3を正式リリースした。新機能としてSiriの要約機能や顔認証関連の改善、ヘルスケアアプリのアップデートなどが含まれている。",
-   "category": "ソフトウェア・OS",
-   "importance": 4
-  },
-  {
-   "id": "f56e2c4b08f69f3c",
-   "url": "https://applech2.com/archives/20261215-apple-scan-icloud-public-links-macos-ios-27-3.html",
-   "title_original": "macOS 27 Golden GateやiOS 27では、iCloud写真やiCloud Driveで「リンクを知っている人はだれでも」共有を行うと有害なコンテンツがないかチェックされ、最悪の場合Appleアカウントが無効化される可能性があるので注意を。",
-   "source": "AAPL Ch.",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://applech2.com/wp-content/uploads/2024/09/iCloud-2024-logo-icon.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:23:56+00:00",
-   "title_ja": "iCloudのリンク共有における有害コンテンツチェックに注意",
-   "summary_ja": "iCloud写真やiCloud Driveのリンク共有機能において、有害コンテンツの自動チェックが行われる仕様となっている。規約に抵触した場合、最悪の場合はAppleアカウントが無効化される恐れがある。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
   }
  ]
 }
