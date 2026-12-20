@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:22:19.964859+09:00",
+ "updated_at": "2026-12-21T01:30:22.648005+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -29,12 +29,12 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 291,
+ "detail_count": 293,
  "digest": {
-  "headline": "Appleの最新OSアップデート配信やSiriのAI強化、次期製品の噂まとめ",
+  "headline": "iOS 27.3などの最新OSがリリースされ、SiriやAI機能も強化",
   "points": [
    {
-    "text": "AppleはiOS 27.3やmacOS 27.3などの最新OSアップデートを一般向けにリリースし、新機能の追加やキーチェーンの重大な脆弱性修正を行いました。",
+    "text": "Appleは、iOS 27.3やmacOS 27.3などの最新OSアップデートをリリースし、キーチェーンの重大な脆弱性修正や各アプリの新機能追加が行われました。",
     "ids": [
      "e6af6f31f6db170c",
      "81c80877ddfefa1c",
@@ -42,28 +42,21 @@
     ]
    },
    {
-    "text": "Siriチームがデバイス上で動作する次世代AIエージェントの開発を進めており、ニュース出版社と提携して最新情報を音声提供する取り組みも開始されています。",
+    "text": "Siriチームが次世代AIエージェントの開発を進めているほか、Siri AIにニュースコンテンツを組み込むためAppleが複数報道機関と商業提携を開始したと発表されました。",
     "ids": [
      "b39cef206cdaac53",
      "d92c557b423fcf42"
     ]
    },
    {
-    "text": "GoogleのAIモデルGemmaがAppleのNeural Engineに対応し、MacでのローカルAI利用による省電力化や高速化が図られています。",
+    "text": "AppleとGoogleの協業により、GoogleのAIモデル「Gemma」がAppleのNeural Engineに対応し、Macでの高速化や省電力化が図られています。",
     "ids": [
      "00d51b6adfcbefc2",
      "ad869e67449b70c2"
     ]
    },
    {
-    "text": "Mac ProやPro Display XDRなどの製品が2026年に販売を終了したほか、Vision Proは生産がほぼ停止し在庫減少で製品終了の懸念があると報じられています。",
-    "ids": [
-     "141b84454cac3243",
-     "37970a93fe1f78ec"
-    ]
-   },
-   {
-    "text": "次期iPhoneやスマートグラスなどのAIハードウェア、スマートグラスやロボットアームなどの将来的な製品展開について様々な噂が報じられています。",
+    "text": "2026年にはMac ProやiPhone 16 Plusなどの販売が終了し、次期iPhone 18やスマートグラスなどの噂やリーク情報も報じられています。",
     "ids": [
      "382abaef8c12e0e2",
      "85fc7bce840c9486",
@@ -72,12 +65,46 @@
    }
   ],
   "days": 3,
-  "from": "2026-12-17T20:31:30.331756+09:00",
-  "generated_at": "2026-12-20T20:31:32.684317+09:00",
+  "from": "2026-12-18T01:32:29.053802+09:00",
+  "generated_at": "2026-12-21T01:32:32.496924+09:00",
   "article_count": 24,
-  "sig": "228c65f21bd1"
+  "sig": "ee3cdcd8ad8e"
  },
  "items": [
+  {
+   "id": "c796bd668195b30e",
+   "url": "https://iphone-mania.jp/mac-610604",
+   "title_original": "MacBook Proが追い風に〜SamsungのIT向けOLED売上70%増予測",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/20/th_MacBook-Air-OLED.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T15:05:00+00:00",
+   "title_ja": "SamsungのIT向け有機EL売上高が70%増予測、MacBook Proが影響か",
+   "summary_ja": "調査会社Omdiaの予測によると、2027年におけるSamsung DisplayのIT製品向け有機ELパネル売上高が前年同期比で70%増加する見通しです。この急成長の背景には、MacBook Proへのディスプレイ採用や需要増加が追い風として寄与していると分析されています。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "485afb2cc1b9186f",
+   "url": "https://iphone-mania.jp/apple-610587",
+   "title_original": "ホンダ車がiPhoneのウォレットアプリのデジタルキー対応リストに追加か",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/20/IMG_8940.jpeg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T11:52:27+00:00",
+   "title_ja": "ホンダ車がiPhoneのウォレットアプリ用デジタルキーに対応か",
+   "summary_ja": "Appleが提供するデジタルキーの対応リストに、ホンダが加わった可能性がコードの解析によって浮上しました。WWDC25で発表されたAcuraに続く動きとみられます。現時点では具体的な提供時期などの詳細は判明していません。",
+   "category": "噂・リーク",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "8cdf44e749887d7e",
    "url": "https://iphone-mania.jp/iwatch-610600",
@@ -93,6 +120,23 @@
    "summary_ja": "Appleが2026年12月21日の「世界瞑想デー」に合わせて、Apple Watchのアクティビティチャレンジ「ワールドメディテーションデーチャレンジ」を開催する。当日に5分間以上のマインドフル時間を記録することで限定バッジを獲得できる。心身を整えつつ挑戦したいイベントだ。",
    "category": "Apple Watch・ウェアラブル",
    "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "0b846e310a6e304a",
+   "url": "https://www.macworld.com/article/3314056/get-hr-block-deluxe-state-2026-for-your-mac-for-39-99.html",
+   "title_original": "Get H&R Block Deluxe + State 2026 for your Mac for $39.99",
+   "source": "Macworld",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314056-0-45441400-1797753648-HR-Block-1.jpg?quality=50&strip=all",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-20T08:00:49+00:00",
+   "title_ja": "Mac用確定申告ソフト「H&R Block 2026」が39.99ドルでセール中",
+   "summary_ja": "Mac向け税務計算ソフト「H&R Block Deluxe + State 2026」が、定価から割引された39.99ドルで販売されています。対話形式の質問に答えることで、住宅ローンや株式投資などの複雑な控除手続きをスムーズに進められるよう設計されています。",
+   "category": "サービス・アプリ",
+   "importance": 1,
    "has_detail": true
   },
   {
@@ -1560,6 +1604,22 @@
    "importance": 3
   },
   {
+   "id": "e3033bfb98387fb9",
+   "url": "https://www.macworld.com/article/668978/feature-best-magsafe-magnetic-portable-battery-packs-power-banks-for-iphone.html",
+   "title_original": "Best magnetic power banks and MagSafe portable chargers for iPhone 2026",
+   "source": "Macworld",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.macworld.com/wp-content/uploads/2026/10/668978-0-49920400-1792508338-Magnetic-power-banks-for-iPhone-MagSafe-Qi2-battery-packs.jpg?quality=50&strip=all",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-18T17:05:00+00:00",
+   "title_ja": "iPhone向けおすすめMagSafeモバイルバッテリー",
+   "summary_ja": "ケーブル不要で手軽にiPhoneを充電できるMagSafe対応のワイヤレスモバイルバッテリーを解説している。各種モデルの検証や、外出時のバッテリー切れ対策として役立つ製品を紹介する。",
+   "category": "iPhone",
+   "importance": 2
+  },
+  {
    "id": "ec7ae95c24cb3783",
    "url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3",
    "title_original": "10 New Things Your iPhone Can Do in iOS 27.3",
@@ -2062,7 +2122,8 @@
    "title_ja": "ホリデーシーズンに向けたMacBookの割引セール",
    "summary_ja": "クリスマス直前のセールにおいて、MacBook AirやMacBook Proがお得な割引価格で販売されています。M5チップを搭載したモデルなどがブラックフライデーと同等の特価で提供されています。",
    "category": "Mac",
-   "importance": 3
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "996f1ac51e562680",
@@ -2078,7 +2139,8 @@
    "title_ja": "Apple TV+映画『グレイハウンド2』2027年5月28日公開",
    "summary_ja": "トム・ハンクス主演のApple TV+オリジナル映画『グレイハウンド』の続編が制作決定し、2027年5月28日の公開が正式に発表された。シリーズは配信開始から6年でトップ10常連の人気を誇り、同じ監督陣が携わるとみられ、視聴数の高さが続編制作を後押しした。",
    "category": "サービス・アプリ",
-   "importance": 4
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "bcf38875190a8b48",
@@ -6701,73 +6763,6 @@
    "category": "ソフトウェア・OS",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "4fd5ed236fef73c8",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates",
-   "title_original": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-   "source": "Daring Fireball",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/tile/Apple-Siri-AI-hero-lp.jpg.og.jpg?202612141946",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:22:58+00:00",
-   "title_ja": "Appleが27.3アップデートでSiri AIを拡張、写真整理やメール移動など対応",
-   "summary_ja": "Appleはソフトウェアアップデート27.3を通じてSiri AIの機能を拡張しました。より会話的かつ個人に合わせた対応が可能になり、標準アプリをまたいだ複雑なタスクを実行できます。例えば旅行写真のアルバム化や特定メールのフォルダ移動など、音声コマンドによる高度な操作を実現しています。",
-   "category": "AI",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "48287c90e67f9113",
-   "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3",
-   "title_original": "iOS 27.3 just upgraded iPhone Duo with three new features",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-18.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:18:16+00:00",
-   "title_ja": "iOS 27.3がリリース、折りたたみモデル「iPhone Duo」に3つの新機能",
-   "summary_ja": "Appleの折りたたみモデルであるiPhone Duo向けに、iOS 27.3の配信が開始されました。今回のアップデートにより、新機能が3つ追加されています。折りたたみ端末ならではの利便性を高める複数の機能更新が含まれています。",
-   "category": "iPhone",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "411f14b728b6572a",
-   "url": "https://www.macworld.com/article/3313114/apple-sidelines-siri-recap-and-live-rewind-from-latest-watchos-update.html",
-   "title_original": "Apple sidelines Siri Recap and Live Rewind from latest watchOS update",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/12/3313114-0-67274700-1797283033-Live-Rewind-3.jpg?quality=50&strip=all",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:17:14+00:00",
-   "title_ja": "watchOS 27.3で注目機能「Siri Recap」などの提供が見送られる",
-   "summary_ja": "Apple Watch Series 12とUltra 4の目玉機能とされていた「Siri Recap」と「Live Rewind」が、本日配信されたwatchOS 27.3に含まれなかったことが分かりました。年内提供が予告されていたオーディオインテリジェンス機能ですが、今回のアップデートでの実装は見送りとなっています。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "8dedc8fff854edf0",
-   "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant",
-   "title_original": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-14T21:02:11+00:00",
-   "title_ja": "Appleが「Xcode 27.3」をリリース、GitHub Copilotに対応",
-   "summary_ja": "Appleは開発環境の最新版となるXcode 27.3をリリースしました。内蔵コーディングアシスタントの機能が拡張され、GitHub Copilotが新たにサポートされています。さらに、AIコーディングエージェントの機能拡張など複数の新機能が追加されました。",
-   "category": "ソフトウェア・OS",
-   "importance": 3
   }
  ]
 }
