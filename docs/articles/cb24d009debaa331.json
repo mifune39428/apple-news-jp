@@ -1,0 +1,20 @@
+{
+ "id": "cb24d009debaa331",
+ "title_ja": "Apple、Apple Silicon向けにmacOSのアップデートを提供",
+ "summary_ja": "AppleはApple Silicon搭載Macに向けて、BoringSSLやiCloudプライベートリレーに関連するWebKitの脆弱性を修正したアップデートをリリースした。セキュリティの安全性を高めるための重要な更新となっている。",
+ "points": [
+  "Apple Silicon Mac向けにmacOS Golden Gate 27.3.1がリリースされた",
+  "ネットワーク通信を傍受できるBoringSSLの脆弱性が修正された",
+  "iCloudプライベートリレーのWebKitに関する脆弱性も対処された",
+  "セキュリティ研究者によってIPアドレス漏洩問題が指摘されていた"
+ ],
+ "body": "Appleは現地時間2026年12月21日、Apple Silicon Macを対象としたアップデート「macOS Golden Gate 27.3.1」をリリースした。先に行われた「macOS 27.3 Golden Gate」のリリースに続くもので、今回は2件の脆弱性を修正するホットフィックスとして提供されている。今回のアップデートでは、すべてのApple製OS向けに提供されたBoringSSLに関する脆弱性と、macOS固有となるiCloudプライベートリレーに関するWebKitの脆弱性がそれぞれ修正された。\n\nBoringSSLの脆弱性では、ネットワーク上で特権的な位置にいる攻撃者による通信傍受の可能性が指摘されており、証明書の検証を強化することで対処されている。また、iCloudプライベートリレーに関しては、同機能が有効であるにもかかわらず悪意のあるWebサイトによってユーザーのIPアドレスが特定されてしまうというWebKitの脆弱性が含まれていた。この問題は、セキュリティ研究グループによってWebTransportに関連する仕様変更の過程で発生したとみられる挙動として指摘されていたものであり、今回の迅速なアップデートによって修正に至ったと伝えられている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261222-macos-2731-golden-gate-hotfix.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 4,
+ "image": "https://applech2.com/wp-content/uploads/2026/09/macOS-27-Golden-Gate-logo-icon.webp",
+ "published": "2026-12-21T22:55:35+00:00"
+}

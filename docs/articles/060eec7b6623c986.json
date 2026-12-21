@@ -1,0 +1,20 @@
+{
+ "id": "060eec7b6623c986",
+ "title_ja": "全OS向けに脆弱性を修正するHotfixがリリース",
+ "summary_ja": "Appleは各OS向けに、BoringSSLの脆弱性を修正するHotfixとなるバージョン27.3.1をリリースした。macOSやiOS、iPadOS、visionOSなど全プラットフォームが対象となっている。",
+ "points": [
+  "Appleが各OSのHotfixとなるv27.3.1をリリース",
+  "BoringSSLの脆弱性を修正するセキュリティアップデート",
+  "通信傍受の恐れがある脆弱性が対象となっている",
+  "全デバイスのアップデート状況を確認することが推奨される"
+ ],
+ "body": "Appleは現地時間2026年12月21日付けで、最新のApple OS向けにセキュリティ修正を目的としたHotfixとなる各OSのバージョン27.3.1をリリースしたと報じられている。先に行われたアップデートに続く今回の配信では、MacやiPhone、iPadなどの各デバイスを対象とした重要なセキュリティ上の問題の修正が含まれていることが伝えられている。\n\n公開されたセキュリティ情報によると、今回のアップデートではBoringSSLに存在する脆弱性が修正されているとされる。この問題はOpenAI Codex SecurityおよびAnthropic Researchチームによって発見されたもので、ネットワーク上で特権的な位置にいる攻撃者によって通信が傍受される可能性があるものと伝えられている。詳細な情報は現時点で明らかにされていないものの、SSL/TLSライブラリに関連する重要な修正となっている。\n\n今回の修正は最新のOS環境にとどまらず、過去のOSバージョンにまで及ぶ広範囲なものとなっていると報じられている。そのため、利用しているデバイスの安全性を確保するためには、MacやiPhone、iPadをはじめとするすべてのAppleデバイスにおいて、速やかにアップデートの適用状況を確認することが強く推奨されている状況である。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261222-appleos-27-3-1-hotfixe-boringssl-cve-2026-114015.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 4,
+ "image": "https://applech2.com/wp-content/uploads/2026/06/Apple-OS-27-logo-icon.webp",
+ "published": "2026-12-21T20:22:37+00:00"
+}

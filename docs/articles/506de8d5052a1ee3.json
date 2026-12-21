@@ -1,0 +1,19 @@
+{
+ "id": "506de8d5052a1ee3",
+ "title_ja": "Apple、サポート終了のmacOS Sonomaにも修正パッチ",
+ "summary_ja": "Appleは最新のmacOS各バージョンに加え、すでにセキュリティサポートを終了しているmacOS 14 Sonomaに対してもアップデートを配信した。BoringSSLの脆弱性を修正する重要なパッチが含まれている。",
+ "points": [
+  "AppleがBoringSSLの脆弱性を修正するアップデートを配信",
+  "サポート終了済みのmacOS Sonomaも対象に含まれている",
+  "ネットワーク通信の傍受を防ぐ重要なセキュリティ修正となる"
+ ],
+ "body": "Appleは現地時間2026年12月21日、macOS 26 TahoeやmacOS 15 Sequoiaに加え、すでにセキュリティサポートを終了しているmacOS 14 Sonomaに対しても、それぞれアップデートをリリースしたと報じられている。今回のアップデートで修正されたのは、ネットワーク上で特権的な位置にいる攻撃者が通信を傍受できる可能性があるBoringSSLの脆弱性のみとなっている。\n\n通常、Appleは最新のmacOSとその2世代前までのバージョンにのみセキュリティサポートを提供するため、サポート対象外となっていたmacOS Sonomaへの対応は異例の措置とされている。対象となった脆弱性は米サイバーセキュリティ・社会基盤安全保障庁によって深刻度が上から2番目に高いHighと評価されており、影響範囲の大きさが考慮されたとみられている。\n\nまた、macOS 26 TahoeとmacOS 15 Sequoiaに向けては、同じBoringSSLの脆弱性を修正したSafari 27.3.1も同時にリリースされている。Macユーザーに向けて、速やかなアップデートの適用が推奨されている状況である。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261222-macos-14-15-26-boringssl-security-update.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 4,
+ "image": "https://applech2.com/wp-content/uploads/2023/06/macOS-14-Sonoma-logo-icon.jpg",
+ "published": "2026-12-21T23:12:53+00:00"
+}

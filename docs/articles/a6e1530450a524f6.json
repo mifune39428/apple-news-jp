@@ -1,0 +1,19 @@
+{
+ "id": "a6e1530450a524f6",
+ "title_ja": "Apple、ゼロデイ脆弱性などを修正するiOS/iPadOS 27.3.1を配信",
+ "summary_ja": "Appleは、iPhoneやiPad向けにセキュリティアップデート「iOS/iPadOS 27.3.1」をリリースしました。BoringSSLやiCloudプライベートリレーに関するWebKitの脆弱性のほか、すでに悪用された可能性のある1件のゼロデイ脆弱性が修正されています。",
+ "points": [
+  "AppleがiPhoneやiPad向けにiOS/iPadOS 27.3.1をリリースした。",
+  "BoringSSLやiCloudプライベートリレーに関する脆弱性など計3件が修正された。",
+  "MobileBackupの脆弱性は既に悪用された可能性があるゼロデイ脆弱性とされる。"
+ ],
+ "body": "Appleは、iPhoneおよびiPad向けにセキュリティアップデートとなる「iOS/iPadOS 27.3.1」をリリースした。直近でSiri AI機能を強化したiOS/iPadOS 27.3が公開されたばかりであったが、それに続くHotfixとして今回のアップデートが提供される形となった。今回のアップデートでは、合計3件の脆弱性が修正されており、対応を急ぐ内容となっている。\n\n修正された問題の一つであるBoringSSLの脆弱性は、ネットワーク上で特権的な位置にいる攻撃者によって通信が傍受される可能性があるものであり、全てのApple製OSに向けてHotfixが提供されている。また、iCloudプライベートリレーが有効な状態であっても、悪意あるウェブサイトによってユーザーのIPアドレスが特定されてしまうWebKitの脆弱性も含まれており、これについてはMyskによって発見されたと報じられている。\n\nさらに、悪意を持って作成されたSQLiteデータベースを処理することで任意のコードが実行される可能性があるMobileBackupの脆弱性も修正対象となっている。このMobileBackupの脆弱性については、既に実際の攻撃で悪用された可能性があるとの報告をAppleが認識しているゼロデイ脆弱性とされているため、iPhoneやiPadのユーザーは速やかにアップデートを適用することが推奨される。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261222-ios-ipados-27-3-1-hotfixe.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 5,
+ "image": "https://applech2.com/wp-content/uploads/2026/06/Apple-OS-27-logo-icon.webp",
+ "published": "2026-12-21T20:43:46+00:00"
+}
