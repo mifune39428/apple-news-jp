@@ -1,0 +1,19 @@
+{
+ "id": "e2568375adb53e54",
+ "title_ja": "23年の経験が教えるMac管理とAI活用",
+ "summary_ja": "ポッドキャスト番組において、長年のMacコンサルティング経験から得たベンダー管理やデバイス運用、AIサポートの重要性が語られている。企業でのApple製品導入における知見が紹介された。",
+ "points": [
+  "ポッドキャスト番組でMacの法人向け管理を特集",
+  "23年の経験を持つコンサルタントが出演",
+  "コロナ禍によるリモートワーク移行を議論"
+ ],
+ "body": "海外のApple専門メディア9to5Macのポッドキャスト番組「Apple @ Work」の最新エピソードについて報じられている。今回の放送では、企業向けのMac管理において23年の経験を持つSecond Son Consultingのロブ・カルバート氏がゲストとして出演し、ビジネス環境におけるApple製デバイスの運用管理について議論が交わされた。番組内では、新型コロナウイルス感染症の流行がきっかけとなり、ロサンゼルス周辺のわずか2時間圏内だったクライアント対応エリアが、一晩で全国規模のリモートワーク体制へと変化した実態などが取り上げられている。さらに、マネージドサービスプロバイダー（MSP）にとってマルチテナント型のデバイス管理がなぜ重要であるかといったトピックについても触れられており、長年のコンサルティング経験から得られた知見が語られている内容となっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 2,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-22T11:00:00+00:00"
+}
