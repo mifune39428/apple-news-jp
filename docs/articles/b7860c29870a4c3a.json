@@ -1,0 +1,19 @@
+{
+ "id": "b7860c29870a4c3a",
+ "title_ja": "HomePodのSiri AI有効化、一部のサードパーティ製家電に影響か",
+ "summary_ja": "Appleは、ホームアプリでSiri AIを有効にすると一部のサードパーティ製スマート家電でSiriが利用できなくなる可能性があると警告している。これはHomePod mini 2向けソフトのアップデート後に判明した。",
+ "points": [
+  "HomePodでSiri AIを有効化すると一部のアクセサリでSiriが使えなくなる",
+  "問題の原因は一部のサードパーティ製アクセサリが従来のSiriに依存しているため",
+  "影響を受ける具体的な製品は明かされていないが設定から従来型への切り替えが可能"
+ ],
+ "body": "ホームアプリでSiri AI機能を有効にすると、一部の他社製スマートホームアクセサリでSiriが利用できなくなる可能性があるとAppleが案内している。この警告は、HomePodソフトウェアのアップデートによりHomePod mini 2などでSiri AIが利用可能になってから約1週間後に公開されたサポートドキュメントで明らかにされた。一部のサードパーティ製アクセサリは従来型のSiriに合わせて開発されていることが原因と説明されている。\n\n現時点で、どのようなアクセサリが影響を受けるのかについての具体的な製品名は発表されていない。しかし、一部の他社製デバイスにおけるSiriの動作仕様からその手がかりが示されている。もしこの問題が発生した場合でも、HomePodスピーカーの本体設定を変更することで再びSiriが正常に動作するようになるとしている。\n\n機能を元に戻すには、iPhoneやiPadなどのホームアプリから「ホーム設定」に進み、「Siri」を選択する。対象となるHomePodを選んで設定をSiri AIから従来のSiriへと切り替えることで、トラブルを解消できる。Appleはどのアクセサリが影響を受けるか具体名を出していないものの、ユーザー自身で設定を見直すことで一時的な回避が可能となっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories",
+ "lang": "en",
+ "region": "global",
+ "category": "Apple Watch・ウェアラブル",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homepod-mini-2-pink-siri.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-22T21:21:35+00:00"
+}

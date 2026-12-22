@@ -1,0 +1,19 @@
+{
+ "id": "5812cab2b37636d7",
+ "title_ja": "MS Office向けChatGPTがiPhoneとMac間の履歴同期に対応",
+ "summary_ja": "OpenAIがMicrosoft Office向けChatGPTの機能をアップデートした。iPhoneで始めた会話の続きをMac上のWordやExcel、PowerPointでそのまま再開でき、逆の操作にも対応する。デバイスを跨いだ作業が一段とスムーズに行える。",
+ "points": [
+  "iPhoneとMacのOffice間でChatGPTの履歴が共有可能に",
+  "Word、Excel、PowerPointの各アドインで履歴やメモリが連動",
+  "金融サービス向けChatGPTのアップデートの一部として順次提供"
+ ],
+ "body": "OpenAIは、Microsoft Office向けChatGPTのアップデートを実施し、iPhoneとMacのWord、Excel、PowerPointの間で会話の続きをシームレスに行えるようにしたと発表した。これまではMacのExcelなどで始めたチャットはそのアプリ内に留まっていたが、今回のアップデートにより、すべてのアプリ間で新しいチャットの履歴がデバイスを跨いで同期されるようになる。この機能は無料プランを含むすべてのChatGPTプランで利用できる。\n\n今回の変更は、金融サービス向けChatGPTのより大規模なアップデートの一環として詳細が明らかにされた。履歴の共有だけでなく、スキルやプラグイン、アカウントのメモリ、スマートな推奨プロンプトなどもOfficeアドインに導入されている。メモリ機能に関してはWordやPowerPointでサポートされる一方で、Excelのドキュメントではスプレッドシートのチャットでメモリにアクセスできない仕様が維持されている。なお、Google Sheetsのアドインはこの履歴共有の対象外となっている。\n\nアップデートは順次展開されており、Microsoft MarketplaceからMac向けのOffice 3アプリ共通のアドインをインストールできる。ビジネスおよびエンタープライズのワークスペース管理者であれば、管理コンソールの権限設定からアップグレードを確認することが可能である。金融機関向けの独立したプランとして提供されているほか、既存のEnterprise顧客はアカウントチームを通じてアクセスを申請できる。また、企業データはデフォルトではモデルのトレーニングに使用されない仕組みとなっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history",
+ "lang": "en",
+ "region": "global",
+ "category": "AI",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-microsoft-office-excel-budget.png?w=1366",
+ "published": "2026-12-22T20:27:02+00:00"
+}
