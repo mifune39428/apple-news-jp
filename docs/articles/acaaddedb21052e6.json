@@ -1,0 +1,19 @@
+{
+ "id": "acaaddedb21052e6",
+ "title_ja": "三井住友銀行アプリ、最小要件をiOS 18以上へ引き上げ",
+ "summary_ja": "三井住友銀行は、iPhone向け「三井住友銀行」アプリの最小システム要件を従来のiOS 15からiOS 18以上へ引き上げると発表した。これにより、iPhone XやiPhone 8、第1世代のiPhone SE、iPod touchなどの旧型端末がサポート対象外となるため注意が必要だ。",
+ "points": [
+  "三井住友銀行アプリが最小要件をiOS 18に引き上げ",
+  "iPhone XやiPhone 8などがサポート対象外に",
+  "古いiOS端末でのブラウザログイン制限にも注意が必要"
+ ],
+ "body": "三井住友銀行は、iPhone向けに提供している公式アプリの最小システム要件を、従来のiOS 15からiOS 18以上へと大幅に引き上げた。これに伴い、最新のアップデート版となるバージョン12.8.0の配信が開始されている。この仕様変更は、安全で快適なサービスを継続して提供するために実施されたものであり、iOS 18へアップデートできないデバイスではアプリが利用できなくなる。\n\n今回の要件引き上げにより、iOS 18への対応が見送られているiPhone XやiPhone 8、iPhone 7、iPhone 6sの各シリーズをはじめ、第1世代のiPhone SEや第7世代のiPod touchなどがサポート対象外となる。これらの古いデバイスを使用しているユーザーは、今後アプリを利用することができなくなるため注意が必要である。\n\nさらに、同行の案内によれば、SMBCセーフティパスを登録しているデバイスでiOS 18以上へのアップデートができない場合、アプリだけでなくブラウザ経由でのログインも利用できなくなるとされている。古いiPhoneを使用している顧客に対しては、端末の買い替えや利用環境の見直しが求められる状況となっている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261223-sumitomo-mitsui-for-iphone-update.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/Sumitomo-Mitsui-for-iPhone-logo-icon.webp",
+ "published": "2026-12-23T07:45:06+00:00"
+}
