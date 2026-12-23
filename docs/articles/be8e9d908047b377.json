@@ -1,0 +1,19 @@
+{
+ "id": "be8e9d908047b377",
+ "title_ja": "Google、AI開発管理ツール「Google Antigravity」のiOS版を公開",
+ "summary_ja": "Googleは、AI開発エージェントの実行や管理が行える「Google Antigravity」のiOSおよびAndroidアプリをリリースした。iOS向けアプリはiPadやiPhone Duoの画面にも最適化されており、モバイル環境から効率的にAIエージェントを運用できる。",
+ "points": [
+  "GoogleがAI開発プラットフォームのモバイル版をリリース",
+  "外出先からリモートやローカルのAIエージェントを管理可能",
+  "初期からタブレットや折りたたみスマホにも最適化されている"
+ ],
+ "body": "Googleは、AI開発や作業を統括するプラットフォーム「Google Antigravity」のiOSおよびAndroid向けネイティブアプリの提供を開始した。これまではデスクトップ環境向けに提供されていたが、モバイルデバイスからでもエージェントの実行や管理、進捗のライブ確認がリアルタイムで行えるようになる。デスクから離れた場所であっても、片手で素早く判断を下しながら快適に開発をコントロールできる設計が採用されている。\n\nモバイル版アプリは、クラウド上のリモートAIエージェントだけでなく、ローカル環境にあるデスクトップアプリやCLIへ接続して管理することが可能となっている。YouTubeで公開されたプレビュー動画などによると、スマートフォンでの最適化に加え、iPadやAndroidタブレット、折りたたみ式スマートフォンにも初期段階から対応しており、デバイスの特性に合わせたレイアウトで利用できるとされている。\n\n動作に必要なシステム要件は、iOSおよびiPadOS 26.0以降、またはAndroid 14以降のデバイスとなっている。また、リモートのデバイス構成には各種ランタイムやツール類がデフォルトでセットアップされており、開発者にとって利便性の高い環境が整えられている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261222-google-antigravity-for-ios-android.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "AI",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/Google-Antigravity-logo-icon.webp",
+ "published": "2026-12-22T08:22:18+00:00"
+}

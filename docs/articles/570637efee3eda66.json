@@ -1,0 +1,20 @@
+{
+ "id": "570637efee3eda66",
+ "title_ja": "新ベータ版LinuxがM6チップ搭載MacやMacBook Neoに対応",
+ "summary_ja": "Aurora Siliconが公開したパブリックベータ版により、M1からM6チップを搭載したMacやMacBook NeoでLinuxをネイティブ実行できるようになる。仮想マシンを介さずmacOSとデュアルブート環境を構築可能だ。",
+ "points": [
+  "Aurora SiliconがLinuxをネイティブ実行するパブリックベータを公開",
+  "A18 Pro搭載のMacBook NeoやM1からM6までのMacに対応",
+  "仮想環境を使わず、macOSと共存させて起動時に選択可能",
+  "利用にはmacOS 27.2以降が必要で、事前のバックアップを推奨"
+ ],
+ "body": "Aurora Siliconは、A18 Proを搭載したMacBook NeoおよびM1からM6チップを搭載した多くのMacで、Linuxをネイティブ実行できるようにするパブリックベータ版を発表した。Asahi Linuxプロジェクトをベースに開発されており、仮想環境を使用することなくmacOSとLinuxを共存させてインストールすることが可能となっている。起動時に電源ボタンを長押しすることで、2つのオペレーティングシステムを自由に切り替えて使用できる仕組みだ。\n\n今回のベータ版インストーラーは、MacBook NeoやM6チップを搭載したMac miniなどでテストが行われており、14インチのM6 MacBook ProでもLinuxの起動が確認されている。ユーザーはFedoraやDebian、Ubuntuベースのものなど、6種類のLinuxディストリビューションから選択できるが、ハードウェアのサポート状況はMacのモデルやLinuxのバージョンによって異なる。例えばMacBook Neoの場合、一部の例外を除いて検証したすべてのバージョンでWi-Fiが正常に動作することが確認されている。\n\nこのパブリックベータ版は、Aurora Siliconの公式ウェブサイトからダウンロードして入手することができる。開発元によれば、利用にはmacOS 27.2以降が必要であり、インストールの前には万が一に備えてMacのデータをバックアップしておくことが強く推奨されている。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://images.macrumors.com/article-new/2026/03/MacBook-Neo-Feature-Pastel-1.jpg",
+ "published": "2026-12-22T15:15:35+00:00"
+}

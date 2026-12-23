@@ -1,0 +1,19 @@
+{
+ "id": "5eb5bf82e198de0c",
+ "title_ja": "Galaxy S26上でiOS 27がエミュレーターなしで起動、「iDroid」で実現",
+ "summary_ja": "Samsungのスマートフォン「Galaxy S26」において、AppleのiOS 27がエミュレーターを使わずに起動したと報じられました。「iDroid」と呼ばれる技術を用いることで、Android端末上でiOSを直接動作させることに成功しています。",
+ "points": [
+  "iOS27がGalaxy S26上でエミュレーターを使わず起動",
+  "Android用アプリ「iDroid」を活用しネイティブ動作を実現",
+  "iCloudやApp Storeの利用などには制限が存在する"
+ ],
+ "body": "SamsungのスマートフォンであるGalaxy S26の上で、Appleの最新OSであるiOS27がエミュレーターを使用せずに起動したと報じられている。Android端末上でiOSを動作させるための「iDroid」と呼ばれるアプリを活用したもので、CPUのエミュレーションやハイパーバイザーを使わず、iOSのコードをAndroid上でネイティブに動くように変換する仕組みとなっている。開発元によると、改変していないiOSのシステムをスマートフォンのarm64 CPU上で直接稼働させており、AppleのXNUカーネルの代替として「ikernel」と呼ばれる小さなプログラムが使われているという。\n\n今回の仕組みでは、root化やカスタムROMの導入が不要であり、アプリを終了するだけで通常のAndroid環境に戻れる手軽さが特徴となっている。動作しているiOS27自体は、自身の環境をiPhone 14であると認識しているとのこと。純正カメラアプリを用いたGalaxy S26の複数カメラの切り替えを含め、多くの機能が問題なく動作する一方で、Appleアカウントを所有していてもiCloudやApp Storeの利用はできないといった制限があることも伝えられている。\n\n他社のハードウェア上でApple製OSを動作させる試みとしては、過去にNintendo Switch上でiPadOS27が動作した事例なども報告されている。Switchの場合は専用ドライバーの自作が必要であったのに対し、今回の手法は通常のアプリを一つ導入するだけで済む点が異なっている。なお、現時点では入手方法や料金、日本国内での利用可否などに関する詳細については触れられていない。",
+ "source": "iPhone Mania",
+ "url": "https://iphone-mania.jp/ios-610716",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-editorial-610716-202612.png",
+ "published": "2026-12-23T01:01:23+00:00"
+}

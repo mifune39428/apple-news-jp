@@ -1,0 +1,19 @@
+{
+ "id": "fb18241f09e1b6f8",
+ "title_ja": "Appleデバイス向けのセキュリティ対策と企業向け管理",
+ "summary_ja": "企業のAppleデバイスを安全に運用するためのセキュリティプラットフォームについて解説している。自動化されたセキュリティ対策やゼロトラストなど、組織全体での管理手法を取り上げている。",
+ "points": [
+  "9to5MacのSecurity BiteポッドキャストでMacのセキュリティ特集が配信された。",
+  "ゲストにHuntressの主任macOS研究者であるStuart Ashenbrenner氏が登場した。",
+  "インフォスティーラーやClickFixの台頭、AIの影響、検出フレームワークDADBODについて語られている。"
+ ],
+ "body": "海外のApple専門メディア9to5Macのポッドキャスト番組「Security Bite」において、Macのセキュリティに関する最新動向をテーマにしたエピソードの前編が配信された。今回の配信では、Huntressの主任macOS研究者であり、Mac向けオープンソースのインシデントレスポンスツール「Aftermath」の共同開発者であるStuart Ashenbrenner氏がゲストとして招かれている。\n\n番組の前半では、現在のMacを取り巻くマルウェアの状況について深く掘り下げられている。インフォスティーラーやClickFixと呼ばれる手口の増加に加え、攻撃者と防御者の双方の立場における人工知能の影響について議論が交わされている。また、Ashenbrenner氏がセキュリティ関連のイベントで発表した、インフォスティーラーを検出するためのオープンソースフレームワーク「DADBOD」についても詳しく解説されている。\n\n「Security Bite」は、20億台を超えるAppleエコシステムを対象に、新たな脅威やプライバシーの懸念、脆弱性などを毎週深く掘り下げて伝えるコンテンツとなっている。今回はその一環として専門家を招き、現在直面している最も差し迫ったセキュリティ上の課題について解説が行われた内容となっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1",
+ "lang": "en",
+ "region": "global",
+ "category": "ビジネス・業績",
+ "importance": 2,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+ "published": "2026-12-22T17:13:18+00:00"
+}
