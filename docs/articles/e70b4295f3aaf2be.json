@@ -1,0 +1,20 @@
+{
+ "id": "e70b4295f3aaf2be",
+ "title_ja": "Mac上のAIをiPhoneで遠隔操作できる「Bionic for iOS」が利用可能に",
+ "summary_ja": "Element Labsが、Mac上で動作するBionicのローカルLLMをAIエージェントとして遠隔操作できるiPhone向けアプリ「Bionic for iOS」を公開した。Macでの処理をモバイル端末から手軽に制御できるようになる。今後、Androidアプリのリリースも予定されている。",
+ "points": [
+  "iPhoneからMac上のAIエージェントをリモート操作できるアプリが登場。",
+  "LM StudioアカウントとQRコードで手軽にMacと連携可能。",
+  "大規模LLMの利用や複数Macでのタスク同時実行、通知受取に対応。",
+  "iOS/iPadOS 18.5以降に対応し、無料配信。Android版も予定。"
+ ],
+ "body": "米Element Labsが、Mac上のローカルLLMおよびAIエージェントをiPhoneからリモート操作できるクライアントアプリ「Bionic for iOS by LM Studio」をリリースした。同社は元AppleのYagil Burowski氏らが立ち上げた独立企業で、これまでにもiPhone向けAIクライアントの「Locally AI」や、Mac用LLMクライアント「LM Studio Bionic（旧LM Studio）」などを手がけている。今回のiOSアプリにより、Mac側で稼働する強力なAI機能をモバイル環境から活用できる仕組みが整った。\n\nBionic for iOSは、Tailscaleの技術を採用している点が特徴だ。利用にあたってはLM Studioのアカウントでログインし、画面に表示されるQRコードをスキャンするだけで簡単にMac側のBionicとリンクを確立できる。iPhone単体ではストレージやメモリ容量、処理性能の限界から動作させることが難しい大規模な言語モデルであっても、Mac側で処理させることで、チャット形式や音声入力によってスムーズに操作することが可能となる。さらに、Mac StudioやMacBook Proなど複数のコンピューター上で稼働しているBionicに対して異なるタスクを同時に実行させ、それぞれの進捗状況をiPhoneから確認することもできる。作業中にユーザーによる承認が必要となった場合には、iPhoneへ通知が送信される機能も備えている。\n\n動作環境はiOSおよびiPadOS 18.5以降を搭載したiPhoneやiPadで、アプリはApp Storeにて無料で提供されている。初期リリースの段階でiPhone Duoへの対応も含まれているため、対象機器の環境が整っていればすぐに試すことができる。なお、開発元からはAndroid向けアプリとなる「Bionic for Android」についても、近いうちにリリースされる予定であることが明かされている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261224-bionic-by-lm-studio.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/Bionic-for-iOS-link-LM-Studio-logo-icon.webp",
+ "published": "2026-12-24T05:13:03+00:00"
+}
