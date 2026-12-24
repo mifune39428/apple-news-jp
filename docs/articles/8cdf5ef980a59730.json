@@ -1,0 +1,21 @@
+{
+ "id": "8cdf5ef980a59730",
+ "title_ja": "Macで使えるWindows 11 Proがセール中",
+ "summary_ja": "Macの仮想環境などでWindowsを利用したいユーザー向けに、Windows 11 Proのライセンスが特別価格で販売されている。買い切り型で、追加のサブスクリプション費用は発生しない。",
+ "points": [
+  "Macユーザー向けのWindows 11 Proライセンスが特価に",
+  "ブラックフライデー時の9.97ドルという価格が再登場",
+  "Parallelsなどの環境でWindowsを利用可能",
+  "BitLockerやHyper-VなどのPro向け機能を利用可能",
+  "セール期間は1月3日までで追加のサブスクなし"
+ ],
+ "body": "Macを愛用している人の中には、特定のアプリケーションやゲーム、仕事用のツールを使うためにWindowsを手元に残しておきたいと考えているケースが少なくない。Parallels DesktopやVMware Fusion、あるいは古いIntel MacのBoot Camp環境などでWindowsを動かす際にはライセンスが必要となるが、期間限定でWindows 11 Proのライフタイムライセンスが大幅な割引価格で購入できるようになっていると報じられている。\n\n今回のセールでは、通常199ドルで販売されているWindows 11 Proのライセンスが、ブラックフライデーと同等の9.97ドルという価格で提供されている。買い切り型のため、継続的なサブスクリプション費用が発生しない点も特徴とされる。Windows 11 Proには、データ暗号化を行うBitLockerや、仮想マシンの実行を可能にするHyper-V、安全にアプリをテストできるWindows Sandboxといった、Homeエディションにはない高度な機能が含まれている。\n\nさらに、ビジネス向けのAzure ADサポートをはじめ、スナップレイアウト、DirectX 12 Ultimate、TPM 2.0に対応した生体認証サインインなども利用可能となっている。マイクロソフトのAIアシスタントであるCopilotも標準で組み込まれており、自宅での作業からソフトウェア開発、ビジネスシステムの管理まで幅広い用途に対応する。\n\nMac上でWindows環境を構築したい場合や、サブのPC用にOSのライセンスを安価に確保したいユーザーにとって検討しやすい選択肢となっている。今回の特別価格が適用されるのは1月3日までと伝えられている。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3314306/save-189-on-windows-11-pro-with-black-friday-pricing-back-for-a-limited-time-just-9-97.html",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314306-0-78337000-1798012837-Windows-11-Pro-3.jpg?quality=50&strip=all",
+ "published": "2026-12-23T08:00:38+00:00"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "6eacfcf58e0c5cff",
+ "title_ja": "macOSセキュリティ2027年展望 ポッドキャスト",
+ "summary_ja": "Mosyle提供のSecurity Biteポッドキャストで、Stuart Ashenbrennerが2027年に向けたmacOSのセキュリティ強化策を議論。Appleデバイス向け統合管理・自動ハードニング、AIゼロトラストなどが紹介された。",
+ "points": [
+  "9to5Macのセキュリティポッドキャストの第2部が公開された",
+  "専門家のStuart Ashenbrenner氏がmacOSの安全性について解説している",
+  "マルウェアの安全な扱い方やAI時代の必要なスキルが議論されている"
+ ],
+ "body": "海外メディア9to5Macが配信するセキュリティ専門ポッドキャスト「Security Bite」の最新エピソードにて、専門家のStuart Ashenbrenner氏を迎えた対談の後編が公開された。この番組では、日々進化するAppleエコシステムにおける脅威やプライバシー問題、脆弱性などが毎週深く掘り下げられており、今回はMacのセキュリティ分野への参入方法が主なテーマとなっている。\n\n番組内では、もしゼロからスタートする場合の最初の90日間で学ぶべき内容や、実際のマルウェアサンプルを安全に扱うための実践的な方法について議論が交わされている。さらに、人工知能が普及する現代においても依然として重要性を持ち続けるスキルについても言及されており、急速に変化する技術環境の中でセキュリティ専門家がどのようにキャリアを築くべきかが語られている内容となっている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+ "published": "2026-12-23T15:19:47+00:00"
+}
