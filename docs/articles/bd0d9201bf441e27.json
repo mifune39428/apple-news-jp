@@ -1,0 +1,19 @@
+{
+ "id": "bd0d9201bf441e27",
+ "title_ja": "Apple Musicでカラオケ動画を撮影する方法",
+ "summary_ja": "Apple Musicの新機能を使えば、フロントカメラで歌詞を表示させながらカラオケ動画の撮影が可能になる。撮影した映像はカメラロールへの保存やアプリからの共有に対応する。専用のプレイリストから対応楽曲を探して楽しむことができる。",
+ "points": [
+  "iOS 27.3で導入されたSelfie Sing機能の解説",
+  "フロントカメラと歌詞表示でカラオケ動画の撮影が可能",
+  "対応機種はiPhone 16 Proシリーズや17以降など"
+ ],
+ "body": "Apple Musicに備わっている機能を活用すれば、フロントカメラを使って自分の歌う姿を歌詞と一緒にiPhoneで撮影することができる。撮影した動画はそのまま写真アプリに保存したり、アプリ内から共有したりすることが可能となっている。すべての楽曲がビデオ撮影に対応しているわけではないため、確実に楽しみたい場合は専用のプレイリストから対応曲を選ぶのが良いとされている。\n\nこの機能を利用するには、Apple Musicのサブスクリプションに加入していることに加え、特定の条件を満たすデバイスが必要となる。具体的には、iOS 27.3以降を搭載したiPhone 16 Pro、iPhone 16 Pro Max、またはiPhone 17以降のモデルが必須条件と報じられている。歌詞画面でマイクのアイコンが表示されていてもSelfie Singのボタンが見つからない場合は、その楽曲がビデオ撮影に対応していないか、利用しているデバイスやアカウントの状態を確認する必要があると案内されている。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://images.macrumors.com/article-new/2026/07/General-Music-App-Feature.jpg",
+ "published": "2026-12-24T16:45:06+00:00"
+}
