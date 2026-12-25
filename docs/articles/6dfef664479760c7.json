@@ -1,0 +1,20 @@
+{
+ "id": "6dfef664479760c7",
+ "title_ja": "Anker、MacBook向け最大100Wの急速充電器を発売",
+ "summary_ja": "Ankerは、最大100W出力に対応したMacBook向け急速充電器「Anker Laptop Charger Pro」を発売しました。専用アプリを使用することで充電上限を設定でき、バッテリー寿命を最大40%延ばすことが可能です。",
+ "points": [
+  "最大100W出力のMacBook向けUSB-C充電器が発売",
+  "専用アプリで充電上限を設定しバッテリー寿命を最大40%延長",
+  "本体ディスプレイで充電進捗や接続デバイス情報を確認可能",
+  "MacBookのほか主要メーカーのノートPCにも幅広く対応"
+ ],
+ "body": "Ankerから、MacBook AirやProをはじめとするノートPCのバッテリー寿命を最大40%延ばすことができる、最大100W出力のUSB-C急速充電器「Anker Laptop Charger Pro」が登場した。この製品の最大の特徴は、専用アプリ「Anker Charging Manager」と連携することで、充電の上限値を設定できる点にある。設定した上限に達すると、充電器からPCの基板へ直接電力を供給する仕組みとなっており、バッテリーへの負荷を抑えることで劣化スピードを大幅に低減させる。これにより、バッテリー容量が低下するまでの充電サイクル数を約1.4倍にまで引き延ばすことが可能とされている。\n\n本体にはスマートディスプレイが搭載されており、出力状況や本体温度、充電の進捗状況をリアルタイムで確認できるほか、接続されたノートPCのモデル名を自動で検出して表示する機能も備えている。最大100Wの高出力に対応しているため、MacBook Proであれば30分で約50%まで充電できる急速充電性能も確保されている。サイズは約62 x 55 x 34mm、重量は約190gで、カラーはシルバーとダークグレーの2色が展開される。対応機種はMacBookシリーズ（M1〜M5チップ搭載モデル）のほか、ASUS、Dell、HP、Lenovo、Microsoftといった主要メーカーのノートPCもサポート対象となっている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261225-anker-laptop-charger-pro.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "その他",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2026/09/Anker-Laptop-Charger-Pro-logo-icon.webp",
+ "published": "2026-12-25T02:01:07+00:00"
+}

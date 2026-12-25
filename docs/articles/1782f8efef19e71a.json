@@ -1,0 +1,20 @@
+{
+ "id": "1782f8efef19e71a",
+ "title_ja": "MacBookの競合となるWindowsノートPCの現状",
+ "summary_ja": "MacBookシリーズの競合として登場した最新のWindowsノートPCを検証。以前は安価で低品質な製品が目立ったが、現在はMacBookに対抗しうる高い完成度を備えたモデルが増加している。Windows陣営がようやくMacBookと同価格帯で競争力のある製品を投入し始めた。",
+ "points": [
+  "安価なWindowsノートの品質が大幅に向上した",
+  "DellやAcerなどの新製品がMacBook Neoに対抗",
+  "Windows機はビルド品質や画面性能で肉薄している",
+  "MacBook NeoのA18 Proは依然として性能で優位"
+ ],
+ "body": "かつて安価なWindowsノートPCといえば、チープなプラスチック筐体に低品質な画面という印象が拭えませんでした。しかし、今年3月に登場したMacBook Neoが市場に衝撃を与えて以来、状況は一変しています。この9ヶ月間で各メーカーは製品開発を加速させ、今ではMacBook Neoに対抗できる優れた薄型金属製ノートPCが数多く市場に投入されています。MacBook Neo自体の価格改定や、2027年初頭には新モデルが登場するという噂も流れる中、Windows陣営はIntelの最新チップを搭載し、価格と性能のバランスを大きく改善させてきました。\n\n実際にDellの最新XPS 13やAcerのSwift Air 14といったモデルを検証すると、その進化は顕著です。XPS 13はMacBook Neoと同等の薄さを実現しつつ、より軽量でベゼルも細く、日常用途には十分な性能を備えています。ただし、ヘッドフォンジャックの欠如や、高負荷時の発熱、バッテリー持続時間では依然としてMacBook Neoに一歩譲る面もあります。また、AcerのSwift Air 14は120Hz駆動のディスプレイやThunderbolt 4ポートを備え、価格以上の満足感を提供するなど、かつての安価なPCとは一線を画す品質に到達しています。グラフィックス性能やチップの総合的な処理能力では、MacBook NeoのA18 Proが依然として高い壁として立ちはだかっていますが、WindowsノートPCのビルドクオリティは、もはやApple製品と見劣りしないレベルにまで引き上げられています。",
+ "source": "The Verge (Apple)",
+ "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+ "published": "2026-12-23T13:30:00+00:00"
+}

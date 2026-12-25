@@ -1,0 +1,20 @@
+{
+ "id": "110be9d293aad6f2",
+ "title_ja": "Grok BotがiMessageのグループチャットに対応",
+ "summary_ja": "AIの「Grok Bot」がiPhoneのメッセージアプリで直接利用可能になった。今後はグループチャットに招待することもでき、メッセージ機能を通じた対話がより手軽に行えるようになる。",
+ "points": [
+  "Grok BotがiPhoneのメッセージアプリで利用可能になった",
+  "iMessageのグループチャットに招待して活用できる",
+  "専用アプリを介さずメッセージ画面から直接操作が可能",
+  "利用にはiPhoneで専用アプリの最新版への更新が必要"
+ ],
+ "body": "xAIが提供するAIエージェント「Grok Bot」が、iPhoneのメッセージアプリから直接利用できるようになりました。これまでGrok Botと対話するには専用アプリを開く必要がありましたが、今後はiMessageを通じて手軽にやり取りが行えます。さらに、このBotをiMessageのグループチャットに招待することも可能とされています。グループチャットに加えることで、週末の旅行計画の立案やタスク管理のサポート、さらには車の整備完了通知の確認など、複数の参加者が関わる状況での実務的なアシスタントとして機能すると報じられています。\n\nGrok Botはユーザーの好みや対話履歴を学習し、個別の仮想環境を通じて各種サービスと連携する能力を備えています。今回のiMessageへの統合は、Apple HealthやCarPlayへの対応、Apple Watch向け専用アプリのリリースに続く動きであり、Apple製品のエコシステム全体での利便性が高まっています。なお、この機能を利用するためには、iPhoneにインストールしたGrok Botアプリを最新バージョンにアップデートした上で、アプリ側からiMessageとの連携設定を行う必要があるとされています。",
+ "source": "Cult of Mac",
+ "url": "https://www.cultofmac.com/news/grok-bot-can-now-join-your-imessage-group-chats",
+ "lang": "en",
+ "region": "global",
+ "category": "AI",
+ "importance": 3,
+ "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/grok-bot-app-store.jpeg.webp",
+ "published": "2026-12-23T05:19:55+00:00"
+}
