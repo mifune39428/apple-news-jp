@@ -1,0 +1,20 @@
+{
+ "id": "9b52d1561a1f1920",
+ "title_ja": "OpenAI、Intel Mac向けアプリのサポート終了へ",
+ "summary_ja": "OpenAIはIntelプロセッサを搭載したMac向けに、ChatGPTデスクトップアプリや関連ツールのサポートを2027年1月15日で終了する。今後は既存インストールの動作保証やバグ修正が行われなくなる。",
+ "points": [
+  "OpenAIがIntel製Mac向けサポートを終了へ",
+  "対象はChatGPTアプリやCodex関連ツール",
+  "2027年1月15日以降は動作保証や修正が停止",
+  "従来型デスクトップアプリも終了予定"
+ ],
+ "body": "OpenAIが、Intelプロセッサを搭載したMac向けに提供しているデスクトップ版ChatGPTアプリ、コマンドラインツールのCodex、およびCodexのIDE拡張機能のサポートを終了すると報じられている。これらのツールやサービスのサポート終了日は、2027年1月15日とされている。\n\nサポート終了後も既存のインストール環境が強制的に無効化されることはないと伝えられているが、今後は互換性の維持やバグ修正などの保証対象外となる。そのため、アプリを一度削除して再インストールする必要が生じた場合には、削除する前にIntel版がまだダウンロード可能か確認することが推奨されている。なお、Intel製Macのユーザーであっても、Webブラウザ経由で公式サイトにアクセスすれば、引き続きサービスを利用できる見込みである。\n\nこれとは別に、同社はWindowsおよびmacOS向けの従来型デスクトップアプリであるChatGPT Classicについても、2027年1月30日に提供を終了する計画であると報じられている。各サービスの終了に向けて、該当する環境を利用しているユーザーは今後の対応や代替手段の検討が必要になるとみられる。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://images.macrumors.com/article-new/2026/03/ChatGPT-Feature.jpg",
+ "published": "2026-12-24T11:34:10+00:00"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "e2f358736adaf3cc",
+ "title_ja": "ObsidianアプリがiPhone Duo等に対応",
+ "summary_ja": "Markdown対応のナレッジベースアプリ「Obsidian」がアップデートを実施した。iOSやAndroidのネイティブインターフェイス、新しいiPhone Duoへの対応に加え、Markdown Gamepadキーボードが追加されている。",
+ "points": [
+  "iOSおよびAndroid版Obsidianがバージョン1.16にアップデートされた。",
+  "iOSとAndroidアプリでネイティブインターフェイスがサポートされ動作が高速化した。",
+  "新機能としてMarkdown Gamepadや手描き、スキャン機能などが追加された。",
+  "新たに折りたたみ式スマートフォンのiPhone Duoに対応している。"
+ ],
+ "body": "ナレッジベースアプリとして知られるObsidianがバージョン1.16.xへアップデートされ、iOSおよびAndroidのモバイル版において、ボタンやメニュー、通知などのインターフェイスがネイティブ化された。これにより、これまで以上に動作が速くスムーズになり、Vaultの読み込みやマルチタスク機能の処理も高速化されている。モバイル版の対応環境はiOSおよびAndroid 12以降となっている。\n\n今回のアップデートでは、テキスト編集を効率化するための新しい「Formatting Keyboard」や「Markdown Gamepad」が追加された。Gamepadを使うことで、キーボードエリアから離れることなくカーソルの移動やテキストの選択、カット、ペーストなどが可能になり、表の操作や各種ブロックの挿入も簡単に行えるようになる。また、編集ツールバーやアタッチメントメニューから、手描きスケッチや書類のスキャン、写真の挿入なども可能になった。\n\nAndroid版ではホーム画面のウィジェットやクイック設定タイルによる「Quick Capture」が利用できるようになったほか、音声入力の文字起こし機能も強化されている。iOS版でもアプリを開かずに使える音声キャプチャ用ウィジェットが用意され、対応言語も大幅に拡大された。さらに、Appleの折りたたみ式スマートフォンであるiPhone Duoの折りたたみ状態および展開状態の両方に対応し、縦型バーでのナビゲーションやサイド・バイ・サイドのサイドバー、分割ペインなどが利用可能となっている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20261226-obsidian-support-iphone-duo-and-markdown-gamepad.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2026/12/Obsidian-for-iPhone-logo-icon.webp",
+ "published": "2026-12-26T01:47:45+00:00"
+}

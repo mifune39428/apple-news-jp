@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T07:17:32.635858+09:00",
+ "updated_at": "2026-12-26T12:48:17.878987+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -27,24 +27,30 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 298,
+ "detail_count": 300,
  "digest": {
-  "headline": "Appleの最新動向と将来製品の噂まとめ",
+  "headline": "AirDropの脆弱性修正や日本法人の予報業務許可取得など、直近のAppleニュ",
   "points": [
    {
-    "text": "Appleの日本法人が気象庁から予報業務許可を取得し、iPhoneの標準天気アプリの精度向上などに注目が集まっている。",
+    "text": "AirDropの乗っ取りのおそれがある脆弱性が判明し、すでにiOSのアップデートで修正されている。",
+    "ids": [
+     "c4f596a1b07e3649"
+    ]
+   },
+   {
+    "text": "Appleの日本法人が気象庁から予報業務許可を取得したことが明らかになり、今後の天気アプリへの影響が注目されている。",
     "ids": [
      "1454ae02fed118c5"
     ]
    },
    {
-    "text": "Appleは2027年までに時価総額6兆ドルに達する見通しで、成長が加速していると報じられている。",
+    "text": "Appleは各OS向けにセキュリティアップデートを配信し、8年間放置されていたTLSの脆弱性を修正した。",
     "ids": [
-     "061897b4b8220cea"
+     "2cf8965a9fd08daf"
     ]
    },
    {
-    "text": "カメラを搭載した将来のAirPodsがSiri AIを活用する主要なAIデバイスになると予測されている。",
+    "text": "カメラを搭載したAirPodsが2027年頃に登場し、Siri AIの鍵を握る主要なAIデバイスになると報じられている。",
     "ids": [
      "5342e44fe34de5b7",
      "9820e5d6bf35d91d",
@@ -52,27 +58,138 @@
     ]
    },
    {
-    "text": "iPhone 20 Proに関して、ベゼルレス設計に向けた4辺曲面ガラスの画像や設計見直しの背景が伝えられている。",
+    "text": "iPhone Duoの内側ディスプレイに保護フィルムを使用すると、動作や柔軟性に影響して傷つける恐れがあると注意が促されている。",
     "ids": [
-     "b5a1c9b6cfc4f659",
-     "eaf8907000c9eff6",
-     "92a0f8dd57dd53ba"
-    ]
-   },
-   {
-    "text": "Appleは各OS向けにセキュリティアップデートを配信し、8年間放置されたTLSの脆弱性を修正した。",
-    "ids": [
-     "2cf8965a9fd08daf"
+     "6be0ae4f64d42e08"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-23T07:19:14.056867+09:00",
-  "generated_at": "2026-12-26T07:19:18.331152+09:00",
+  "from": "2026-12-23T12:49:03.992554+09:00",
+  "generated_at": "2026-12-26T12:49:05.874165+09:00",
   "article_count": 24,
-  "sig": "1805654234a2"
+  "sig": "cb72704101b4"
  },
  "items": [
+  {
+   "id": "f1f70e29ca7ced96",
+   "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8",
+   "title_original": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/11/product-red-homepod-mini-2.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-26T03:22:10+00:00",
+   "title_ja": "Apple製品のギフト返品は1月8日まで受付",
+   "summary_ja": "米国Apple Storeで購入されたギフトの返品受付が1月8日まで実施されている。オンラインの専用ページからシリアル番号や注文番号を入力することで、元払い配送ラベルを発行して返送手続きが可能となっている。",
+   "category": "サービス・アプリ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "ae6792486e349348",
+   "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026",
+   "title_original": "What the App Store reveals about how people spent Christmas Day",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-26T03:14:29+00:00",
+   "title_ja": "クリスマス当日のApp Storeランキング動向",
+   "summary_ja": "クリスマス当日のApp Storeにおけるアプリのダウンロード状況から、人々の過ごし方や受け取った電子機器の傾向が明らかになった。多くのガジェットで初期設定に専用アプリが必要となることが影響している。",
+   "category": "その他",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "2660dc9784610ab4",
+   "url": "https://iphone-mania.jp/news-610921",
+   "title_original": "iPhone18 Proの1ドル166.7円換算、円安差6.6%はiPhone7に次ぐ大きさ",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2016/10/iPhonne7Plus-JetBlack2.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-26T03:00:19+00:00",
+   "title_ja": "iPhone18 Proの価格試算と為替レートの影響",
+   "summary_ja": "iPhone18 Proの価格をもとに換算すると、1ドルあたりの円安負担は過去のモデルと比較して高水準になっている。公式ニュースリリースの価格と米国価格を比較した試算結果が報じられている。",
+   "category": "iPhone",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e2f358736adaf3cc",
+   "url": "https://applech2.com/archives/20261226-obsidian-support-iphone-duo-and-markdown-gamepad.html",
+   "title_original": "Markdown対応のナレッジベースアプリ「Obsidian」がiOS/AndroidのネイティブインターフェイスやiPhone Duoに対応し、Markdown Gamepadキーボードを追加。",
+   "source": "AAPL Ch.",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://applech2.com/wp-content/uploads/2026/12/Obsidian-for-iPhone-logo-icon.webp",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-26T01:47:45+00:00",
+   "title_ja": "ObsidianアプリがiPhone Duo等に対応",
+   "summary_ja": "Markdown対応のナレッジベースアプリ「Obsidian」がアップデートを実施した。iOSやAndroidのネイティブインターフェイス、新しいiPhone Duoへの対応に加え、Markdown Gamepadキーボードが追加されている。",
+   "category": "ソフトウェア・OS",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c4f596a1b07e3649",
+   "url": "https://gori.me/iphone/iphone-news/174224",
+   "title_original": "AirDrop「連絡先のみ」でiPhone乗っ取り攻撃のおそれ。素通りの穴、iOS 27.3.1で修正",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/12/1798238657971-airdrophentai2_TP_V-800x480.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-25T22:57:03+00:00",
+   "title_ja": "AirDropの乗っ取り脆弱性がiOSで修正",
+   "summary_ja": "AirDropを「連絡先のみ」に設定していてもiPhoneが乗っ取られるおそれのある脆弱性が判明した。このセキュリティ上の欠陥はすでにiOSのアップデートで修正されている。ユーザーにはOSの速やかなアップデートと設定の見直しが推奨される。",
+   "category": "iPhone",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "6b6017cb21dcf1e4",
+   "url": "https://gori.me/macbookair/174212",
+   "title_original": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/08/daniel-romero-AW3Bqveb24w-unsplash-800x535.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-25T22:31:46+00:00",
+   "title_ja": "M5 MacBook AirでAIモデルが高速動作",
+   "summary_ja": "大規模なAIモデルを軽量化してファンレスのMacBook Airで高速に動作させる技術が発表された。M3以降のApple製チップを搭載したMacに対応し、個人利用は無料で利用できる。実測では高い処理性能と精度を維持している。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "da8e035b7e79e62a",
+   "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
+   "title_original": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-25T22:28:40+00:00",
+   "title_ja": "ウォルマートのオンライン通販でApple Payが復活",
+   "summary_ja": "ウォルマートのオンラインショッピングでApple Payの利用が再び可能になった。先月に一時利用できなくなっていたが、今週からオプションが再登場している。同社は今後、オンライン全体への正式な対応拡大を計画している。",
+   "category": "サービス・アプリ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "4361974b69d5b832",
    "url": "https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math",
@@ -1229,6 +1346,23 @@
    "has_detail": true
   },
   {
+   "id": "cdf1ecf7eafb14c0",
+   "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley",
+   "title_original": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/09/ray-ban-meta-audio-glasses.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-24T12:03:43+00:00",
+   "title_ja": "オランダの裁判所、Metaのスマートグラス販売停止命令",
+   "summary_ja": "オランダの裁判所が、Metaのカメラ付きスマートグラスについて、無断撮影が容易であるとして国内での販売停止を命じた。録画ランプが小さく効果的ではないと判断されたもの。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
    "id": "85baa5d3459ad0df",
    "url": "https://appleinsider.com/articles/26/12/24/optimistic-leak-says-iphone-20-will-be-lighter-and-have-better-battery-life",
    "title_original": "Optimistic leak says iPhone 20 will be lighter and have better battery life",
@@ -1243,6 +1377,23 @@
    "summary_ja": "中国のSNSで活動するリーカーが、将来登場する標準モデルのiPhone 20に関する予測を投稿した。同モデルは本体の軽量化と薄型化が進むだけでなく、バッテリー容量の拡大やMagSafe機構の刷新が行われると主張している。ただし信ぴょう性については疑問視する声もある。",
    "category": "噂・リーク",
    "importance": 2
+  },
+  {
+   "id": "9b52d1561a1f1920",
+   "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15",
+   "title_original": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/03/ChatGPT-Feature.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-24T11:34:10+00:00",
+   "title_ja": "OpenAI、Intel Mac向けアプリのサポート終了へ",
+   "summary_ja": "OpenAIはIntelプロセッサを搭載したMac向けに、ChatGPTデスクトップアプリや関連ツールのサポートを2027年1月15日で終了する。今後は既存インストールの動作保証やバグ修正が行われなくなる。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "baa2696a04944a8b",
@@ -6618,157 +6769,6 @@
    "summary_ja": "macOSのアップデートに伴い、従来のターミナルコマンドによるメニューバー表示の非表示化が使えなくなった。現在は無料のMacアプリ「Disbar」を利用することで、問題なく非表示にできる状態となっている。",
    "category": "ソフトウェア・OS",
    "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "d9cbd15082f4b842",
-   "url": "https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale",
-   "title_original": "AirPods Max 2 return to record-low $399 during Amazon's last-minute sale",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70327-148243-airpods-max-2-399-early-prime-day-2026-deal-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T16:19:56+00:00",
-   "title_ja": "AmazonのセールでAirPods Max 2が最安値の399ドルに",
-   "summary_ja": "Amazonのホリデーセールにおいて、AirPods Max 2が過去最安値となる399ドルで販売されている。通常価格から150ドル引きとなっており、サイバーマンデーと同等の価格水準に戻っている。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 3
-  },
-  {
-   "id": "a2fd0347bd76f9d2",
-   "url": "https://www.cultofmac.com/apple-history/think-secret-shuts-down",
-   "title_original": "Today in Apple history: Apple crushes Think Secret rumors site",
-   "source": "Cult of Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.cultofmac.com/wp-content/uploads/2016/12/ThinkSecret-e1797695995907.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T16:17:01+00:00",
-   "title_ja": "【Apple歴史】2007年、噂サイト「Think Secret」と和解",
-   "summary_ja": "2007年12月19日、Appleは人気噂サイト「Think Secret」の運営者との訴訟で和解に達した。この和解に伴い同噂サイトは閉鎖された。Appleの機密情報漏洩を巡る歴史的な訴訟案件の解決事例として知られている。",
-   "category": "噂・リーク",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "0de3056bf23e5fd0",
-   "url": "https://iphone-mania.jp/mac-610530",
-   "title_original": "OLED搭載iMacの実現に期待〜LGの新技術で製造コスト18%減",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/08/11/iMac-OLED-AH-0811-1200.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T16:00:00+00:00",
-   "title_ja": "LG、OLED「FLiPP」でiMac・MacBook Airのコストを18%削減",
-   "summary_ja": "LGディスプレイが開発中のOLED製造技術「FLiPP」は、2028年以降にIT製品向けパネルの製造コストを約18%削減できるとされ、将来的にiMacやMacBook Airへの採用が期待されている。従来プロセスに比べて効率が向上し、薄型化や軽量化にも寄与する見込みだ。",
-   "category": "Mac",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "fed3b02107f52318",
-   "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations",
-   "title_original": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T15:34:46+00:00",
-   "title_ja": "キング・オブ・プルシャ店、1月9日から改装で一時閉店",
-   "summary_ja": "Appleはペンシルバニア州フィラデルフィア郊外のキング・オブ・プルシャ・モール内店舗を、1月9日午後9時から改装工事のため一時閉店すると発表した。2002年に開店した同店はクラシックなデザインが特徴で、再オープンの日程は未定となっている。",
-   "category": "ビジネス・業績",
-   "importance": 2
-  },
-  {
-   "id": "eefc4787710ef2db",
-   "url": "https://iphone-mania.jp/iphone18-610515",
-   "title_original": "iPhone20 Proに先行してLOFIC搭載？Razr Flex 27の仕様と価格",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/th_Razr-Flex-27-1219_1.jpeg.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T15:05:00+00:00",
-   "title_ja": "Motorolaの新スマホがLOFIC技術を搭載か",
-   "summary_ja": "Motorolaが発表予定の新型折りたたみスマートフォンに関する仕様や欧州での価格がリークされた。記事内では将来のiPhone Proモデルへの技術採用の可能性にも触れられている。",
-   "category": "噂・リーク",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "b3aa02b5866815b2",
-   "url": "https://www.cultofmac.com/news/ios-27-3-best-and-worst-cult-of-mac-podcast-46",
-   "title_original": "Best and worst of iOS 27.3 [Cult of Mac podcast 46]",
-   "source": "Cult of Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/iOS-27.3-Cult-of-Mac-podcast-46.jpg.webp",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T15:00:51+00:00",
-   "title_ja": "最新OS「iOS 27.3」の良かった点と不満点",
-   "summary_ja": "配信が始まった「iOS 27.3」について、ポッドキャスト番組で魅力や改善してほしい点が議論されている。新バージョンの使い勝手やユーザーの受け止め方が語られている。",
-   "category": "ソフトウェア・OS",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "a6bc7bbdb71b0686",
-   "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac",
-   "title_original": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T14:25:00+00:00",
-   "title_ja": "Exhibitly、iPhoneメッセージをMacでPDF化し裁判資料に",
-   "summary_ja": "Mosyle提供のApple @ Work向けツール「Exhibitly」は、iPhoneのiMessageテキストをMac上でPDFに変換し、裁判提出用の文書として利用できる機能を追加した。企業向けにAppleデバイスの業務活用を支援するソリューションの一環で、導入企業は4万5千社を超える。",
-   "category": "サービス・アプリ",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e6af6f31f6db170c",
-   "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released",
-   "title_original": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T14:00:12+00:00",
-   "title_ja": "iOS 27.3が正式リリース、OS 27.4ベータも始動",
-   "summary_ja": "Appleは今週、iOS 27.3などの最新OSアップデートを一般向けにリリースした。新機能が追加される一方で、一部のApple Watch向け機能は見送られている。また、次期OSのベータテストも早くも開始された。",
-   "category": "ソフトウェア・OS",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "4e69f20b56918429",
-   "url": "https://iphone-mania.jp/iphone18-610542",
-   "title_original": "【iPhone18リークまとめ】金型写真が流出〜背面ガラスとA20など最新情報",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/19/9623565c372356f7a04f00cba7cfd65c.png",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-19T13:25:20+00:00",
-   "title_ja": "iPhone 18の金型写真が流出、背面デザインの噂",
-   "summary_ja": "中国のSNS上にiPhone 18のものとされる金型画像が投稿され、レンズの配置などデザインに関する憶測を呼んでいる。無印モデルの発売時期や、A20チップの搭載についても様々な情報が飛び交っている。",
-   "category": "噂・リーク",
-   "importance": 3,
    "has_detail": true
   }
  ]
