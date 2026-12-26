@@ -1,0 +1,19 @@
+{
+ "id": "655886dc7f5c078e",
+ "title_ja": "Mac用Office 2021が割引価格で販売中",
+ "summary_ja": "サブスクリプション不要で利用できるMac向けのMicrosoft Office Home & Business 2021がセール価格で販売されています。一度の購入でWordやExcelなどを永久ライセンスとして利用可能です。",
+ "points": [
+  "Mac向けの永続版Officeが99.97ドルでセール中",
+  "WordやExcelなどを1台のMacにローカルインストール可能",
+  "2026年10月にサポート終了を迎える点に注意が必要"
+ ],
+ "body": "マイクロソフトのオフィススイートを月額サブスクリプションなしで利用できる「Microsoft Office Home & Business 2021 for Mac」の永続ライセンスが、通常219ドルのところ99.97ドルの割引価格で販売されている。毎年の支払いが不要な買い切り型となっており、Macで日常的に文書作成や表計算を行うユーザーにとってコストを抑えられる選択肢となる。このライセンスを適用することで、Word、Excel、PowerPoint、Outlook、OneNote、そして基本版のTeamsを1台のMacにローカルインストールできるようになる。クラウド上の更新日に依存せずドキュメントやメールを管理でき、Outlookを使用すればメール、カレンダー、連絡先を一つのデスクトップアプリに集約することが可能だ。\n\n一方で、購入前にはいくつかの重要な仕様と制限事項を理解しておく必要がある。Office 2021は2026年10月13日にマイクロソフトのサポート終了を迎えており、2021シリーズとして最後にリリースされたビルドとなっている。アプリ自体は継続して動作するものの、今後は新機能の追加やバグ修正、セキュリティアップデートなどは配信されない。また、OneDriveのクラウドストレージやCopilotは含まれておらず、Parallelsなどの仮想マシン環境上では実行できない仕様となっている。\n\n動作環境としては、macOS Sonoma、Sequoia、Tahoeに対応しており、最低4GBのRAMと10GBの空きストレージ容量が必要となる。購入後、引き換えコードは7日以内にマイクロソフトアカウントを通じて登録する必要があり、1つのコードは1台のMacでのみ利用可能となっている。毎年の継続的な支払いを停止し、主要なオフィスアプリを買い切りで導入したい場合に検討すべきセール情報となっている。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3314347/own-office-for-your-mac-for-99-97-with-no-subscription.html",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314347-0-90013100-1798272013-mso-2021-hb-mac-2.jpg?quality=50&strip=all",
+ "published": "2026-12-26T08:00:14+00:00"
+}
