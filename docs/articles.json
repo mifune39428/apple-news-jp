@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:20:33.551383+09:00",
+ "updated_at": "2026-12-28T06:40:41.809651+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -30,44 +30,162 @@
  "count": 400,
  "detail_count": 296,
  "digest": {
-  "headline": "Appleが2027年初売りの詳細を発表、脆弱性修正アップデートも配信",
+  "headline": "2027年Apple初売りが1月2日から開催、限定ダルマAirTagや最大48,",
   "points": [
    {
-    "text": "Appleは2027年1月2日から5日まで初売りを開催し、対象製品の購入で最大48,000円分のギフトカードや日本限定のだるま柄AirTagケースなどが提供されます。",
+    "text": "Appleは2027年1月2日から5日まで初売りを開催し、対象製品の購入で最大48,000円分のギフトカードなどがもらえます。",
     "ids": [
      "06cc94369ac7e08e",
      "4b394885f1f9bf78",
-     "25f7b32d477637ba"
+     "1618c24e6ab86136"
     ]
    },
    {
-    "text": "AirDropの認証回避や任意のコード実行に繋がる危険な脆弱性を修正するアップデートが、各OS向けに配信されています。",
+    "text": "日本の初売りでは、全6種類の限定ダルマ型AirTagケースがブラインドボックス形式や店頭でのガチャ企画などで販売されます。",
+    "ids": [
+     "7d64514ece17ad83",
+     "5c2979f3f43aaf16",
+     "23ef6229014456c3"
+    ]
+   },
+   {
+    "text": "Appleは各種OSのアップデートを配信し、AirDropの認証回避やコード実行に繋がる脆弱性を修正しました。",
     "ids": [
      "4673f39c7ec89f74",
      "c4f596a1b07e3649"
     ]
    },
    {
-    "text": "初初売りの対象となるMacBook Proのほか、タッチ対応モデルの登場やM5 MacBook Airの整備済製品の追加などが話題となっています。",
+    "text": "Appleは初となるタッチスクリーン搭載のMacBook Proを発売したと報じられています。",
     "ids": [
-     "e99150f4762f115d",
-     "7f03663c4708e685"
-    ]
-   },
-   {
-    "text": "Appleの日本法人が気象庁から予報業務許可を取得したことが明らかになりました。",
-    "ids": [
-     "1454ae02fed118c5"
+     "e99150f4762f115d"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-24T21:27:24.710346+09:00",
-  "generated_at": "2026-12-27T21:27:26.255677+09:00",
+  "from": "2026-12-25T06:41:39.076268+09:00",
+  "generated_at": "2026-12-28T06:42:01.160943+09:00",
   "article_count": 24,
-  "sig": "b52ae698b254"
+  "sig": "86e7678e7910"
  },
  "items": [
+  {
+   "id": "e981421961f04579",
+   "url": "https://gori.me/ios/ios-news/174296",
+   "title_original": "Appleの初売り、狙いはApple Watch UltraとiPad mini【広場まとめ 12/21週】",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/11/gorime-hiroba-weekly-800x450.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T21:30:00+00:00",
+   "title_ja": "初売りで狙いたいApple製品の話題など",
+   "summary_ja": "12月第4週のゴリミー広場における注目トピックがまとめられている。Appleの初売りで狙う製品としてApple Watch UltraやiPad miniに票が集まった。",
+   "category": "噂・リーク",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "724a014792d860e3",
+   "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery",
+   "title_original": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T21:24:10+00:00",
+   "title_ja": "次世代Proモデルは本体が幅広に",
+   "summary_ja": "次世代のiPhone Proモデルは従来よりもわずかに本体が幅広になり、バッテリー容量が大型化すると伝えられている。画面サイズの拡大に向けた変更となる可能性がある。",
+   "category": "iPhone",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "a6fe31c5b18e70e6",
+   "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more",
+   "title_original": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T21:11:54+00:00",
+   "title_ja": "iPhoneで使いやすいおすすめアクセサリ",
+   "summary_ja": "大型サイズのiPhone端末を快適に利用するための厳選アクセサリが紹介されている。キックスタンドや専用のMagSafe対応アクセサリなどが便利に活用できる。",
+   "category": "iPhone",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "7d64514ece17ad83",
+   "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes",
+   "title_original": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
+   "source": "MacRumors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://images.macrumors.com/article-new/2026/12/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T20:45:25+00:00",
+   "title_ja": "日本限定のダルマ型AirTagケース発売",
+   "summary_ja": "Appleは日本の初売りにおいて、ダルマをモチーフにした限定デザインのAirTagケースをブラインドボックス形式で販売する。全6種類のうちゴールドカラーはレア仕様となっている。",
+   "category": "Apple Watch・ウェアラブル",
+   "importance": 4,
+   "has_detail": true
+  },
+  {
+   "id": "79f722746aab8eb9",
+   "url": "https://appleinsider.com/articles/26/12/27/five-apps-mike-wuerthele-uses-every-day",
+   "title_original": "Five apps Mike Wuerthele uses every day",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70286-148241-mikeappshead-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T17:29:19+00:00",
+   "title_ja": "編集部員が毎日愛用しているお気に入りアプリ",
+   "summary_ja": "AppleInsiderの編集部員が普段の生活や作業で日常的に愛用しているアプリの数々を紹介している。派手さはないものの新機種への移行後も残り続ける定番アプリとなっている。",
+   "category": "サービス・アプリ",
+   "importance": 1
+  },
+  {
+   "id": "645efdd6186bdea4",
+   "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027",
+   "title_original": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T15:30:32+00:00",
+   "title_ja": "Apple、各デバイス向けの新しい「ダルマ」壁紙を無料公開",
+   "summary_ja": "Appleは新年を記念して、iPhoneやiPad、Mac、Apple Watchに対応する5種類のダルマ壁紙を公開した。日本での初売りセール開催を前に、地域の制限なく誰でも無料でダウンロードできる。",
+   "category": "ソフトウェア・OS",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "5c2979f3f43aaf16",
+   "url": "https://appleinsider.com/articles/26/12/27/celebrate-the-new-year-in-japan-with-daruma-in-person-gacha-games-airtag",
+   "title_original": "Celebrate the New Year in Japan with Daruma, in-person gacha games, & AirTag",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70408-148443-IMG_5697-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T13:51:24+00:00",
+   "title_ja": "Apple Japan、初売りでダルマ刻印のAirTagやガチャを提供",
+   "summary_ja": "Apple Japanは1月2日より初売りセールを実施する。対象製品の購入者に、限定デザインのダルマが刻印されたAirTagや、店舗での限定AirTagケースが当たるガチャ企画が用意されている。",
+   "category": "ビジネス・業績",
+   "importance": 4
+  },
   {
    "id": "0b1716e573027198",
    "url": "https://appleinsider.com/inside/ipad/tips/heres-what-you-should-do-first-with-that-new-ipad-you-got-for-christmas",
@@ -6644,123 +6762,6 @@
    "title_ja": "OpenAIの新機能「Skydive」の評価",
    "summary_ja": "OpenAIの新機能「Skydive」はMacやiPhoneを高度なAIエージェントにする優れたデモを披露した。しかし、初期ユーザーの体験談からは、現段階では実用性に欠け、現実の利用において危険を伴う可能性が指摘されている。",
    "category": "AI",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "7694d13fb179942f",
-   "url": "https://appleinsider.com/articles/26/12/21/apple-to-court-openais-trade-secret-theft-claims-are-weak-and-a-distraction",
-   "title_original": "Apple to court: OpenAI's trade secret theft claims are weak and a distraction",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70336-148257-69364-146261-68454-144237-000-Apple-Park-OpenAI-xl-xl-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T13:18:12+00:00",
-   "title_ja": "Apple、OpenAIの訴えを却下するよう要求",
-   "summary_ja": "Appleは、OpenAIによる営業秘密の盗用に関する反訴について、証拠に裏付けられておらず裁判への攪乱に過ぎないとして却下を求めている。両社は互いに営業秘密を盗まれたと主張し、法的な争いを続けている。",
-   "category": "ビジネス・業績",
-   "importance": 4
-  },
-  {
-   "id": "8caad72034ad82fb",
-   "url": "https://appleinsider.com/articles/26/12/21/apple-stores-have-changed-for-the-worse-because-they-were-forced-to",
-   "title_original": "Apple Stores have changed for the worse, because they were forced to",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://photos5.appleinsider.com/gallery/53534-107544-IMG_1875-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T13:07:08+00:00",
-   "title_ja": "Apple Storeの販売重視への変化とその背景",
-   "summary_ja": "Apple Storeのスタッフが以前よりも強い販売プレッシャーにさらされていると報じられている。顧客体験を重視していたかつての店舗運営から、販売を優先する方針へと大きく変化した現状が伝えられている。",
-   "category": "ビジネス・業績",
-   "importance": 3
-  },
-  {
-   "id": "e221c3cf393dfb32",
-   "url": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago",
-   "title_original": "Apple Released the Original AirPods Over 10 Years Ago",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2022/12/Original-AirPods-iPhone-7.jpeg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T13:03:01+00:00",
-   "title_ja": "初代AirPodsの発売から10年が経過",
-   "summary_ja": "初代AirPodsがユーザーの元に届いてから10年の節目を迎えた。iPhone 7シリーズでのヘッドホンジャック廃止に伴い発表され、当初の発売延期を経て2016年12月に発売されて以来、大ヒット商品となった。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e7c1862f9ae66ac3",
-   "url": "https://www.macworld.com/article/3241239/todays-the-last-day-to-claim-your-siri-ai-check-from-apple.html",
-   "title_original": "Today’s the last day to collect Apple’s Siri AI cash",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/09/3172229-0-03506100-1788542540-siri-ai-1.jpg?quality=50&strip=all",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T12:45:33+00:00",
-   "title_ja": "Siriの誇大広告訴訟、和解金の申請は本日まで",
-   "summary_ja": "Apple Intelligenceを巡る集団訴訟の和解金を受け取るための申請期限が12月21日までに迫っている。2024年のiPhone 16発売時の広告表現をめぐり、Appleが2億5,000万ドルを支払うことに合意していたもの。",
-   "category": "iPhone",
-   "importance": 4,
-   "has_detail": true
-  },
-  {
-   "id": "132a55d063c8a08b",
-   "url": "https://iphone-mania.jp/goods-610652",
-   "title_original": "【レビュー】iPhone Duo用Deffガラスフィルム、透明とブルーライトカットを比較！",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/21/Deff-PREMIUM_GLASS_for_iPhoneDuo-review-0.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T12:45:20+00:00",
-   "title_ja": "DeffのiPhone Duo用ガラスフィルムレビュー",
-   "summary_ja": "Deffから発売されたiPhone Duo向けガラスフィルムの透明タイプとブルーライトカットタイプを実機で検証している。ブルーライトカット版でも気になるような黄ばみはないとのこと。",
-   "category": "iPhone",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "b3a6ae3c3405c7c4",
-   "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough",
-   "title_original": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T12:21:33+00:00",
-   "title_ja": "人気カメラアプリ開発者が語るiPhone Duoのカメラ性能",
-   "summary_ja": "iPhone 18 ProとiPhone Duoのカメラ性能の違いについて、人気カメラアプリ「Halide」の開発者がバランスの取れた評価を下している。Proモデルとのトレードオフや、iPhone Duoが勝る点についても言及している。",
-   "category": "iPhone",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "577a3fb8a9adf342",
-   "url": "https://iphone-mania.jp/iwatch-610639",
-   "title_original": "Apple Watchにも波及？SamsungがマイクロLEDの試験を開始",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2024/03/05/Apple-Watch-micro-LED-0305-580x327.png",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-21T12:00:08+00:00",
-   "title_ja": "サムスンがスマートウォッチ向けマイクロLEDの試験開始",
-   "summary_ja": "サムスン電子がスマートウォッチ向けマイクロLEDディスプレイの試作品評価を開始したと韓国メディアが報じている。こうした次世代ディスプレイ技術の動向は、将来的なApple Watchへの採用可能性という点でも注目を集めている。",
-   "category": "Apple Watch・ウェアラブル",
    "importance": 3,
    "has_detail": true
   }
