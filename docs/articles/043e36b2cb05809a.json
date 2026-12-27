@@ -1,0 +1,20 @@
+{
+ "id": "043e36b2cb05809a",
+ "title_ja": "Chrome拡張機能をSafariで使えるようにするアプリ「Viaduct」",
+ "summary_ja": "Chrome拡張機能をSafariへ簡単に移植できるアプリ「Viaduct」が登場した。Apple Developerアカウントのコストなどの理由でSafari対応を見送る開発者が多い中、手軽に拡張機能を利用できる環境を提供する。",
+ "points": [
+  "Chromeの拡張機能をSafariで使えるようにするアプリ「Viaduct」",
+  "Chromeウェブストアから直接Safariへ拡張機能を追加できる",
+  "MacだけでなくiPhoneやiPadのSafariにも対応",
+  "無料版は制限があるが、19ドルのPro版で無制限に利用可能"
+ ],
+ "body": "Macの標準ブラウザであるSafariでは、Chromeほど豊富な拡張機能がネイティブに対応していないケースが少なくありません。これは、無料の拡張機能を作る開発者にとって、年間99ドルのApple Developerアカウントのコストが負担になることが主な理由となっています。こうした状況を解決するため、Chrome向けの拡張機能を簡単にSafariへ移植できるアプリ「Viaduct」が登場しました。このアプリを導入すると、Chromeウェブストアにアクセスした際に「Chromeに追加」ボタンが「Safariに追加」へと自動的に置き換わり、誰でもスムーズに拡張機能をインストールできるようになります。\n\n過去にはApple自身も拡張機能の変換ツールを提供していましたが、すべての機能が完全に動作するわけではありませんでした。これに対しViaductは、より低レイベルな変換処理を行うことで動作の安定性を高めており、開発者によればSafariで正常に動作するように60以上のAPIに修正が加えられています。さらに、MacだけでなくiPhoneやiPadのSafariでも拡張機能を利用できる点が大きな特徴です。Mac側でXcodeがインストールされていなくても動作するため、導入のハードルが低くなっているのも魅力的なポイントと言えます。\n\n利用料金については、コア機能が無料で提供されているものの、無料版では変換できる拡張機能が2つまでに制限され、iPhoneやiPadへの対応やアップデートの提供も含まれません。すべての機能や無制限の変換、週ごとのアップデート、iOSデバイスでの利用を希望する場合は、19ドルの買い切り型となるProライセンスを購入する必要があります。開発者の個人的な検証でも多くの拡張機能が正常に機能することが確認されており、Safariの利便性を手軽に拡張したいユーザーにとって注目のツールとなっています。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600",
+ "published": "2026-12-26T20:30:00+00:00"
+}
