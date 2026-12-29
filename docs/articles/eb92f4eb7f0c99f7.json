@@ -1,0 +1,20 @@
+{
+ "id": "eb92f4eb7f0c99f7",
+ "title_ja": "ChatGPTでiPhoneアプリの試作が可能に",
+ "summary_ja": "OpenAIがプレビュー機能を追加し、iPhone上のChatGPTでアプリのアイデアを説明して試作できるようになった。Macを使わずに、iPhoneだけでアプリの動作確認や修正の指示が行える。",
+ "points": [
+  "iPhoneのChatGPTでアプリの試作とライブプレビューが可能に",
+  "Codex CloudによりMacやXcodeの準備が不要でコードを即座に確認",
+  "プレビューはブラウザ上で動作しSwiftUIの一部をサポート",
+  "作成したアプリを端末にインストールするにはMacとXcodeが必要"
+ ],
+ "body": "OpenAIは、iPhoneやiPad向けの「Codex Cloud」において、ライブアプリプレビュー機能の提供を開始したと報じられている。これにより、Macを使用せずとも、iPhone上のChatGPTにアプリのアイデアを説明し、その場で動作を試しながら修正を依頼することが可能になった。デモでは、スノーボードゲームのコード編集を指示してボタンを追加し、実際にプレイして操作性を確かめる様子が示されている。\n\nこの機能を利用することで、デスクトップ環境や複雑なXcodeのセットアップなしでiOSアプリの構築とプレビューが行えるようになる。OpenAIのサポート文書によると、プレビューはブラウザ上で実行され、AppleのSwiftUIの一部をサポートしているという。ただし、チャット内のリンクを開いてもアプリ自体がiPhoneにインストールされるわけではなく、最終的にネイティブアプリとしてビルドや署名、インストールを行うには、これまで通りXcodeを搭載したMacが必要となる。\n\nこのプレビュー機能は、Codex Cloudへのアクセス権を持つChatGPTのPlus、Pro、Businessの各プランのユーザーを利用対象としている。利用するには、iPhone版ChatGPTでCodexを開いてクラウド環境を選択し、作りたいアプリの説明とともにプレビューの表示を依頼すればよいとされている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+ "lang": "en",
+ "region": "global",
+ "category": "AI",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-28T18:52:22+00:00"
+}
