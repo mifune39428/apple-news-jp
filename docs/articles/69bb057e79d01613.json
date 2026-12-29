@@ -1,0 +1,20 @@
+{
+ "id": "69bb057e79d01613",
+ "title_ja": "Apple HomeView用のLAN給電壁掛けマウントが1月15日に米国で発売へ",
+ "summary_ja": "シュナイダーエレクトリックは、Appleの「HomeView」向けPoE対応ウォールマウントを米国で1月15日に発売します。Appleと共同開発された本製品は、1本のLANケーブルで20W給電と有線ネットワーク接続を同時に提供します。Apple公式ストアでの販売価格は129.95ドルに設定されています。",
+ "points": [
+  "Schneider ElectricがHomeView用PoEマウントを発売予定",
+  "米国での発売日は2027年1月15日と報じられている",
+  "イーサネットケーブル1本で給電と有線通信が可能",
+  "Appleのオンラインストアで129.95ドルで掲載中"
+ ],
+ "body": "シュナイダーエレクトリックが展開するAppleのHomeView向けPower over Ethernet対応ウォールマウントについて、米国での発売日が2027年1月15日に設定されていると報じられている。Appleとの共同開発によって進められてきたこのアクセサリーは、1本のイーサネットケーブルを使用することで、20Wの電力供給と有線ネットワーク接続を同時に実現する仕様となっている。これにより、Wi-Fi環境の構築や付近にあるコンセントからの給電が不要になる設計とされている。\n\nウォールマウントとして提供されるHomeView本体には、マウントや電源アダプターが同梱されない形で出荷される。Appleのオンラインストアでは、すでに同アクセサリーが129.95ドルの価格で掲載されていることが確認されているものの、現時点では具体的な出荷開始日は明記されていない状況となっている。製品の登場に向けた準備が進められているなかで、今後の正式な販売開始や詳細な出荷時期の発表が注目されている。",
+ "source": "MacRumors",
+ "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15",
+ "lang": "en",
+ "region": "global",
+ "category": "その他",
+ "importance": 3,
+ "image": "https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png",
+ "published": "2026-12-29T12:05:29+00:00"
+}
