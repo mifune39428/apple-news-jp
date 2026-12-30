@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:56:07.085997+09:00",
+ "updated_at": "2026-12-30T13:06:31.837006+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -28,49 +28,148 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 310,
+ "detail_count": 312,
  "digest": {
-  "headline": "iPhone向け新OLED承認と初売り情報が続々",
+  "headline": "Appleの初売り情報や次期iPhoneの有機EL素材に関する最新ニュース",
   "points": [
    {
-    "text": "サムスンの次世代有機EL素材が将来のiPhone向けに承認され、量産が数ヶ月以内に予定される。",
+    "text": "1月2日から5日まで開催されるAppleの初売りでは、最大48,000円分の還元やダルマ刻印のAirTagなどが用意されている。",
     "ids": [
-     "49407f8022a93032"
+     "7d64514ece17ad83",
+     "5c2979f3f43aaf16",
+     "41105f7cfcdd9dbe"
     ]
    },
    {
-    "text": "20周年記念iPhone向けに新OLED素材が初期承認され、色再現が向上すると期待される。",
+    "text": "サムスンディスプレイの次世代OLED素材が将来のiPhoneや20周年記念モデル向けに承認されたと報じられている。",
     "ids": [
+     "49407f8022a93032",
      "e55b9807ba381073"
     ]
    },
    {
-    "text": "AirPods Pro 3のファームウェア不具合で一部iPhoneのストレージが無駄に消費される問題が発生。",
-    "ids": [
-     "75913abca2e7f20f"
-    ]
-   },
-   {
-    "text": "AppleはmacOS・iOSのBoringSSL脆弱性を修正し、AirDrop経由のコード実行リスクを除去した。",
+    "text": "最新のOSアップデートにおいて、AirDropの認証回避につながる脆弱性が修正された。",
     "ids": [
      "4673f39c7ec89f74"
     ]
    },
    {
-    "text": "Apple初売り2027が1月2日から開催、MacBook Pro等に最大48,000円のギフトカード還元が提供される。",
+    "text": "開発中のコードから、AppleがiPhoneのホーム画面の編集機能の大幅な見直しを進めていると噂されている。",
     "ids": [
-     "4b394885f1f9bf78",
-     "41105f7cfcdd9dbe"
+     "45d3d7b3489ce4ae",
+     "3a537608cc3d5020"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-27T07:58:28.922171+09:00",
-  "generated_at": "2026-12-30T07:58:37.693565+09:00",
+  "from": "2026-12-27T13:09:06.475430+09:00",
+  "generated_at": "2026-12-30T13:09:08.233152+09:00",
   "article_count": 24,
-  "sig": "b34ec31107e6"
+  "sig": "c21377e5a270"
  },
  "items": [
+  {
+   "id": "af19e6065671b7c5",
+   "url": "https://applech2.com/archives/20261230-moft-dynamic-folio-for-ipad-mini-a20-pro.html",
+   "title_original": "MOFT、iPad mini (A20 Pro)に対応したダイナミックフォリオを発売。",
+   "source": "AAPL Ch.",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://applech2.com/wp-content/uploads/2026/12/MOFT-dynamic-folio-for-iPad-mini-A20-Pro-logo-icon.webp",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-30T03:59:07+00:00",
+   "title_ja": "MOFT、新型iPad mini向けケースを発売",
+   "summary_ja": "MOFTが新型のiPad miniに対応するダイナミックフォリオを発売した。折り紙のように折りたたむことで、様々な角度でiPadを固定して使用できるケースとなっている。アクセサリーメーカーによる注目の新製品だ。",
+   "category": "iPad",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "e86c1c15444f88fa",
+   "url": "https://gori.me/apple/apple-news/174356",
+   "title_original": "Apple初売り2027の”裏技”。楽天ポイント＋コンビニ還元で三重取り、iPad miniは実質9.1万円",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2026/12/1798588469678-Apple-Gift-Card-Convenience-Stores_Top-800x500.jpeg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-30T03:05:26+00:00",
+   "title_ja": "Apple初売り2027、ポイント活用のお得術",
+   "summary_ja": "2027年のApple初売りでは、還元額やポイント率が昨年より引き上げられている。楽天リーベイツやコンビニなどの還元を組み合わせることで、iPad miniをお得に購入できる方法が紹介されている。",
+   "category": "ビジネス・業績",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c34e854e0f4e58bb",
+   "url": "https://iphone-mania.jp/apple-611163",
+   "title_original": "iPhone18 Pro、物価そろえてもXSより60,000円高い",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/iphone-mania-image-611163-202612.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-30T03:01:14+00:00",
+   "title_ja": "iPhone18 Proの価格を過去モデルと比較",
+   "summary_ja": "iPhone 18 Proの256GBモデルの価格と、過去に発売されたiPhone XSの価格を物価水準を合わせて比較している。近年のスマートフォンにおける価格の変化について考察が行われている。",
+   "category": "iPhone",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "c1ba1c61da29c701",
+   "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california",
+   "title_original": "Apple rolls out age confirmation for new Apple Accounts in California",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-30T00:14:24+00:00",
+   "title_ja": "カリフォルニア州のAppleアカウントで年齢確認が開始",
+   "summary_ja": "Appleは、カリフォルニア州の新法に準拠するため、Appleアカウント作成時の年齢確認プロセスを導入した。公式サポートドキュメントを通じて、対応に関する詳細な情報と変更の即日適用が明らかにされている。",
+   "category": "ソフトウェア・OS",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "8cf36bc54e15d0cb",
+   "url": "https://iphone-mania.jp/mac-611159",
+   "title_original": "Windows XPの懐かしい壁紙が現代版に〜5K解像度でMacにも",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/30/Windows-XP-Bliss-Remix-for-Windows-11-1536x864_1200.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-30T00:05:05+00:00",
+   "title_ja": "Windows XPの伝説的壁紙が5K解像度で登場",
+   "summary_ja": "マイクロソフトは、Windows XPの象徴的な標準壁紙「Bliss」を現代風にアレンジした新作を公開した。発売から25年を迎える中、高解像度化された美しい緑の丘と青空の壁紙はMacのデスクトップでも楽しむことができる。",
+   "category": "Mac",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "ef50b6b9d43472d8",
+   "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone",
+   "title_original": "You can now control your self-hosted Hermes Agent from your iPhone",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-29T23:05:08+00:00",
+   "title_ja": "iPhoneから自宅のHermes Agentを操作可能に",
+   "summary_ja": "Nous Researchは、TestFlightでのパブリックベータを経て「Hermes Mobile」アプリをApp Storeで正式にリリースした。ユーザーは、自身のiPhoneやiPadから直接、セルフホスト型のHermes Agentを遠隔操作できるようになる。",
+   "category": "サービス・アプリ",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "41105f7cfcdd9dbe",
    "url": "https://gori.me/apple/apple-news/174350",
@@ -487,7 +586,8 @@
    "title_ja": "iOS 27の便利な新機能5選",
    "summary_ja": "今秋にリリースされたiOS 27には、iPhone向けの多くのアップグレードが含まれています。長期間利用してきた中で特に気に入っている5つの新機能を紹介します。",
    "category": "ソフトウェア・OS",
-   "importance": 3
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "e5680bd720238b15",
@@ -536,7 +636,8 @@
    "title_ja": "20周年iPhoneは新しいOLED素材を採用か",
    "summary_ja": "サムスンの次世代OLED素材セットが、2027年秋に発売予定の20周年記念iPhone向けに初期承認されました。より豊かで純度の高い色を表現できるディスプレイになると期待されています。",
    "category": "iPhone",
-   "importance": 4
+   "importance": 4,
+   "has_detail": true
   },
   {
    "id": "70278ecc97c761dc",
@@ -2097,6 +2198,23 @@
    "has_detail": true
   },
   {
+   "id": "ca71e187a5b57b40",
+   "url": "https://queue.community",
+   "title_original": "Queue",
+   "source": "Daring Fireball",
+   "lang": "en",
+   "region": "global",
+   "image": "https://queue.community/opengraph-image.png?96fa5e0ff6f76c2c",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T20:13:43+00:00",
+   "title_ja": "AppleのAIモデルを活用した連絡先・CRMアプリ",
+   "summary_ja": "連絡先管理アプリ「Queue」がMac App Storeで公開された。iMessageやWhatsAppなどのやり取りを同期し、Appleの基盤モデルを用いて会話の要約などを生成する。",
+   "category": "サービス・アプリ",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
    "id": "31b0594564134db1",
    "url": "https://www.cultofmac.com/how-to/how-to-tell-if-airpods-are-fake",
    "title_original": "How to spot fake AirPods (and what to do if yours are counterfeit)",
@@ -2145,6 +2263,39 @@
    "summary_ja": "AppleInsiderの編集部員が普段の生活や作業で日常的に愛用しているアプリの数々を紹介している。派手さはないものの新機種への移行後も残り続ける定番アプリとなっている。",
    "category": "サービス・アプリ",
    "importance": 1
+  },
+  {
+   "id": "c2306de91adf9dec",
+   "url": "https://appleinsider.com/articles/26/12/27/whats-in-andrew-oharas-renovated-video-studio",
+   "title_original": "What's in Andrew O'Hara's renovated video studio?",
+   "source": "AppleInsider",
+   "lang": "en",
+   "region": "global",
+   "image": "https://media.appleinsider.com/gallery/70119-147811-YT-Studio-2026-xl.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T16:00:55+00:00",
+   "title_ja": "AppleInsiderの動画スタジオが5年ぶりに刷新",
+   "summary_ja": "メディア「AppleInsider」の動画制作スタジオが、5年ぶり全面リニューアルを実施した。音響の改善や明るいデザインへの変更、技術的なアップグレードが行われている。",
+   "category": "その他",
+   "importance": 2
+  },
+  {
+   "id": "f23bc190b6b94bb2",
+   "url": "https://sixcolors.com/link/2026/12/wading-through-2026s-tech-giant-ai-pitches",
+   "title_original": "Wading through 2026’s tech giant AI pitches ↦",
+   "source": "Six Colors",
+   "lang": "en",
+   "region": "global",
+   "image": "https://sixcolors.com/wp-content/themes/sixcolors/images/6colors_og_image.png",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T15:54:44+00:00",
+   "title_ja": "テック大手のAIマーケティング動向を検証",
+   "summary_ja": "大手テック企業が発信する一般消費者向けAIサービスのプロモーションについて、実際の利用イメージやデモの内容を振り返り、その訴求方法を検証している。",
+   "category": "AI",
+   "importance": 2,
+   "has_detail": true
   },
   {
    "id": "645efdd6186bdea4",
@@ -2230,6 +2381,23 @@
    "has_detail": true
   },
   {
+   "id": "18f2be408e4b14ec",
+   "url": "https://www.macworld.com/article/3314533/get-8tb-of-encrypted-cloud-storage-for-life-for-279-97.html",
+   "title_original": "Get 8TB of encrypted cloud storage for life for $279.97",
+   "source": "Macworld",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314533-0-91425700-1798358453-Drime_566640.jpg?quality=50&strip=all",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T08:00:54+00:00",
+   "title_ja": "Macやスマホ対応の8TBクラウド永続プラン",
+   "summary_ja": "Macやスマートフォンからファイル同期できるクラウドストレージサービス「Drime」の8TB永続サブスクリプションが割引価格で提供されている。",
+   "category": "サービス・アプリ",
+   "importance": 1,
+   "has_detail": true
+  },
+  {
    "id": "ec9e285824c3c96a",
    "url": "https://iphone-mania.jp/sale-611035",
    "title_original": "HomePod（第2世代）の認定整備済製品が2色とも販売中【12/27】",
@@ -2243,6 +2411,23 @@
    "title_ja": "HomePod（第2世代）の認定整備済製品にミッドナイトが再入荷",
    "summary_ja": "Appleの公式ストアにて、HomePod（第2世代）の認定整備済製品の在庫が追加された。ここ数か月間はホワイトのみの入荷となっていたが、ミッドナイトのカラーも新たに追加され、2色とも購入可能な状態となっている。新品よりも手頃な価格で整備済製品を手に入れるチャンスである。",
    "category": "その他",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "bc66602a322b283a",
+   "url": "https://iphone-mania.jp/sale-611033",
+   "title_original": "iPhone15や16 Plusなど3モデル販売中〜iPhone整備済製品【12/27】",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/27/iphone-refurb-1227.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-27T07:20:10+00:00",
+   "title_ja": "Apple公式、iPhone 15などの整備済製品を追加",
+   "summary_ja": "Appleオンラインストアの認定整備済製品において、iPhone整備済製品の在庫が増加した。これまではiPhone 15 Pro Maxのみだったが、新たにiPhone 15や16 Plusなどの複数モデルが販売されている。",
+   "category": "iPhone",
    "importance": 2,
    "has_detail": true
   },
@@ -6591,192 +6776,6 @@
    "published": "2026-12-22T21:07:48+00:00",
    "title_ja": "Apple、iOS 27.4ベータ1の改訂版を開発者向けに配信",
    "summary_ja": "AppleはiOSやwatchOSなど7つのOSを対象に、ベータ1の改訂版ビルドを配信した。追加の大きな新機能はなく、Safariの画像検索機能などはそのまま維持されている。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "e21f62571434c9e0",
-   "url": "https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can",
-   "title_original": "Don't let Claude save your website passwords even though it can",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://photos5.appleinsider.com/gallery/59508-121477-000-lede-Claude-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T21:07:32+00:00",
-   "title_ja": "Claudeの新機能でWebサイトのパスワード保存は非推奨",
-   "summary_ja": "AIアシスタント「Claude」が備えるログイン情報の保存機能について、セキュリティ上の観点からオフにするか利用を避けることが推奨されている。AIがユーザーの不在時にオンラインアカウントへ勝手にアクセスするリスクが生じる。",
-   "category": "AI",
-   "importance": 3
-  },
-  {
-   "id": "7a59b768e6609e52",
-   "url": "https://applech2.com/archives/20261223-casement-for-mac-now-available.html",
-   "title_original": "iPhoneやAndroidで必要なアプリケーションウィンドウだけを共有できるリモートデスクトップアプリ「Casement」がMacに対応。ユニバーサル購入対応でiPhoneアプリ購入者はMac版も利用可能。",
-   "source": "AAPL Ch.",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://applech2.com/wp-content/uploads/2026/10/Casement-mac-app-on-your-iPhone-logo-icon.webp",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T21:02:10+00:00",
-   "title_ja": "アプリ窓単位で共有できるリモートデスクトップ「Casement」がMacに対応",
-   "summary_ja": "特定のアプリケーションウィンドウのみを共有できるリモートデスクトップアプリ「Casement」がMacに対応した。ユニバーサル購入に対応しているため、iPhone版を購入済みのユーザーは追加費用なしでMac版も利用できる。デバイス間でスマートな画面共有が可能になる。",
-   "category": "サービス・アプリ",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "5812cab2b37636d7",
-   "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history",
-   "title_original": "OpenAI brings shared ChatGPT history to Microsoft Office",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-microsoft-office-excel-budget.png?w=1366",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T20:27:02+00:00",
-   "title_ja": "MS Office向けChatGPTがiPhoneとMac間の履歴同期に対応",
-   "summary_ja": "OpenAIがMicrosoft Office向けChatGPTの機能をアップデートした。iPhoneで始めた会話の続きをMac上のWordやExcel、PowerPointでそのまま再開でき、逆の操作にも対応する。デバイスを跨いだ作業が一段とスムーズに行える。",
-   "category": "AI",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "26bc95b904f0939f",
-   "url": "https://www.macworld.com/article/3314109/first-ios-27-4-beta-arrives-with-new-features-and-tweaks.html",
-   "title_original": "First iOS 27.4 beta arrives with new features and tweaks",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/12/3314109-0-31816900-1797366179-ios27-4-hero.jpg?quality=50&strip=all",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T20:24:53+00:00",
-   "title_ja": "AppleがiOS 27.4ベータ版を公開 新機能の導入に期待",
-   "summary_ja": "AppleがiOS 27.4ベータの改訂版を公開した。直前のバージョン公開に続けてテストが開始されており、比較的小規模な更新になると予想されている。見送られていた新しいApple Watch向けの機能などが追加される可能性がある。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "cd03c992558bc55f",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number",
-   "title_original": "iOS 27 lets you use two iPhones with the same phone number",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iPhone-18-Pro-homescreen.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T20:21:24+00:00",
-   "title_ja": "iOS 27ではHandoffにより2台のiPhoneで同じ電話番号が利用可能に",
-   "summary_ja": "iOS 27の新機能として、複数のiPhoneを所有するユーザー向けの改善が含まれている。iPhone Handoff機能を活用することで、2台のiPhoneで同じ電話番号を共有して利用できるようになる。複数端末を使い分けるユーザーの利便性が向上する。",
-   "category": "ソフトウェア・OS",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "bf695d2daa206f51",
-   "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea",
-   "title_original": "Apple ordered to publicly acknowledge App Store violations in South Korea",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T20:20:17+00:00",
-   "title_ja": "Apple、韓国でのApp Store違反行為に関する告示を自社サイトに掲載",
-   "summary_ja": "韓国の通信規制当局から1550万ドルの罰金命令を受けたことを受け、Appleは自社ウェブサイト上でApp Storeの違反行為に関する公開告知を掲載した。規制当局からの命令に従う形での発表であり、詳細な経緯が公表されている。",
-   "category": "ビジネス・業績",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "05baa352373164fc",
-   "url": "https://www.macworld.com/article/3319864/stuff-your-stockings-with-20-off-this-4-pack-of-airtags.html",
-   "title_original": "Stuff your stockings with 20% off this 4-pack of AirTags",
-   "source": "Macworld",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.macworld.com/wp-content/uploads/2026/10/3273395-0-57323300-1793374566-Airtag-2-Cover.png",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T20:11:55+00:00",
-   "title_ja": "AirTag第2世代の4パックが米国で割引販売",
-   "summary_ja": "米Macworldにて、AirTag第2世代の4パックが通常より20ドル安い79ドルで販売されていると報じられています。新型モデルでは超広帯域無線チップとBluetoothチップが改良されており、より遠くからでも探せるようになっています。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "73797484862c8f73",
-   "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac",
-   "title_original": "Claude can now sign in to websites for you on iPhone and Mac",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T20:07:05+00:00",
-   "title_ja": "AIアシスタント「Claude」がWebサイトへの自動ログインに対応",
-   "summary_ja": "Anthropicは、iPhoneとMac向けのClaudeおよびClaude Duetにおいて、保存済みのログイン情報を使ったWebサイトへの自動サインイン機能を順次展開しています。これにより、作業に必要なサイトへのログインの手間が軽減されます。",
-   "category": "AI",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "4b41e29cb1e8d621",
-   "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad",
-   "title_original": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bionic.jpg?quality=82&strip=all&w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T19:55:35+00:00",
-   "title_ja": "AIアプリ「Bionic」がiPhoneとiPadに対応",
-   "summary_ja": "LM Studioは、AIモデルを活用してコーディングやリサーチ、文書・ファイル作業を行えるエージェント型AIアプリ「Bionic」のiPhoneおよびiPad版をリリースしました。ユーザーはモバイル端末でも高度なAI作業が可能になります。",
-   "category": "AI",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "4dbd0e9f8224e12d",
-   "url": "https://www.cultofmac.com/news/apple-watch-sleep-tracking-accuracy",
-   "title_original": "Why Apple Watch aces some sleep scores but botches others",
-   "source": "Cult of Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/Apple-Watch-sleep-tracking-accuracy_01.jpg.webp",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T19:15:14+00:00",
-   "title_ja": "Apple Watchの睡眠トラッキングの限界",
-   "summary_ja": "Apple Watchによる睡眠記録は有用だが、計測の精度には限界がある。ユーザーはデバイスの測定結果を過信せず、その特性や制限を理解した上で活用することが重要である。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "07c92fca9763691c",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new",
-   "title_original": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-   "source": "9to5Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/photos-macos-27-golden-gate.webp?w=1600",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-22T19:15:11+00:00",
-   "title_ja": "iOS 27.3でApple写真アプリのAI透明性がさらに向上",
-   "summary_ja": "Appleは写真アプリにおいてAI編集コンテンツのSynthID透かし導入に続き、iOS 27.3でAIに関するさらなる透明性向上のための重要な変更を実施しました。これにより、AIによる編集や処理に関する情報がより分かりやすくなっています。",
    "category": "ソフトウェア・OS",
    "importance": 3,
    "has_detail": true

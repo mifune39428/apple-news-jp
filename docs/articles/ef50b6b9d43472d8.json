@@ -1,0 +1,19 @@
+{
+ "id": "ef50b6b9d43472d8",
+ "title_ja": "iPhoneから自宅のHermes Agentを操作可能に",
+ "summary_ja": "Nous Researchは、TestFlightでのパブリックベータを経て「Hermes Mobile」アプリをApp Storeで正式にリリースした。ユーザーは、自身のiPhoneやiPadから直接、セルフホスト型のHermes Agentを遠隔操作できるようになる。",
+ "points": [
+  "Nous Researchが「Hermes Mobile」アプリをApp Storeで配信開始",
+  "自社サーバー等で運用するオープンソースAI「Hermes Agent」を操作可能",
+  "進行中のタスク監視やツール呼び出しの承認などをiPhoneやiPadから実行"
+ ],
+ "body": "Nous Researchが開発したオープンソースのAIエージェントをiPhoneやiPadから直接コントロールできる公式アプリ「Hermes Mobile」が、App Storeで正式に配信を開始した。同アプリは10月下旬からTestFlightでパブリックベータテストが行われていたもので、今回の正式リリースにより、ユーザーは手元のiOSデバイスから手軽にAIエージェントの管理が行えるようになる。\n\n「Hermes Agent」は、自身のハードウェアやリモートサーバー上でローカル実行できるオープンソースのAIエージェントであり、持続的なメモリや自己改善型の再利用可能なスキルといった機能を備えている。完了したタスクを自動で再利用可能なスキルへと変換し、時間をかけて洗練させていく機能が特徴となっており、過去のセッションで保存されたワークフローを再利用・更新することで、繰り返しのプロンプト入力を削減できるとされている。\n\nこれまでもデスクトップ環境向けに提供されていたほか、ブラウザやメッセージングアプリ経由でスマートフォンからアクセスすることは可能であったが、今回の公式モバイルアプリの登場により、進行中のタスクの監視やツール呼び出しの承認、デスクトップセッションの引き継ぎなどがよりスムーズに行えるようになった。アプリは無料でダウンロード可能で、利用には指定されたバージョンのiOSやiPadOSが必要となる。また、米国においては、アプリ内でのプラン購入やクレジットのチャージ費用が直接購入する場合よりも割高になる場合があるとされている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone",
+ "lang": "en",
+ "region": "global",
+ "category": "サービス・アプリ",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-29T23:05:08+00:00"
+}
