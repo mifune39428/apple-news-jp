@@ -1,0 +1,20 @@
+{
+ "id": "a0a032c62ac63429",
+ "title_ja": "iOS 27で「Siri」が独立アプリ化、ホーム画面に追加可能に",
+ "summary_ja": "Appleが9月に一般公開したiOS 27では、SiriやApple Intelligenceに関する多数の新機能が導入された。今回の大きな変更点として、Siriを有効化することでホーム画面に独立した専用アプリとして追加できるようになり、利便性の向上を図っている。",
+ "points": [
+  "iOS 27で初の専用Siriアプリがホーム画面に追加される",
+  "チャット形式で過去の会話の閲覧や新規開始が可能になる",
+  "iCloudで同期し他のApple製デバイスとも連携できる",
+  "写真やファイルのアップロードや画面認識機能に対応する"
+ ],
+ "body": "AppleがリリースしたiOS 27において、iPhoneのホーム画面にまったく新しい専用のSiriアプリが追加されたことが報じられている。Siriが単体アプリとして提供されるのは今回が初めてとなり、Siri AI機能を有効にすることでホーム画面にアイコンが表示される仕組みとなっている。このアプリはiPhoneだけでなく、macOS 27のMac、visionOS 27のVision Pro、iPadOS 27のiPad、watchOS 27のApple Watchにも順次展開される予定とされている。\n\n新しく登場したSiriアプリはチャット形式のインターフェイスを採用しており、過去のSiriとの会話の履歴を振り返ったり、新しい会話をスムーズに始めたりすることが可能となっている。iCloudを介して同期が行われるため、複数のApple製デバイス間で会話の続きをシームレスに行うことができる。また、アプリ内には写真やファイルをアップロードして分析させたり、画面上の表示内容を認識させて質問したりといった機能も備わっている。\n\n新しいSiri AIやApple Intelligenceの機能と深く統合されており、幅広い世界知識へのアクセスや、メッセージ、メール、写真といったユーザーのパーソナルな文脈に基づいた回答を得ることができる。ただし、このSiriアプリおよび関連機能を利用できるのは、Apple IntelligenceをサポートしているiPhone 15 Pro以降のモデルなどに限定されると伝えられている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 4,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/siri-ai-27-light.jpg?quality=82&strip=all&w=1600",
+ "published": "2026-12-30T12:15:00+00:00"
+}

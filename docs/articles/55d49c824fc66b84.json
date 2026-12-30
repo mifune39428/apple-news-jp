@@ -1,0 +1,20 @@
+{
+ "id": "55d49c824fc66b84",
+ "title_ja": "iPhoneから直接アプリ開発が可能に",
+ "summary_ja": "OpenAIのCodex Cloudのアップデートにより、Macを使わずにiPhoneやiPadのアプリを作成・プレビューできるようになりました。モバイル環境での開発効率が大きく向上します。",
+ "points": [
+  "iPhoneだけでiOSアプリの開発とプレビューが可能に",
+  "OpenAIのCodex Cloudがライブプレビューに対応",
+  "MacやXcodeの面倒な環境構築が不要",
+  "利用にはChatGPTの有料プランが必要"
+ ],
+ "body": "OpenAIが提供するクラウドベースのAIコーディングエージェント「Codex Cloud」がアップデートされ、iPhoneやiPadのアプリをライブプレビューしながら開発できる機能が追加された。これまではアプリ開発にMacやXcodeの環境構築が必須であったが、今後はiPhone上のChatGPTアプリから直接、作りたいアプリのイメージをテキストで指示するだけで、プログラミング経験がない人でも手軽にアプリを作成できるようになる。処理はすべてOpenAIのサーバー上で実行されるため、手元のMacを起動し続ける必要もない。\n\n作成されたアプリは画面上でインタラクティブに動作を確認でき、修正したい箇所があればチャットで追加の指示を出してブラッシュアップを重ねることが可能となっている。このライブプレビュー機能を利用するには、ChatGPTのPlus、Pro、Businessプランのいずれかに加入している必要がある。なお、今回の機能拡張はあくまでアプリの作成とプレビューを容易にするものであり、App Storeへアプリを公開する手順自体はこれまでと変わらない仕様となっている。\n\n実際にアプリをストアで配信するためには、従来通り年間費用の支払いを伴うApple Developer Programへの登録と、Appleによる審査を通過させる手続きが必要となる。それでも、開発の初期段階におけるハードルが大きく下がったことで、アイデアを持っていれば誰でも手軽にiOSアプリのプロトタイプ作成に挑戦できる環境が整ったといえる。AIを活用した開発の敷居がさらに低くなり、モバイル端末のみで完結するアプリ制作の新たな選択肢として注目を集めている。",
+ "source": "Cult of Mac",
+ "url": "https://www.cultofmac.com/news/chatgpt-build-iphone-apps-right-from-iphone",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/chatgpt-iphone.jpg.webp",
+ "published": "2026-12-29T07:04:30+00:00"
+}
