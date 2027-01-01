@@ -1,0 +1,20 @@
+{
+ "id": "229514f8d0cd7fd1",
+ "title_ja": "Mac用Office 2021永続版がセール中",
+ "summary_ja": "Mac向けMicrosoft Office Home & Business 2021の永続ライセンスが、割引価格で販売されています。サブスクリプションなしでWordやExcelなどを継続して利用可能です。",
+ "points": [
+  "Mac向けOffice 2021の永続版が99.97ドルで販売されている",
+  "WordやExcelなどをサブスクなしで利用できる",
+  "Microsoftアカウントで1台のMacにライセンスを適用する",
+  "OneDriveやCopilotは含まれず仮想環境には非対応"
+ ],
+ "body": "MacでWordやExcelなどのMicrosoft Officeアプリを利用する場合、毎年支払いが必要なMicrosoft 365の代わりに、買い切りの永続ライセンスを選ぶという選択肢がある。Macworldが報じているところによると、Mac向けの「Microsoft Office Home & Business 2021」の永続ライセンスが、通常価格の219ドルから大幅に割引された99.97ドルで提供されている。このライセンスを購入すると、定期的な更新を行わずにアプリを使い続けることができる。\n\n利用できるアプリケーションには、Word、Excel、PowerPoint、Outlook、OneNoteが含まれており、さらに基本版のMicrosoft Teamsも利用可能となっている。ライセンスの有効化は特定のデバイスではなくMicrosoftアカウントを介して行い、1台のMacに直接アプリをインストールして使用する仕組みだ。対応するOSは最新のSequoiaを含む直近の3つのバージョンとなっており、購入後7日以内にコードを引き換える必要がある。\n\nただし、このライセンス版にはいくつか注意すべき点もある。MicrosoftによるOffice 2021のサポートは2026年10月13日に終了しているため、このライセンスに含まれるのは最終ビルドであり、今後のセキュリティアップデートや機能追加は行われない仕様となっている。また、OneDriveのクラウドストレージやCopilot機能は含まれておらず、Parallelsなどの仮想マシン上で実行することもできないため、利用環境を確認した上で導入を検討する必要がある。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3317542/own-word-excel-and-outlook-on-your-mac-for-99-97-with-no-subscription.html",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2026/12/3317542-0-59298900-1798704018-mso-2021-hb-mac-3.jpg?quality=50&strip=all",
+ "published": "2026-12-31T08:00:19+00:00"
+}
