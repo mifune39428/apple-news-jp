@@ -1,0 +1,19 @@
+{
+ "id": "36cc65db0cd14b37",
+ "title_ja": "macOSインストーラー作成ツール「macUSB」がIPSWに対応",
+ "summary_ja": "macOSの起動用USBを作成できるツール「macUSB」がアップデートされた。新たにApple Silicon Macや仮想マシン向けのIPSWファイルのダウンロードに対応したほか、Appleによる署名の検証機能が強化され、安全性や利便性が向上している。",
+ "points": [
+  "macUSBがv2.7にアップデートし機能強化",
+  "Apple SiliconやVM用IPSWのダウンロードに対応",
+  "USBメモリの監視や署名チェックでセキュリティが向上"
+ ],
+ "body": "macOSのUSBインストーラー作成ツールとして知られる「macUSB」が、最新のバージョンとなるv2.7へアップデートされたと報じられている。このツールは元々、最新のApple Silicon搭載Macを使用しているユーザーが、古いIntel Mac用のUSBインストールメディアを作成できるように開発された背景を持つ。\n\n今回のアップデートにより、オプションメニューから設定を変更することで、従来のIntel Mac用インストーラーだけでなく、Apple Silicon Macや仮想マシン向けのmacOSのIPSWファイルをダウンロードできるよう機能が拡張された。これにより、多様な環境に向けたインストーラーの準備がよりスムーズに行えるようになるとされている。\n\nさらに、NASやサーバー向けの各種Linuxファイルの認識に対応したほか、Appleが新型Macの発売に合わせて専用にビルドしたmacOSのダウンロードも可能になった。また、USBメモリの接続や抜き取りの常時監視、保存されているファイルを消去する際の再確認機能、関連フレームワークやインストーラーに含まれるApple署名の検証強化など、セキュリティ面も向上していると伝えられている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20270101-macusb-macos-bootable-usb-drive-utility-download-ipsw.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "ソフトウェア・OS",
+ "importance": 2,
+ "image": "https://applech2.com/wp-content/uploads/2025/12/macUSB-for-legacy-macOS-bootable-USB-Drive-Utility-logo-icon.webp",
+ "published": "2027-01-01T13:11:27+00:00"
+}

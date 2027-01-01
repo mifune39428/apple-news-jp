@@ -1,0 +1,20 @@
+{
+ "id": "e3a65c3c38070538",
+ "title_ja": "Apple Siliconの性能を比較。iPhoneやMacの購入判断に役立つプロセッサガイド",
+ "summary_ja": "iPhoneやiPad、Macに搭載されているApple Siliconの性能や電力効率を詳しく比較する解説記事が公開された。16年以上にわたる独自チップの歴史や、第6世代に達したMac用チップの違いを把握することで、製品選びの参考に役立てられる。",
+ "points": [
+  "Geekbenchベンチマークで全Apple製プロセッサの性能を比較",
+  "iPhone 18 Proのシングルコア性能はM4搭載iMacと同等",
+  "M5世代以降で導入されたスーパコアなどのCPU構造の違いを解説",
+  "MacBook NeoはMシリーズ非搭載だが一般的な用途には十分な性能"
+ ],
+ "body": "Appleデバイスの中心にあるApple製プロセッサは、iPhoneやiPadで16年以上、Macでは第6世代にわたり進化を続けており、その優れたパフォーマンスと電力効率が特徴とされている。すべてのチップの性能が同じというわけではないため、チップごとの違いを理解することは、iPhoneやMacBookなどのモデルを選ぶ際の判断材料になると伝えられている。この記事では、一貫性を持たせるためにGeekbenchのベンチマークを用いて、現行デバイスに搭載されているプロセッサの性能や違いについて比較している。現行のiPhoneラインナップにおける仕様を見ると、上位モデルに搭載されるチップが最速であり、世代ごとの性能差が示されている。また、iPadのラインナップでは発売時期の違いから複雑な性能順序になっており、M5を搭載したiPad Proが最も高速で、他のモデルとは大きな差があることが触れられている。\n\nMac向けのMシリーズチップに関しては、ベースモデルがMacBook AirやMac miniなどに採用され、そこから派生した上位版が存在している。秋に登場したMac miniにはM6チップが搭載され、MacBook ProにはM5 ProやMaxが、Mac Studioには最速のM5 Ultraが採用されていると報じられている。M5チップからは、パフォーマンスコアと効率コアに加えて、よりクロックが高いスーパコアが導入された。さらに、M5以降のPro、Max、Ultraといった上位版のチップには効率コアが搭載されていないとされている。M5 UltraはCPUおよびGPUの性能が非常に優れておりMac Studioでのみ利用可能である一方、MacBook NeoはMシリーズチップを使用していない唯一のMacであり、事実上ラップトップに入ったiPhoneのような位置づけとなっている。MacBook NeoはMacの中で最も低速ではあるものの、一般的な用途やインターネットアクセスには十分な性能を提供すると伝えられている。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/556384/apple-chips-pro-max-ultra-iphone-ipad-mac-benchmarks.html",
+ "lang": "en",
+ "region": "global",
+ "category": "その他",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2027/01/556384-0-01576600-1798803017-mac-chips-collage.jpg?quality=50&strip=all",
+ "published": "2027-01-01T11:30:00+00:00"
+}
