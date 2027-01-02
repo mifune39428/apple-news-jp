@@ -1,0 +1,20 @@
+{
+ "id": "d732ed68296b93b0",
+ "title_ja": "Apple Silicon MacでeGPUを使えるオープンソースドライバーが公開",
+ "summary_ja": "Apple Siliconを搭載したMacにAMDやNVIDIAのグラフィックスカードをeGPUとして接続可能にするオープンソースのドライバー「Windfall」が公開された。このドライバーを導入することで、Blenderによる3DレンダリングやローカルLLMの処理速度を向上させられるよう設計されている。",
+ "points": [
+  "Apple Silicon Macで外部GPUを使えるドライバー「Windfall」が公開。",
+  "NVIDIAやAMDのeGPU接続により、3D描画やLLM処理の高速化が可能。",
+  "テストではM4 Mac miniに接続時、処理能力が大幅向上したとされる。",
+  "動作にはmacOSのSIP無効化が必要で、現在は実験段階とされる。"
+ ],
+ "body": "Appleは2020年に発表したApple Silicon Macにおいて、Intel Mac時代に提供していたAMDやNVIDIA製の外部グラフィックスカード（eGPU）のサポートを終了していた。これにより、Apple Silicon搭載Macでは外部GPUを活用した機械学習やローカルLLM、3Dレンダリングなどが実質的に行えない状況が続いていた。こうした中、Apple Silicon MacにThunderboltやUSB4経由でAMDやNVIDIAのグラフィックスカードを接続し、処理のアクセラレーターとして利用可能にするオープンソースのmacOS用ドライバー「Windfall」が公開された。このドライバーは、以前「TinyGPU」を手掛けたエンジニアのJeff Geerling氏によって、Appleの「DriverKit」を用いて開発されたという。\n\n公開された検証データによると、M4チップを搭載したMac mini（2024）にNVIDIA RTX PRO 6000をeGPU接続したテストにおいて、極めて高いグラフィックス性能および処理能力が確認されたとされる。Geekbench 7のMetalテストでは、Mac mini本体のみのスコアが55,821ポイントであったのに対し、eGPUを接続した環境では357,621ポイントと約6.4倍に飛躍し、M5 Ultraチップを搭載したMac Studio（2026）と同等水準の数値を記録したと報じられている。さらに、Blenderによる3DレンダリングのベンチマークテストではM4の内蔵GPUと比較して約7倍、ゲームエンジンの「vkQuake」では約3倍のフレームレートを達成したほか、ローカルLLMの「Qwen3-Next 80B A3B」を用いたテキスト生成速度においても、従来の約5倍となるパフォーマンスを示したとされている。\n\nWindfallのシステム要件は、macOS 27 Golden Gate以降を搭載したApple Silicon MacおよびRaspberry Pi 5とされている。ソースコードはGPLv3.0ライセンスのもとでオープンソースとして公開されているが、現在は開発の実験段階に位置付けられている。そのため、利用にあたってはmacOSのセキュリティ機能であるSIP（System Integrity Protection）を無効化する必要があり、使用するグラフィックスカードの種類によってサポートされる機能の範囲が異なると示されている。導入のハードルはあるものの、今後のアップデートによって開発が進み動作が安定すれば、Mac miniなどのコンパクトなモデルでもサードパーティ製の強力なeGPUを接続して高度な演算処理を行える環境が整うことが期待されている。",
+ "source": "AAPL Ch.",
+ "url": "https://applech2.com/archives/20270102-windfall-for-apple-silicon-mac-amd-nvidia-egpu.html",
+ "lang": "ja",
+ "region": "jp",
+ "category": "Mac",
+ "importance": 3,
+ "image": "https://applech2.com/wp-content/uploads/2017/06/Apple-eGPU-logo-icon.jpg",
+ "published": "2027-01-02T05:13:53+00:00"
+}

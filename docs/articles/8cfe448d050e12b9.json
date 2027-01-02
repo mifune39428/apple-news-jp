@@ -1,0 +1,20 @@
+{
+ "id": "8cfe448d050e12b9",
+ "title_ja": "MacでWindowsアプリが動く「Windows 11 Pro」ライセンスが安価で販売中",
+ "summary_ja": "MacでParallels Desktopなどの仮想化ソフトを使いWindowsアプリを実行する際、必要な「Windows 11 Pro」の無期限ライセンスが9.97ドルでセール中だ。通常価格199ドルからの大幅値下げとなる。Mac非対応のゲームや業務ツールを再起動なしでMac上で動かしたいユーザーに役立つ情報だ。",
+ "points": [
+  "Win11 Proの永久ライセンスが9.97ドルで特別販売されている。",
+  "Mac上で再起動せずに仮想化ソフトでWin専用アプリを実行可能。",
+  "BitLockerやWindows SandboxなどPro版機能が利用できる。",
+  "ライセンスは1回のみ有効で、別端末への移管やOffice同梱はない。"
+ ],
+ "body": "一部のゲームや会計ソフト、特定の業務ツールなど、依然としてmacOS向けに展開されていないWindows専用アプリケーションが存在します。Mac上でこうしたアプリを動かす手段としてParallels DesktopやVMware Fusionといった仮想化ソフトウェアが利用できますが、その導入には別途Windowsのライセンスを用意しなければなりません。現在、通常199ドルで提供されているMicrosoftの「Windows 11 Pro」永久ライセンスが、9.97ドルの特別価格で購入可能となっています。Macとは別に2台目のパソコンを用意することなく、必要なWindows環境を手頃な価格で整える手段として活用できます。\n\n仮想マシン上にWindows 11 Proをインストールすると、Macを再起動することなく、macOSのアプリケーションと並べてWindowsアプリを起動できるようになります。また、Intelプロセッサを搭載したMacの所有者であれば、Boot Camp機能を使用してフルスピードで動作する専用のWindowsパーティションを作成することも可能です。ただし、Boot Campの場合はmacOSへ切り替える際にシステムの再起動が必要となります。さらに、Windows 11 ProにはHomeエディションにはない利便性の高いツールが多数含まれています。ドライブ全体を暗号化する「BitLocker」や、未知のアプリを安全に検証できる「Windows Sandbox」、仮想マシンを構築する「Hyper-V」などが利用できるほか、タスクバーには質問への回答やページの要約を行えるAIアシスタントの「Copilot」が標準で組み込まれています。\n\nこのセールで入手できるライセンスにはいくつかの留意事項が存在します。割り当てられるコードは1回のインストールにのみ対応しており、別の端末へ移行することはできません。また、製品を購入する前にはWindows 11の動作に必要なシステム要件を満たしているか確認することが推奨されています。なお、本ライセンスにMicrosoft Officeのソフト類は含まれておらず、Parallels Proに付属するOffice環境を更新する用途にも使用できません。購入手続きを完了すると、プロダクトコードが記載されたメールがすぐに届く仕様となっています。",
+ "source": "Macworld",
+ "url": "https://www.macworld.com/article/3317702/run-windows-apps-on-your-mac-with-a-9-97-windows-11-pro-license.html",
+ "lang": "en",
+ "region": "global",
+ "category": "Mac",
+ "importance": 2,
+ "image": "https://www.macworld.com/wp-content/uploads/2027/01/3317702-0-90421300-1798876821-Windows-11-Pro-4.jpg?quality=50&strip=all",
+ "published": "2027-01-02T08:00:22+00:00"
+}

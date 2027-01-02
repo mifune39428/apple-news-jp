@@ -1,0 +1,20 @@
+{
+ "id": "76a97d6bd46ceddf",
+ "title_ja": "iOS 27、iPhoneとAirPodsだけでGymKitでのジム連携計測が可能に",
+ "summary_ja": "iOS 27では、従来Apple Watchが必要だったGymKit機能が拡張される。対応するトレッドミルなどのジム機器とiPhoneやAirPods Pro 3を連携させることで、Apple Watchを装着していなくても心拍数や距離などのワークアウトデータを記録できるようになる。",
+ "points": [
+  "iOS 27でiPhoneとAirPodsがジムでのApple Watchの代わりになる",
+  "対応マシンにiPhoneをかざし、AirPodsが心拍数を測定する",
+  "Apple Watchを忘れた際や充電切れのバックアップとして有用",
+  "Apple Watch未装着でもワークアウトのデータがiPhoneに記録される"
+ ],
+ "body": "iOS 27では、Apple Watch向けに提供されてきたジム機器との連携機能であるGymKitが、iPhoneとAirPods Pro 3でも利用できるようになると報じられている。対応するトレッドミルなどの機器にiPhoneを近づけて接続し、ワークアウトを開始することで、時計を装着していなくてもApple Watchと同様のフィットネス追跡体験が得られる仕組みとされている。実際に試用したテストでは、AirPods Pro 3が心拍数の計測元として機能し、トレッドミルから距離や傾斜、消費カロリーなどの正確なデータがiPhoneのフィットネスアプリに送信されることが確認された。\n\nこの機能の利用方法は非常にシンプルで、トレッドミルにiPhoneをタッチして屋内ウォーキングなどの種目を選び、マシン側からワークアウトをスタートさせるだけで連携が行われる。トレッドミル自体が持つ正確な傾斜角度やベルトの移動距離のデータと、AirPods Pro 3による心拍数データが組み合わさることで、単体のiPhoneやAirPodsでは分からない詳細な数値の測定が可能になる。また、従来のようにマシンの金属製センサーを握り続けたり、別の心拍数ストラップを装着したりする必要がなくなるため、より快適にトレーニングを行えるというメリットもある。\n\n日常的にApple Watchを使っているユーザーにとって既存の体験が大きく変わるわけではないが、時計の充電が切れていたり自宅に忘れたりした際の優れたバックアップとして機能すると伝えられている。さらに、Apple Watchを持っていないiPhoneとAirPodsのユーザーに対しても、同等のフィットネス体験の一部を提供できるため、将来的なウェアラブル製品の顧客獲得にもつながる可能性があるとされている。",
+ "source": "9to5Mac",
+ "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym",
+ "lang": "en",
+ "region": "global",
+ "category": "ソフトウェア・OS",
+ "importance": 3,
+ "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?w=1600",
+ "published": "2027-01-02T04:32:46+00:00"
+}
