@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:59:24.571879+09:00",
+ "updated_at": "2027-01-02T13:00:40.552205+09:00",
  "categories": [
   "iPhone",
   "Mac",
@@ -27,12 +27,12 @@
   "iPhone Mania"
  ],
  "count": 400,
- "detail_count": 298,
+ "detail_count": 301,
  "digest": {
-  "headline": "Apple初売り2027が開幕、最大4.8万円還元と限定AirTag",
+  "headline": "Apple初売り2027がスタート、iOSの早急なアップデートも推奨",
   "points": [
    {
-    "text": "1月2日からApple初売り2027がスタートし、対象製品の購入で最大4.8万円分のギフトカードや限定AirTagが還元されています。",
+    "text": "Apple初売り2027が1月5日まで開催中で、ギフトカード還元や先着の限定AirTag、限定ダルマAirTagケースの提供が行われています。",
     "ids": [
      "babd7214cbb5f16b",
      "e0757d16cf97a09c",
@@ -40,7 +40,7 @@
     ]
    },
    {
-    "text": "特定のiOSバージョンを標的にした攻撃キットや未完成のマルウェアのテストが確認されており、早急なシステムアップデートが推奨されています。",
+    "text": "特定のiOSバージョンを標的にした攻撃キットやエクスプロイトコードのテストが確認されており、被害を防ぐため早急なシステムアップデートが推奨されています。",
     "ids": [
      "6fb951a4878ead6e",
      "01993f810cf5068b",
@@ -48,25 +48,77 @@
     ]
    },
    {
-    "text": "2027年序盤にはiPhone 18eや新型MacBook Neoなどが2月か3月頃に発表される見通しと報じられています。",
+    "text": "2027年序盤の新製品として、iPhone 18eや新型MacBook Neo、薄型モデルのiPhone Air 2などが報じられています。",
     "ids": [
-     "721785ffde1fba5e"
+     "721785ffde1fba5e",
+     "34a8037a6ef1885c"
     ]
    },
    {
-    "text": "Appleは2007年の初代モデル以来続けてきた標準iPhoneの毎年刷新という伝統を終了させたと伝えられています。",
+    "text": "Appleが19年間続けてきた標準モデルiPhoneの毎年刷新という伝統を終了させたと伝えられています。",
     "ids": [
      "218825496460b248"
     ]
    }
   ],
   "days": 3,
-  "from": "2026-12-30T08:01:07.139812+09:00",
-  "generated_at": "2027-01-02T08:01:10.972380+09:00",
+  "from": "2026-12-30T13:01:30.489085+09:00",
+  "generated_at": "2027-01-02T13:01:31.781171+09:00",
   "article_count": 24,
-  "sig": "5c776646cbcd"
+  "sig": "f98ca694a93e"
  },
  "items": [
+  {
+   "id": "34a8037a6ef1885c",
+   "url": "https://iphone-mania.jp/iphone-air-611321",
+   "title_original": "iPhone Air 2のメインカラーはホワイト系？後継モデルは存在しない可能性",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2027/01/02/iPhone-Air-2-IU-0102.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2027-01-02T01:50:08+00:00",
+   "title_ja": "iPhone Air 2のメインカラーはホワイト系か",
+   "summary_ja": "2027年春発売と噂される薄型モデル「iPhone Air 2」について、ホワイト系がメインカラーになると中国SNSで予想されている。ブラック系とホワイト系のモックアップ画像も公開されている。",
+   "category": "噂・リーク",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "60444aea4a773e68",
+   "url": "https://iphone-mania.jp/ios-611320",
+   "title_original": "iOS27の写真アプリで意外と知られていない便利機能4選",
+   "source": "iPhone Mania",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://iphone-mania.jp/wp-content/uploads/2026/07/22/71e83d4606efe096e2286313ea32ebb6.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2027-01-02T00:53:54+00:00",
+   "title_ja": "iOS27の写真アプリにある意外と便利な4機能",
+   "summary_ja": "iOS27の写真アプリに追加された整理や共有に役立つ機能の中から、見逃しがちな4つの新機能が米メディアによって紹介されている。写真の5段階評価などが含まれる。",
+   "category": "ソフトウェア・OS",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
+   "id": "70ab8ccac83141ed",
+   "url": "https://gori.me/macbookair/174433",
+   "title_original": "MacBook Proの初売り2027、買うならPROLED XDR。還元率1位のMacBook Airも、M5で十分なら今買っていい",
+   "source": "gori.me",
+   "lang": "ja",
+   "region": "jp",
+   "image": "https://gori.me/uploads/2027/01/1798840985940-MacBook-Pro-on-New-Years-Sale-Apple-800x500.jpg",
+   "official": false,
+   "mirror_group": "",
+   "published": "2027-01-01T23:25:36+00:00",
+   "title_ja": "MacBookの初売り2027における狙い目のモデルと還元額",
+   "summary_ja": "2027年の初売りにおけるMacBookの還元内容がまとめられている。MacBook Proで最大4万8,000円分、MacBook Airで3万2,000円分のギフトカードが還元される。",
+   "category": "Mac",
+   "importance": 3,
+   "has_detail": true
+  },
   {
    "id": "a2d46c58ba33ce52",
    "url": "https://gori.me/apple-watch/174426",
@@ -349,6 +401,23 @@
    "has_detail": true
   },
   {
+   "id": "a51cec06e9702cab",
+   "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed",
+   "title_original": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+   "source": "9to5Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/plaud.jpg?quality=82&strip=all&w=1600",
+   "official": false,
+   "mirror_group": "",
+   "published": "2027-01-01T15:31:51+00:00",
+   "title_ja": "Plaidがデータ流出を発表、AI要約などが不正アクセス",
+   "summary_ja": "AI文字起こしサービスのPlaidが、顧客のワークスペースの一部がサイバーセキュリティインシデントの影響を受けたことをユーザーに警告した。録音データや文字起こし、AIによる要約などがアクセスされた可能性がある。",
+   "category": "サービス・アプリ",
+   "importance": 3,
+   "has_detail": true
+  },
+  {
    "id": "2b295da831414bfd",
    "url": "https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac",
    "title_original": "What happens when you disable System Integrity Protection on a Mac",
@@ -495,7 +564,8 @@
    "title_ja": "Apple TVの1月新作ラインナップが公開",
    "summary_ja": "Apple TVは1月に、大作SF大作「ニューロマンサー」をはじめとする3つの大型シリーズのプレミア配信を開始する。新年を迎えるにあたり、注目を集める新たな配信作品の全貌が明らかになった。",
    "category": "サービス・アプリ",
-   "importance": 3
+   "importance": 3,
+   "has_detail": true
   },
   {
    "id": "1b647dc6291ac900",
@@ -726,7 +796,8 @@
    "title_ja": "植物の病気を写真で診断するアプリがお得に",
    "summary_ja": "iPhoneやiPadで植物の写真を撮影するだけで、品種の特定や病気の診断ができるアプリ「Plantum」のプレミアムプランが割引セール中。4万を超えるデータベースから植物の状態を的確に判別する。",
    "category": "サービス・アプリ",
-   "importance": 2
+   "importance": 2,
+   "has_detail": true
   },
   {
    "id": "5052ea0d35a26d63",
@@ -2680,6 +2751,23 @@
    "title_ja": "iPad mini向けMoft製フォリオケース発売",
    "summary_ja": "Moftから新型iPad miniに対応した39ドルのフォリオケースが登場した。マグネット式でiPadとiPhoneを同時に支えられる構造を持ち、タブレット画面の上部にiPhoneを固定して動画やチュートリアルを見ながら作業できる。",
    "category": "iPad",
+   "importance": 2,
+   "has_detail": true
+  },
+  {
+   "id": "737e8dd0c961a322",
+   "url": "https://www.cultofmac.com/deals/adult-piano-method-discount",
+   "title_original": "Learn to read music and play piano with this $35 course for adults",
+   "source": "Cult of Mac",
+   "lang": "en",
+   "region": "global",
+   "image": "https://www.cultofmac.com/wp-content/uploads/2026/12/adult-piano-co.jpg.webp",
+   "official": false,
+   "mirror_group": "",
+   "published": "2026-12-30T14:30:11+00:00",
+   "title_ja": "MacやiPadで学べる大人向けのピアノ講座",
+   "summary_ja": "初心者向けの大人向けピアノ学習コースがセール価格で提供されている。MacやiPhone、iPadで視聴できる80以上のビデオレッスンを通じて、楽譜の読み方から実際の楽曲演奏までを自宅で学ぶことができる。",
+   "category": "サービス・アプリ",
    "importance": 2,
    "has_detail": true
   },
@@ -6680,90 +6768,6 @@
    "category": "噂・リーク",
    "importance": 3,
    "has_detail": true
-  },
-  {
-   "id": "387174840584d3b0",
-   "url": "https://iphone-mania.jp/iphone18-610906",
-   "title_original": "iPhone Duo 2は可変絞りと望遠カメラ搭載の可能性〜Duo 3の開発始まる",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/26/iphone-duo-2-AH-1226_1200.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-25T18:48:08+00:00",
-   "title_ja": "iPhone Duo 2は可変絞りと望遠カメラを搭載か",
-   "summary_ja": "2027年秋の発売が噂されるiPhone Duo 2について、リアカメラの仕様がiPhone 18 Proと同等になるという情報が伝えられている。すでに次の世代の開発も始まっているとされている。",
-   "category": "噂・リーク",
-   "importance": 3,
-   "has_detail": true
-  },
-  {
-   "id": "110d4c62df43455b",
-   "url": "https://iphone-mania.jp/sale-610904",
-   "title_original": "iPhone AirとApple Watch SE 3がAmazonでタイムセール中",
-   "source": "iPhone Mania",
-   "lang": "ja",
-   "region": "jp",
-   "image": "https://iphone-mania.jp/wp-content/uploads/2026/12/26/amazon-sale-20261226.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-25T18:07:01+00:00",
-   "title_ja": "AmazonタイムセールでiPhone Air等が割引中",
-   "summary_ja": "Amazonのタイムセールにおいて、iPhone Airの256GBモデルやApple Watch SE 3が割引価格で販売されている。ボーズのワイヤレスイヤホンなども同時にセール対象となっている。",
-   "category": "iPhone",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "5dfbf269dab3f1ef",
-   "url": "https://www.cultofmac.com/apple-history/woz-apple-ii-disk-drive",
-   "title_original": "Today in Apple history: Woz spends Christmas building Apple II disk drive",
-   "source": "Cult of Mac",
-   "lang": "en",
-   "region": "global",
-   "image": "https://www.cultofmac.com/wp-content/uploads/2025/12/Apple-disk-ii-floppy-drive.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-25T16:58:02+00:00",
-   "title_ja": "1977年のクリスマスにウォズが開発したApple II用Disk II",
-   "summary_ja": "1977年12月25日のクリスマス、スティーブ・ウォズニアックはApple II用のフロッピーディスクドライブ「Disk II」のプロトタイプ制作を行っていた。Appleの歴史を語る上で欠かせない製品開発のエピソードである。",
-   "category": "その他",
-   "importance": 1,
-   "has_detail": true
-  },
-  {
-   "id": "752f5eb832b80975",
-   "url": "https://www.macrumors.com/2026/12/25/new-airpods-5-tips",
-   "title_original": "Unwrapped New AirPods? Try These 5 Tips First",
-   "source": "MacRumors",
-   "lang": "en",
-   "region": "global",
-   "image": "https://images.macrumors.com/article-new/2026/12/airpods-pro-3-red-glitter.jpeg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-25T15:00:13+00:00",
-   "title_ja": "新しく手に入れたAirPodsで試したい5つの設定",
-   "summary_ja": "新モデルのAirPodsを購入した際、最初に確認したい活用法が紹介されている。首のジェスチャーによるSiriの操作設定など、機能を最大限に引き出すための便利な機能が含まれている。",
-   "category": "Apple Watch・ウェアラブル",
-   "importance": 2,
-   "has_detail": true
-  },
-  {
-   "id": "c745bd3c66370832",
-   "url": "https://appleinsider.com/inside/iphone/tips/how-to-get-started-with-the-new-iphone-you-got-for-christmas",
-   "title_original": "How to get started with the new iPhone you got for Christmas",
-   "source": "AppleInsider",
-   "lang": "en",
-   "region": "global",
-   "image": "https://media.appleinsider.com/gallery/70093-147737-Holiday-iPhone-Duo-back-tree-xl.jpg",
-   "official": false,
-   "mirror_group": "",
-   "published": "2026-12-25T14:43:19+00:00",
-   "title_ja": "新しく手に入れたiPhoneの初期設定と基本の準備",
-   "summary_ja": "クリスマスなどに新しいiPhoneを手に入れた際に行うべき初期設定について解説している。データの移行やAppleアカウントへのサインインを済ませた後、セキュリティ設定やバックアップの準備を進めるとよい。",
-   "category": "iPhone",
-   "importance": 2
   }
  ]
 }
